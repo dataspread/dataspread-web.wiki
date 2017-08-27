@@ -14,17 +14,18 @@ For import, DataSpread allows import of XLS/XLSX files as books. For export, cli
 ![Import Book](./Images/DataSpread-ImportBook.png)
 # Sheet operations
 The operations allowed are Save, Rename, Delete, Reorder, Import(CSV). All the sheet operations can be found on the left bottom of the sheet.
-
 ### Save
-
+The sheet is auto saved all the time.
 ### Rename
-
+![Rename Sheet](./Images/DataSpread-ClickRenameSheet.png)
+![Rename Sheet](./Images/DataSpread-RenameSheet.png)
 ### Delete
-
+![Delete Sheet](./Images/DataSpread-DeleteSheet.png)
 ### Reorder
-
+Right click on the sheet that you want to reorder, and you can choose to move left or right accordingly.
+![Reorder Sheet](./Images/DataSpread-ReorderSheet.png)
 ### Import
-
+???
 # Row/Column operations
 The operations allowed are Insert, Delete, Cut, Copy and Paste.
 For insert and delete, formula shifting is automatically handled.
