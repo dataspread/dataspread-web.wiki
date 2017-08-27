@@ -45,11 +45,9 @@ To perform operations on an entire row or column, right click on the row or colu
 ![Cell Insert](./Images/DataSpread-CellInsert.png)
 ![Cell Delete](./Images/DataSpread-CellDelete.png)
 # Data operations
-The operations allowed are editing, formula, formatting.
-### Editing
-
+DataSpread is a Excel like application and therefore it provides most of the common data operations that Excel provides.
+### Editting & Formatting
+Top bar is similar to Excel and it provides most of the basic formatting and editting options.
 ### Formula
-
-### Formatting
-
+Similar to Excel formulae, click on the cell and type the formula with an equal sign ("=") at first which indicates that this is a formula.
 ![Data Operations Sample](./Images/DataSpread-DataOperation.png)
