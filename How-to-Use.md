@@ -3,9 +3,10 @@ The books will be auto-saved once modified, the operations allowed are Load, Ren
 
 ### New Book
 ![New Book](./Images/DataSpread-NewBook.png)
-### Load
+### Load Book
 ![Open Book](./Images/DataSpread-ClickOpen.png)
 ![Open Book](./Images/DataSpread-BookOpenWindow.png)
+You can also delete your book from the open book window.
 ### Rename
 
 ### Delete
