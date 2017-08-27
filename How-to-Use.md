@@ -1,0 +1,46 @@
+# Book operations
+The books will be auto-saved once modified, the operations allowed are Load, Rename, Delete and Import(XLS,XLSX).
+
+### Load
+
+### Rename
+
+### Delete
+
+### Import
+
+# Sheet operations
+The operations allowed are Save, Rename, Delete, Reorder, Import(CSV).
+
+### Save
+
+### Rename
+
+### Delete
+
+### Reorder
+
+### Import
+
+# Row/Column operations
+The operations allowed are Insert, Delete, Cut, Copy and Paste.
+For insert and delete, formula shifting is automatically handled.
+
+### Insert
+
+### Delete
+
+### Cut
+
+### Copy
+
+### Paste
+
+# Data operations
+The operations allowed are editing, formula, formatting.
+
+### Editing
+
+### Formula
+
+### Formatting
