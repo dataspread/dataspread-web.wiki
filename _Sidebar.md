@@ -1,5 +1,5 @@
 * [[Home]]
-* How to Use
+* [[How to Use]]
     * [[Tables]]
     * [[Table value type and INDEX]]
     * [[SQL query]]
