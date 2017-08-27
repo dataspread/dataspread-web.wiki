@@ -17,6 +17,7 @@ The operations allowed are Save, Rename, Delete, Reorder, Import(CSV). All the s
 ### Save
 The sheet is auto saved all the time.
 ### Rename
+Right click on the sheetbar you want to rename and click on rename, type the new name and press enter. You can also double click on the sheetbar to rename the sheet. We don't allow same sheet names in a single book.
 ![Rename Sheet](./Images/DataSpread-ClickRenameSheet.png)
 ![Rename Sheet](./Images/DataSpread-RenameSheet.png)
 ### Delete
