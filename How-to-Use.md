@@ -6,7 +6,7 @@ The books will be auto-saved once modified, the operations allowed are Load, Ren
 ### Load Book
 ![Open Book](./Images/DataSpread-ClickOpen.png)
 ![Open Book](./Images/DataSpread-BookOpenWindow.png)
-You can also delete your book from the open book window.
+You can also delete and upload your book from the open book window.
 ### Rename
 
 ### Delete
