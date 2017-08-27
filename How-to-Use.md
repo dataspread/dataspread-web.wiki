@@ -1,6 +1,8 @@
 # Book operations
 The books will be auto-saved once modified, the operations allowed are Load, Rename, Delete and Import(XLS,XLSX).
 
+### New Book
+
 ### Load
 
 ### Rename
