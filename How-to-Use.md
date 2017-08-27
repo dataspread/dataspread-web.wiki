@@ -16,22 +16,29 @@ For import, DataSpread allows import of XLS/XLSX files as books. For export, cli
 The operations allowed are Save, Rename, Delete, Reorder, Import(CSV). All the sheet operations can be found on the left bottom of the sheet.
 ### Save
 The sheet is auto saved all the time.
-### Rename
-Right click on the sheetbar you want to rename and click on rename, type the new name and press enter. You can also double click on the sheetbar to rename the sheet. We don't allow same sheet names in a single book.
+### Add Sheet
+![Add Sheet](./Images/DataSpread-ClickAddSheet.png)
+![Add Sheet](./Images/DataSpread-AddSheet.png)
+### Switch Sheet
+To switch the sheet, just click on the sheet you want from the sheet bar.
+![Switch Sheet](./Images/DataSpread-SwitchSheet.png)
+### Rename Sheet
+Right click on the sheet from the sheet bar you want to rename and click on rename, type the new name and press enter. You can also double click on the sheet from the sheet bar to rename the sheet. We don't allow same sheet names in a single book.
 ![Rename Sheet](./Images/DataSpread-ClickRenameSheet.png)
 ![Rename Sheet](./Images/DataSpread-RenameSheet.png)
-### Delete
+### Delete Sheet
 ![Delete Sheet](./Images/DataSpread-DeleteSheet.png)
-### Reorder
+### Reorder Sheet
 Right click on the sheet that you want to reorder, and you can choose to move left or right accordingly.
 ![Reorder Sheet](./Images/DataSpread-ReorderSheet.png)
-### Import
+### Import Sheet
 ???
 # Row/Column operations
 The operations allowed are Insert, Delete, Cut, Copy and Paste.
 For insert and delete, formula shifting is automatically handled.
 
-### Row/Column Operations
+### Row/Column & Cells Operations
+To perform operations on an entire row or column, right click on the row or column header and choose the actions in the menu.
 ![Row Insert&Delete](./Images/DataSpread-RowOperation.png)
 ![Row Insert&Delete](./Images/DataSpread-ColumnOperation.png)
 ### Cell Insert & Delete
@@ -39,9 +46,10 @@ For insert and delete, formula shifting is automatically handled.
 ![Cell Delete](./Images/DataSpread-CellDelete.png)
 # Data operations
 The operations allowed are editing, formula, formatting.
-
 ### Editing
 
 ### Formula
 
 ### Formatting
+
+![Data Operations Sample](./Images/DataSpread-DataOperation.png)
