@@ -1,5 +1,5 @@
 # Book operations
-The books will be auto-saved once modified, the operations allowed are Load, Rename, Delete and Import(XLS,XLSX). All the operations can be found under the file menu.
+The books will be auto-saved once modified, the operations allowed are Load, Rename, Delete and Import(XLS, XLSX). All the operations can be found under the file menu.
 ### New Book
 Click on the "new" button, then a new book with auto generated book name will be created. 2 blank sheets are created in the new book. The book will not be saved if the user does not perform any action on the book.
 ![New Book](./Images/DataSpread-NewBook.png)
@@ -17,8 +17,9 @@ For import, DataSpread allows import of XLS/XLSX files as books. For export, cli
 # Sheet operations
 The operations allowed are Save, Rename, Delete, Reorder, Import(CSV). All the sheet operations can be found on the left bottom of the sheet.
 ### Save
-The sheet is auto saved all the time.
+The sheet is auto saved all the time. You can also save the sheet manually.
 ### Add Sheet
+Click on the green "add" button located on the left bottom, and a new sheet will be created in the sheet bar. 
 ![Add Sheet](./Images/DataSpread-ClickAddSheet.png)
 ![Add Sheet](./Images/DataSpread-AddSheet.png)
 ### Switch Sheet
@@ -29,6 +30,7 @@ Right click on the sheet from the sheet bar you want to rename and click on rena
 ![Rename Sheet](./Images/DataSpread-ClickRenameSheet.png)
 ![Rename Sheet](./Images/DataSpread-RenameSheet.png)
 ### Delete Sheet
+Right click on the sheet from the sheet bar, and choose "delete" to delete the sheet. 
 ![Delete Sheet](./Images/DataSpread-DeleteSheet.png)
 ### Reorder Sheet
 Right click on the sheet that you want to reorder, and you can choose to move left or right accordingly.
@@ -44,12 +46,13 @@ To perform operations on an entire row or column, right click on the row or colu
 ![Row Insert&Delete](./Images/DataSpread-RowOperation.png)
 ![Row Insert&Delete](./Images/DataSpread-ColumnOperation.png)
 ### Cell Insert & Delete
+Right click on the cell, and move the cirsur to "insert" or "delete“ for more detailed options. 
 ![Cell Insert](./Images/DataSpread-CellInsert.png)
 ![Cell Delete](./Images/DataSpread-CellDelete.png)
 # Data operations
-DataSpread is a Excel like application and therefore it provides most of the common data operations that Excel provides.
-### Editting & Formatting
-Top bar is similar to Excel and it provides most of the basic formatting and editting options.
+DataSpread is an Excel like application and therefore it provides most of the common data operations that Excel provides.
+### Editing & Formatting
+The top bar is similar to Excel and it provides most of the basic formatting and editing options.
 ### Formula
 Similar to Excel formulae, click on the cell and type the formula with an equal sign ("=") at first which indicates that this is a formula.
 ![Data Operations Sample](./Images/DataSpread-DataOperation.png)
