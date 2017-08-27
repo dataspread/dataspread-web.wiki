@@ -4,7 +4,7 @@ The books will be auto-saved once modified, the operations allowed are Load, Ren
 Click on the "new" button, then a new book with auto generated book name will be created. 2 blank sheets are created in the new book. The book will not be saved if the user does not perform any action on the book.
 ![New Book](./Images/DataSpread-NewBook.png)
 ### Rename
-To rename the book, click on the "Rename" button, put the table name and then click "ok".
+To rename the book, click on the "Rename" button, put the table name and then click "save".
 ![Rename Book](./Images/DataSpread-OpenRenameBook.png)
 ![Rename Book](./Images/DataSpread-RenameBook.png)
 ### Load and Delete Book
