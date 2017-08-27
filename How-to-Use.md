@@ -2,7 +2,7 @@
 The books will be auto-saved once modified, the operations allowed are Load, Rename, Delete and Import(XLS,XLSX).
 
 ### New Book
-![New Book](Images/DataSpread-NewBook.png)
+![New Book](./Images/DataSpread-NewBook.png)
 ### Load
 
 ### Rename
