@@ -1,6 +1,6 @@
 ![DataSpread logo](../../dataspread.github.io/raw/master/images/dataspread-fiverr2-cropped.png)
 
-DataSpread is a _spreadsheet-database hybrid system_, with a spreadsheet frontend, and a database backend. Thus, DataSpread inherits the flexibility and ease-of-use of spreadsheets, as well as the scalability and power of databases. DataSpread is a multi-year project, supported by the National Science Foundation via award number 1633755.
+DataSpread is a _spreadsheet-database hybrid system_, with a spreadsheet frontend and a database backend. Thus, DataSpread inherits the flexibility and ease-of-use of spreadsheets, as well as the scalability and power of databases. DataSpread is a multi-year project, supported by the National Science Foundation via award number 1633755.
 
 You can directly use DataSpread via our cloud-hosted [site][siteinfo].
 
@@ -16,12 +16,12 @@ Like traditional spreadsheet software, DataSpread supports the use of 225+ sprea
 
 It supports all these operations while scaling to *arbitrarily large* spreadsheets.
 
-In future releases, DataSpread will support SQL on the spreadsheet frontend, along with other relational algebra-based interactions. It will also support joint formula evaluation and optimization. 
+In future releases, DataSpread will support SQL on the spreadsheet front end along with other relational algebra-based interactions. It will also support joint formula evaluation and optimization. 
 
 ### Key Design Innovations
 
 * DataSpread employs a _flexible hybrid data model_ to represent spreadsheet data within a database. 
-* DataSpread uses _positional indexing techniques_ to both locate data by position, and keep it up-to-date as the data is updated. 
+* DataSpread uses _positional indexing techniques_ to both locate data by position nd keep it up-to-date as the data is updated. 
 * DataSpread also employs a _LRU caching mechanism_ to retrieve and keep in memory data from the database on demand. 
 * DataSpread also employs _speculative fetching_ to fetch additional data beyond the user's current spreadsheet window. 
 
