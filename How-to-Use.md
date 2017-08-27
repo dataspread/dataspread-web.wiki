@@ -31,16 +31,12 @@ Right click on the sheet that you want to reorder, and you can choose to move le
 The operations allowed are Insert, Delete, Cut, Copy and Paste.
 For insert and delete, formula shifting is automatically handled.
 
-### Insert
-
-### Delete
-
-### Cut
-
-### Copy
-
-### Paste
-
+### Row/Column Operations
+![Row Insert&Delete](./Images/DataSpread-RowOperation.png)
+![Row Insert&Delete](./Images/DataSpread-ColumnOperation.png)
+### Cell Insert & Delete
+![Cell Insert](./Images/DataSpread-CellInsert.png)
+![Cell Delete](./Images/DataSpread-CellDelete.png)
 # Data operations
 The operations allowed are editing, formula, formatting.
 
