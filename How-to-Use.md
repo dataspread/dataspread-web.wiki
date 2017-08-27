@@ -4,7 +4,8 @@ The books will be auto-saved once modified, the operations allowed are Load, Ren
 ### New Book
 ![New Book](./Images/DataSpread-NewBook.png)
 ### Load
-
+![Open Book](./Images/DataSpread-ClickOpen.png)
+![Open Book](./Images/DataSpread-BookOpenWindow.png)
 ### Rename
 
 ### Delete
