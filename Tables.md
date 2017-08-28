@@ -10,5 +10,10 @@ To declare a region on the spreadsheet as mapped with a table from the underlyin
 Select any cell from the table and choose the unlink operation to remove the association between the table area and the table from the underlying database.
 
 ### Create a table
+Users can create a relational table from the spreadsheet cells. For this first select an area that has data organized as rows and columns as shown in the above figure. Then choose the create table option. The create table prompts the for a table name. After entering a table name, DataSpread creates a table in the underlying database and links the table to the selected region. 
+
 ### Append/Delete rows
+To add rows to a table, select cells organized as rows just below a linked table and choose the append rows option. To remove a tuple select a tuple from the table and choose delete row option. 
+
 ### Append/Delete Columns
+To add columns to a table, select cells organized as rows just right of a linked table and choose the create columns option. To drop a column select a column from the table and choose the delete column option. 
