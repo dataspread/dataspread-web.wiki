@@ -37,4 +37,3 @@ Right click on the sheet that you want to reorder, and you can choose to move le
 ![Reorder Sheet](./Images/DataSpread-ReorderSheet.png)
 ### Import Sheet
 ???
-# Row/Column operations
