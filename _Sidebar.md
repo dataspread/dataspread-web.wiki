@@ -13,4 +13,3 @@
     * [[Compressed Rtree]]
     * [[Asynchronous Evaluation]]
 * [[Home]]
-* [[How to Use]]
