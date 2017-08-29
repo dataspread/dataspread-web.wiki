@@ -6,7 +6,7 @@
     * [[Data Operations]]
 * [[Database Features]]
     * [[Tables]]
-    * [[Multiple Cells Formula]]
+    * [[Multi-Cell Functions]]
     * [[Relational Operators]]
     * [[SQL Query]]
 * [[Architecture]]
