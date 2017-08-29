@@ -1,3 +1,4 @@
+[[Home]]
 * [[Introduction]]
 * [[Work with DataSpread]]
 * [[Basic SpreadSheet Tutorial]]
