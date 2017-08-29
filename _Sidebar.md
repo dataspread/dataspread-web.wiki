@@ -1,4 +1,4 @@
-1. [[Home]]
+# [[Home]]
 1. [[Introduction]]
 2. [[Work with DataSpread]]
 3. [[Basic SpreadSheet Tutorial]]
