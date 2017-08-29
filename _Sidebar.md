@@ -12,5 +12,5 @@
     4. [[SQL Query]]
 5. [[Architecture]]
     1. [[Formula Evaluation]]
-    2. [[Relational Operators]]
+    2. [[Relational Operations]]
     3. [[Dependency Handling]]
