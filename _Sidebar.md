@@ -1,6 +1,6 @@
 # [[Home]]
 1. [[Introduction]]
-2. [[Work with DataSpread]]
+2. [[Installation]]
 3. [[Basic SpreadSheet Tutorial]]
     1. [[Book Management]]
     2. [[User Management]]
