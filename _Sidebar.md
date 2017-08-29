@@ -12,4 +12,3 @@
 * [[Architecture]]
     * [[Compressed Rtree]]
     * [[Asynchronous Evaluation]]
-* [[Home]]
