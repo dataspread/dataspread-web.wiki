@@ -17,5 +17,5 @@ Formula evaluation in DataSpread is triggered by updates to cells from the user 
 Whenever a user updates a cell, the evaluator uses the dependency graph to identify the cells that are dependent on the updated cell and triggers their computations. The triggered computations are performed by the evaluator and resultant values are persisted in the database by passing them to the LRU cell cache. If the resultant values are different from the old ones, then the evaluator triggers computation of the cells dependent on them, if any. There are a number of challenges in efficient formula evaluation, including compact representation of dependencies, batched evaluation of formulae, and optimizing further for user attention---these are important, but beyond the scope of the present paper on the storage engine.
 
 ## Relational Operations
-Since \system is built on top of a traditional relational database, it can leverage the SQL engine of the database
+Since DataSpread is built on top of a traditional relational database, it can leverage the SQL engine of the database
 and seamlessly support SQL queries on the front-end spreadsheet interface. 
