@@ -5,8 +5,8 @@ DataSpread is a _spreadsheet-database hybrid system_, with a spreadsheet front e
 You can directly use DataSpread via our cloud-hosted [site][siteinfo].
 
 1. [[Introduction]]
-2. [[Work with DataSpread]]
-3. [[Basic SpreadSheet Tutorial]]
+2. [[Installation]]
+3. [[Basic SpreadSheet Usage]]
     1. [[Book Management]]
     2. [[User Management]]
     3. [[Data Operations]]
