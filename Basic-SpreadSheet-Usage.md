@@ -1,5 +1,5 @@
 Here, we describe basic spreadsheet functionality that will help you get started with DataSpread.
 
- a. [[Book Management]]
- b. [[User Management]]
- c. [[Data Operations]]
+ 1. [[Book Management]]
+ 2. [[User Management]]
+ 3. [[Data Operations]]
