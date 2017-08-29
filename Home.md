@@ -18,3 +18,6 @@ You can directly use DataSpread via our cloud-hosted [site][siteinfo].
 5. [[Architecture]]
     1. [[Dependency using R-tree]]
     2. [[Asynchronous Evaluation]]
+
+
+[siteinfo]: http://kite.cs.illinois.edu:8080
