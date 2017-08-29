@@ -6,7 +6,7 @@ You can directly use DataSpread via our cloud-hosted [site][siteinfo].
 
 1. [[Introduction]]
 2. [[Installation]]
-3. [[Basic SpreadSheet Usage]]
+3. [[Basic Spreadsheet Usage]]
     1. [[Book Management]]
     2. [[User Management]]
     3. [[Data Operations]]
