@@ -10,6 +10,8 @@
     * [[Relational Operators]]
     * [[SQL Query]]
 * [[Architecture]]
+    * [[Compressed Rtree]]
+    * [[Asynchronous Evaluation]]
 * [[Home]]
 * [[How to Use]]
     * [[Tables]]
