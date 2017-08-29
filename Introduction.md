@@ -6,6 +6,8 @@ DataSpread is built using [PostgreSQL][postgressite] and [ZKSpreadsheet][zksite]
 
 DataSpread's version 0.1 enables users to scale to **billions of cells and return results for common spreadsheet operations within seconds**. It does so via on-demand loading of spreadsheet data.
 
+DataSpread's version 0.3 introduces table functionality and relational operators, which enable users to manage relational tables using DataSpread frontend.
+
 
 Like traditional spreadsheet software, DataSpread supports standard spreadsheet book and sheet operations like Load, Rename, Delete, and Import (via XLS and XLSX, and CSV). Any updates to the spreadsheets are automatically saved.
 
@@ -13,14 +15,22 @@ Like traditional spreadsheet software, DataSpread supports the use of 225+ sprea
 
 It supports all these operations while scaling to *arbitrarily large* spreadsheets.
 
-In future releases, DataSpread will support SQL on the spreadsheet front end along with other relational algebra-based interactions. It will also support joint formula evaluation and optimization. 
-
 ### Key Design Innovations
 
 * DataSpread employs a _flexible hybrid data model_ to represent spreadsheet data within a database. 
-* DataSpread uses _positional indexing techniques_ to both locate data by position nd keep it up-to-date as the data is updated. 
+* DataSpread uses _positional indexing techniques_ to both locate data by position and keep it up-to-date as the data is updated. 
 * DataSpread also employs a _LRU caching mechanism_ to retrieve and keep in memory data from the database on demand. 
 * DataSpread also employs _speculative fetching_ to fetch additional data beyond the user's current spreadsheet window. 
+* DataSpread computes the formulae asynchronously 
+
+### Future Plan
+
+* Optimize the computation of spreadsheet formulae by using joint formula evaluation and optimization. 
+* Multiple views for displayed tables using different orderings.  
+* Multi-user sharing. 
+* ...
+
+
 
 [zksite]: https://www.zkoss.org/product/zkspreadsheet
 [postgressite]: https://www.postgresql.org/
