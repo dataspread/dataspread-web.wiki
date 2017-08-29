@@ -28,7 +28,7 @@ To host DataSpread locally you can either use one of the pre-build war files, av
 
 1. Install PostgreSQL database. [Postgres.app][Postgres.app] is a quick way to get PostgreSQL working on Mac. For other operating systems check out the guides [here][postgre_install].  
 
-2. Create a database and an user who has access to the database.  Note the database name, username and password. Typically when you have PostgreSQL installed locally the password is blank.  
+2. Create a database and a user who has access to the database.  Note the database name, username and password. Typically when you have PostgreSQL installed locally the password is blank.  
 
 3. Install Apache Tomcat. You can use the guide [here][tomcat_install]. Make a note of the directory where tomcat is installed. This is known as `TOMCAT_HOME` in all documentation. 
 
