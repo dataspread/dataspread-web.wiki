@@ -21,6 +21,5 @@ In future releases, DataSpread will support SQL on the spreadsheet front end alo
 * DataSpread also employs a _LRU caching mechanism_ to retrieve and keep in memory data from the database on demand. 
 * DataSpread also employs _speculative fetching_ to fetch additional data beyond the user's current spreadsheet window. 
 
-[siteinfo]: http://kite.cs.illinois.edu:8080
 [zksite]: https://www.zkoss.org/product/zkspreadsheet
 [postgressite]: https://www.postgresql.org/
