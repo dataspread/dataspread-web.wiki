@@ -19,7 +19,7 @@ It supports all these operations while scaling to *arbitrarily large* spreadshee
 * DataSpread uses _positional indexing techniques_ to both locate data by position and keep it up-to-date as the data is updated. 
 * DataSpread employs a _LRU caching mechanism_ to retrieve and keep in memory data from the database on demand. 
 * DataSpread employs _speculative fetching_ to fetch additional data beyond the user's current spreadsheet window. 
-* DataSpread enables users to link spreadsheet cells to naive relational tables and allow simple table operations.  
+* DataSpread enables users to link spreadsheet cells with relational tables and allow simple table operations.  
 * DataSpread evaluates the formulae asynchronously thereby not holding the users for long running operations.
 * DataSpread introduces relational operations to enable users to issue SQL queries to the underlying database.  
 
