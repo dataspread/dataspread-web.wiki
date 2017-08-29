@@ -1,6 +1,6 @@
-In addition to value types like Number, String, etc. available in most spreadsheet systems, Dataspread has a unique value type called **Table**. Functions like `SQL` and `UNION` returns a Table value.
+Dataspread supports a unique value type called **Table** which returns a group of cells within a range. Functions like `SQL` and `UNION` returns a Table value.
 
-# Index
+# Index Function
 The `INDEX` function is used in order to view the entries within a Table value.
 
 ### Syntax
@@ -10,4 +10,4 @@ The `INDEX` function is used in order to view the entries within a Table value.
 The table must be a **Table** value, while the row/column must be integral **Number** values. The rows and columns within a Table value are 1-indexed.
 
 ### Example
-See the examples in [[SQL query]] and [[Relational Operators]].
+See the examples in [[SQL Query]] and [[Relational Operators]].
