@@ -1,6 +1,6 @@
 # [[Home]]
 1. [[Introduction]]
-2. [[Installation]]
+2. [[Setup Instructions]]
 3. [[Basic Spreadsheet Usage]]
     1. [[Book Management]]
     2. [[Data Operations]]
