@@ -6,5 +6,5 @@
     2. [[Data Operations]]
     3. [[User Management]]
 4. [[Tables Management]]
-5. [[Formulae Using Tabls]]
+5. [[Formulae Using Tables]]
 6. [[Querying Tables]]
