@@ -10,14 +10,9 @@ You can directly use DataSpread via our cloud-hosted [site][siteinfo].
     1. [[Book Management]]
     2. [[Data Operations]]
     3. [[User Management]]
-4. [[Database Features]]
-    1. [[Tables]]
-    2. [[Multi-Cell Functions]]
-    3. [[Relational Operators]]
-    4. [[SQL Query]]
-5. [[Architecture]]
-    1. [[Dependency using R-tree]]
-    2. [[Asynchronous Evaluation]]
+4. [[Tables Management]]
+5. [[Formulae Using Tables]]
+6. [[Querying Tables]]
 
 
 [siteinfo]: http://kite.cs.illinois.edu:8080
