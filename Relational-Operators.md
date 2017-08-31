@@ -1,3 +1,4 @@
+# Relational Operators
 We have basic support of the following relational operators:
       `UNION`,
       `DIFFERENCE`,
@@ -8,7 +9,7 @@ We have basic support of the following relational operators:
       `RENAME`.
 The output of these functions has the **Table** value type.
 
-# Union, Difference, Intersection, and Cross Product
+## Union, Difference, Intersection, and Cross Product
 
 The Union, Difference, Intersection, and Cross Product functions act like the set/relational operators of the same name.
 
