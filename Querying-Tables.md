@@ -1,5 +1,5 @@
 # SQL Querys
-Once a user have created the [Tables][Tables Management], they can query the table using SQL via the `SQL` function.
+Once a user have created the (Tables)[[Tables Management]], they can query the table using SQL via the `SQL` function.
 The output of this function has the **Table** value type.
 
 ### Syntax
