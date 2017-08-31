@@ -1,5 +1,5 @@
 # SQL Querys
-Once a user have created the [Tables](Tables Management), they can query the table using SQL via the `SQL` function.
+Once a user have created the [Tables], they can query the table using SQL via the `SQL` function.
 The output of this function has the **Table** value type.
 
 ### Syntax
@@ -112,3 +112,5 @@ One can also call `INDEX` on the result of these operations directly.
 |       |    A    |
 | ----- | ------- |
 | **11** | `=INDEX(UNION(A1:B4,C1:D4),4,1)` Lee |
+
+[Tables]: [[Tables Management]]
