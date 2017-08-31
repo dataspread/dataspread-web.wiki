@@ -10,7 +10,3 @@
     2. [[Multi-Cell Functions]]
     3. [[Relational Operators]]
     4. [[SQL Query]]
-5. [[Architecture]]
-    1. [[Formula Evaluation]]
-    2. [[Relational Operations]]
-    3. [[Dependency Handling]]
