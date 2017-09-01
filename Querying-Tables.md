@@ -1,4 +1,4 @@
-# SQL Querys
+# SQL Queries
 Once a user have created the [Tables], they can query the table using SQL via the `SQL` function.
 The output of this function has the **Table** value type.
 
@@ -35,22 +35,23 @@ use the function `INDEX`, as in the example below.
 |       |    A    |    B    |
 | ----- | ------- | ------- |
 | **1** | `=SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'")` [3x2] |    |
-| **2** | `=INDEX(A1,1,1)` Rhonda   | `=INDEX(A1,1,2)` Engr |
-| **3** | `=INDEX(A1,2,1)` Lee      | `=INDEX(A1,2,2)` Engr |
-| **4** | `=INDEX(A1,3,1)` Lanisha  | `=INDEX(A1,3,2)` Engr |
+| **2** | `=INDEX(A1,0,1)` Employee | `=INDEX(A1,0,2)` Dept |
+| **3** | `=INDEX(A1,1,1)` Rhonda   | `=INDEX(A1,1,2)` Engr |
+| **4** | `=INDEX(A1,2,1)` Lee      | `=INDEX(A1,2,2)` Engr |
+| **5** | `=INDEX(A1,3,1)` Lanisha  | `=INDEX(A1,3,2)` Engr |
 
 One can also call `SQL` on the result of these operations directly.
 
 |       |    A    |
 | ----- | ------- |
-| **5** | `=INDEX(SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'"),2,1)` Lee |
+| **6** | `=INDEX(SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'"),2,1)` Lee |
 
 It is also possible to use String values stored in other cells.
 
 |       |    A    | B |
 | ----- | ------- | - |
-| **6** | SELECT * FROM EmployeeList WHERE Dept = ? | Engr | 
-| **7** | `=SQL(A6, B6)` [3x2] | |
+| **7** | SELECT * FROM EmployeeList WHERE Dept = ? | Engr |
+| **8** | `=SQL(A6, B6)` [3x2] |    |
 # Relational Operators
 We have basic support of the following relational operators:
       `UNION`,
@@ -68,17 +69,17 @@ The Union, Difference, Intersection, and Cross Product functions act like the se
 
 ### Syntax
 
-    UNION(S1, S2)
-    DIFFERENCE(S1, S2)
-    INTERSECTION(S1, S2)
-    CROSSPRODUCT(S1, S2)
+    UNION(T1, T2)
+    DIFFERENCE(T1, T2)
+    INTERSECTION(T1, T2)
+    CROSSPRODUCT(T1, T2)
 
-Each of S1 and S2 must contain a **Table** value.
+Each of T1 and T2 must contain a **Table** value.
 Instead of a Table value, one can use a (contiguous)
 range of non-Table values instead; it would be treated as a Table.
 Each row in the range is treated as a tuple.
 
-For `UNION`, `DIFFERENCE`, and `INTERSECTION`, S1 and S2 must have
+For `UNION`, `DIFFERENCE`, and `INTERSECTION`, T1 and T2 must have
 the same schema; that is, their sets of attributes must be identical,
 otherwise it returns a `#VALUE!` error.
 `CROSSPRODUCT` does not carry the same requirement.
@@ -93,24 +94,100 @@ Consider the following worksheet.
 | **3** |  Mike    |  Sales |  Lee     |  Engr  |
 | **4** |  Rhonda  |  Engr  |  Lanisha |  Engr  |
 
-After entering the formula `=UNION(A1:B4,C1:D4)` into cell A5, it will display the value [5x2].
+After entering the formula `=UNION(A1:B4,C1:D4)` into cell A5, it will display the value [5 x 2].
 The displayed value indicates that the cell contains a **Table** value, within which there are
 5 rows and 2 columns/attributes. In order to view the entries inside the table value, one must
 use the function `INDEX`, as in the example below.
 
 |       |    A    |    B    |
 | ----- | ------- | ------- |
-| **5** | `=UNION(A1:B4,C1:D4)` [5x2] |    |
-| **6** | `=INDEX(A5,1,1)` Jesse    | `=INDEX(A5,1,2)` IT |
-| **7** | `=INDEX(A5,2,1)` Mike     | `=INDEX(A5,2,2)` Sales |
-| **8** | `=INDEX(A5,3,1)` Rhonda   | `=INDEX(A5,3,2)` Engr |
-| **9** | `=INDEX(A5,4,1)` Lee      | `=INDEX(A5,4,2)` Engr |
-| **10** | `=INDEX(A5,5,1)` Lanisha | `=INDEX(A5,5,2)` Engr |
+| **5** | `=UNION(A1:B4,C1:D4)` [5 x 2] |    |
+| **6** | `=INDEX(A5,0,1)` Employee | `=INDEX(A5,0,2)` Dept |
+| **7** | `=INDEX(A5,1,1)` Jesse    | `=INDEX(A5,1,2)` IT |
+| **8** | `=INDEX(A5,2,1)` Mike     | `=INDEX(A5,2,2)` Sales |
+| **9** | `=INDEX(A5,3,1)` Rhonda   | `=INDEX(A5,3,2)` Engr |
+| **10** | `=INDEX(A5,4,1)` Lee     | `=INDEX(A5,4,2)` Engr |
+| **11** | `=INDEX(A5,5,1)` Lanisha | `=INDEX(A5,5,2)` Engr |
 
 One can also call `INDEX` on the result of these operations directly.
 
 |       |    A    |
 | ----- | ------- |
 | **11** | `=INDEX(UNION(A1:B4,C1:D4),4,1)` Lee |
+
+## Project
+
+The Project function is used to create a copy of a Table
+that only contains a specified subset of attributes.
+
+### Syntax
+
+    PROJECT(T, attribute1, [attribute2], ...)
+
+T must contain a **Table** value.
+Instead of a Table value, one can use a (contiguous)
+range of non-Table values instead; it would be treated as a Table.
+Each attribute should be a **String** value.
+
+### Example
+Consider the following worksheet.
+
+|       |    A    |    B    |    C    |
+| ----- | ------- | ------- | ------- |
+| **1** | Employee |  Dept  | Supervisor |
+| **2** |  Jesse   |   IT   |  Paul      |
+| **3** |  Mike    |  Sales |  Naomi     |
+| **4** |  Rhonda  |  Engr  |  Mel       |
+
+After entering the formula `=PROJECT(A1:C4, "Supervisor", "Employee")` into cell A5, it will display the value [3 x 2].
+The displayed value indicates that the cell contains a **Table** value, within which there are
+3 rows and 2 columns/attributes. In order to view the entries inside the table value, one must
+use the function `INDEX`, as in the example below.
+
+|       |    A    |    B    |
+| ----- | ------- | ------- |
+| **5** | `=PROJECT(A1:C4, "Supervisor", "Employee")` [3 x 2] |    |
+| **6** | `=INDEX(A5,0,1)` Supervisor | `=INDEX(A5,0,2)` Employee |
+| **7** | `=INDEX(A5,1,1)` Paul  | `=INDEX(A5,1,2)` Jesse |
+| **8** | `=INDEX(A5,2,1)` Naomi | `=INDEX(A5,2,2)` Mike |
+| **9** | `=INDEX(A5,3,1)` Mel   | `=INDEX(A5,3,2)` Rhonda |
+
+## Rename
+
+The Project function is used to create a copy of a Table
+that only contains a specified subset of attributes.
+
+### Syntax
+
+    RENAME(T, attributeOld, attributeNew)
+
+T must contain a **Table** value.
+Instead of a Table value, one can use a (contiguous)
+range of non-Table values instead; it would be treated as a Table.
+Each attribute should be a **String** value.
+
+### Example
+Consider the following worksheet.
+
+|       |    A    |    B    |    C    |
+| ----- | ------- | ------- | ------- |
+| **1** | Employee |  Dept  | Supervisor |
+| **2** |  Jesse   |   IT   |  Paul      |
+| **3** |  Mike    |  Sales |  Naomi     |
+| **4** |  Rhonda  |  Engr  |  Mel       |
+
+After entering the formula `=RENAME(A1:C4, "Dept", "Team")` into cell A5, it will display the value [3 x 3].
+The displayed value indicates that the cell contains a **Table** value, within which there are
+3 rows and 3 columns/attributes. In order to view the entries inside the table value, one must
+use the function `INDEX`, as in the example below.
+
+|       |    A    |    B    |    C    |
+| ----- | ------- | ------- | ------- |
+| **5** | `=RENAME(A1:C4, "Dept", "Team")` [3 x 3] |    |    |
+| **6** | `=INDEX(A5,0,1)` Employee | `=INDEX(A5,0,2)` Team | `=INDEX(A5,0,3)` Supervisor |
+| **7** | `=INDEX(A5,1,1)` Jesse  | `=INDEX(A5,1,2)` IT    | `=INDEX(A5,1,3)` Paul |
+| **8** | `=INDEX(A5,2,1)` Mike   | `=INDEX(A5,2,2)` Sales | `=INDEX(A5,2,3)` Naomi |
+| **9** | `=INDEX(A5,3,1)` Rhonda | `=INDEX(A5,3,2)` Engr  | `=INDEX(A5,3,3)` Mel |
+
 
 [Tables]: [[Tables Management]]
