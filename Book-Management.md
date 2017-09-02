@@ -8,8 +8,8 @@ Click on the "new" button, then a new book with auto generated book name will be
 To rename the book, click on the "Rename" button, put the table name and then click "save".
 ![Rename Book](./Images/DataSpread-RenameBook.png)
 ### Load and Delete Book
-![Open Book](./Images/DataSpread-OpenBook.png)
 You can also delete your book from the open book window.
+![Open Book](./Images/DataSpread-OpenBook.png)
 ### Import Book
 For import, DataSpread allows import of XLS/XLSX files as books. For export, click on the export and it will automatically download the excel version.
 ![Import Book](./Images/DataSpread-UploadBook.png)
