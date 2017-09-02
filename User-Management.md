@@ -10,5 +10,5 @@ Click on the button that shows admin or your last login username, a new dialog w
 ![Login](./Images/DataSpread-LoginUser.png)
 
 ### Logout
-Click on the button that shows Logout and it will directly log you out.
+Click on the button that shows Logout and it will directly log you out and login as a guest.
 ![Logout](./Images/DataSpread-LogoutUser.png)
