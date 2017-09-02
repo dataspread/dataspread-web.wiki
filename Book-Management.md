@@ -29,9 +29,7 @@ Right-click on the sheet from the sheet bar you want to rename and click on rena
 ![Rename Sheet](./Images/DataSpread-RenameSheet.png)
 ### Delete Sheet
 Right click on the sheet from the sheet bar, and choose "delete" to delete the sheet. 
-![Delete Sheet](./Images/DataSpread-DeleteSheet.png)
 ### Reorder Sheet
 Right click on the sheet that you want to reorder, and you can choose to move left or right accordingly.
-![Reorder Sheet](./Images/DataSpread-ReorderSheet.png)
 ### Import & Export Sheet
 ![Import Sheet](./Images/DataSpread-ImportSheet.png)
