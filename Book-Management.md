@@ -20,6 +20,7 @@ The operations allowed are Save, Rename, Delete, Reorder, Import(CSV). All the s
 The sheet is auto saved all the time. You can also save the sheet manually.
 ### Add Sheet
 Click on the green "add" button located on the left bottom, and a new sheet will be created in the sheet bar. 
+
 ![Add Sheet](./Images/DataSpread-AddSheet.png)
 ### Switch Sheet
 To switch the sheet, just click on the sheet you want from the sheet bar.
