@@ -1,4 +1,4 @@
-This tutorial aims to give you a brief overview of what DataSpread provides you which covers some basic operations and database functions. By completing this tutorial, you should be able to understand how to use DataSpread in a generic way. For more detailed operations, please refer to the [User Guide][Home]
+This tutorial aims to give you a brief overview of what DataSpread provides you which covers some basic operations and database functions. By completing this tutorial, you should be able to understand how to use DataSpread in a generic way. For more detailed operations, please refer to the [User Guide](Home)
 
 1. [Register Account and Manage Book](#register-account-and-manage-book)
 2. [Copy Data and Create Table](#copy-data-and-create-table)
