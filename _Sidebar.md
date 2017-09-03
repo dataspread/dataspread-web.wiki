@@ -1,4 +1,4 @@
-# [[Home]]
+# [[User Guide]]
 ### [[Tutorial]]
 1. [[Introduction]]
 2. [[Setup Instructions]]
