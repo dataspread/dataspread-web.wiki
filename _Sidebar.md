@@ -1,5 +1,5 @@
 # [[Home]]
-### [[Tutorial]]
+# [[Tutorial]]
 1. [[Introduction]]
 2. [[Setup Instructions]]
 3. [[Basic Spreadsheet Usage]]
