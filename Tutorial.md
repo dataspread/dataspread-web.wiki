@@ -31,7 +31,8 @@ Let's check out some sheet operations. Click on the green "+" button on bottom-l
 
 ![Tutorial AddSheet](./Images/DataSpread-TutorialAddSheet.png)
 
-Double click on "sheet3" which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm the action. From this point, you have some basic understanding of managing the application.
+Double click on "sheet3" which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm the action.
+
 ### Copy Data and Create Table
 Now let's create some data on the sheet. Please copy the table below.
 
