@@ -18,9 +18,20 @@ Click on the "Register" button on top-right, register with your unique username 
 Then, click on the "submit" button and you will be automatically logged in with a new book opened. Next, Go to the "File" menu on top-left and select the "rename" option. 
 
 ![Tutorial Menu](./Images/DataSpread-TutorialMenu.png)
+
+Put a name for this book such as "tutorial" and Click on "save" button. 
+
 ![Tutorial RenameBook](./Images/DataSpread-TutorialRenameBook.png)
 
-Put a name for this book such as "tutorial" and Click on "save" button. Go to the "File" menu again and select the "open" option. You should get a popup window with "tutorial" in the book list. Let's check out some sheet operations. Click on the green "+" button on bottom-left which will create a new sheet. Double click on the "sheet3" which will allow you to rename the sheet. Rename the sheet to "my sheet" and press enter to confirm the action. From this point, you have some basic understanding of managing the application.
+Go to the "File" menu again and select the "open" option. You should get a popup window with "tutorial" in the book list. 
+
+![Tutorial CheckBook](./Images/DataSpread-TutorialCheckBook.png)
+
+Let's check out some sheet operations. Click on the green "+" button on bottom-left which will create a new sheet. 
+
+![Tutorial AddSheet](./Images/DataSpread-TutorialAddSheet.png)
+
+Double click on "sheet3" which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm the action. From this point, you have some basic understanding of managing the application.
 ### Copy Data and Create Table
 Now let's create some data on the sheet. Please copy the table below.
 
