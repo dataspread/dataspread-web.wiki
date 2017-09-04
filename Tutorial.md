@@ -10,13 +10,18 @@ When you open the application in the browser, you will be logged in as a guest w
 ### Register Account and Manage Book
 Click on the "Register" button on top-right, register with your unique username and password. Then, click on the "submit" button and you will be automatically logged in with a new book opened. Next, Go to the "File" menu on top-left and select the "rename" option. Put a name for this book such as "Book1" and Click on "save" button. Go to the "File" menu again and select the "open" option. You should get a popup window with "Book1" in the book list. Let's check out some sheet operations. Click on the green "+" button on bottom-left which will create a new sheet. Double click on the "sheet3" which will allow you to rename the sheet. Rename the sheet to "my sheet" and press enter to confirm the action. From this point, you have some basic understanding of managing the application.
 ### Copy Data and Create Table
-Now let's create some data on the sheet. 
+Now let's create some data on the sheet. Please copy the table below.
 
-| Employee |  Dept  | Supervisor |
-| ------- | ------- | ------- |
-|  Jesse   |   IT   |  Paul      |
-|  Mike    |  Sales |  Naomi     |
-|  Rhonda  |  Engr  |  Mel       |
+| Employee |  Dept  | Supervisor | Salary |
+| -------- | ------ | ---------- | ------ |
+|  Jesse   |   IT   |  Paul      | 80000  |
+|  Mike    |  Sales |  Naomi     | 100000 |
+|  Rhonda  |  Engr  |  Mel       | 120000 |
+
+Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of A1:C4. Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option. In the popup window, put your desired table name such as "employlist" and click on the "create" button. The format of the region should be changed as below. 
+
+Please follow the previous steps again using the table below. These two tables will be used for the next two sections.
 
 ### Formula and Query Table
+
 ### Load Table and Use Relational Operators
