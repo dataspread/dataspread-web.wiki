@@ -146,6 +146,8 @@ You will see a table value with `[6*4]` shown in cell `A11`. If you want to chec
 |  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,3)` |
 |  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,3)` |
 
+Your final sheet should be the same as below:
+
 ![Tutorial Union](./Images/DataSpread-TutorialUnion.png)
 
 ### End
