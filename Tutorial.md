@@ -47,7 +47,7 @@ Select the cell A1 and use your paste shortcut to copy the data. The above table
 
 ![Tutorial Copy](./Images/DataSpread-TutorialCopy.png)
 
-Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option.
+Next, select the region `A1:C4` (Don't include the salary column) and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option.
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
