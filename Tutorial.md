@@ -53,7 +53,7 @@ Next, select the region `A1:C5` (Don't include the salary column) and right clic
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
-In the popup window, put your desired table name such as "employeelist" and click on the "create" button. A Message with "Table EMPLOYEELIST is Successfully Created" will be shown and the format of the region should be changed as below. 
+In the popup window, put your desired table name such as "employlist" and click on the "create" button. A Message with "Table EMPLOYEELIST is Successfully Created" will be shown and the format of the region should be changed as below. 
 
 ![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
@@ -69,22 +69,24 @@ TODO:// a screenshot for the final sheet.
 
 ### Formula and Query Table
 This section will teach you how to use formulae and execute SQL queries in DataSpread.
-Click on cell `E1` and type in "Average Salary". Click on cell `E2` and enter the below formula:
+Click on cell `E1` and type in "Avg(Salary)". Click on cell `E2` and enter the below formula:
 
 `=AVERAGE(D2:D5)`
 
-Press enter and DataSpread will evaluate with the value "110000" shown in cell `E2`.
+Press enter and DataSpread will evaluate with the value "107500" shown in cell `E2`.
+
 Let's see how to use the SQL query. Click on cell `A7` and enter the below query:
 
-`=SQL("SELECT employee FROM employeelist WHERE dept = 'Engr'")` 
+`=SQL("SELECT employee,dept FROM employlist WHERE dept = 'Engr'")` 
 
 This query will return two rows which are Rhonda and Lee. Enter the four formulas accordingly from the table below.
 
 |     |         A        |         B        |
 | --- | ---------------- | ---------------- |
 | ... |        ...       |        ...       |
-|  8  | `=INDEX(E4,0,1)` | `=INDEX(E4,0,2)` |
-|  9  | `=INDEX(E4,1,0)` | `=INDEX(E4,1,1)` |
+|  8  | `=INDEX(A7,0,1)` | `=INDEX(A7,0,2)` |
+|  9  | `=INDEX(A7,1,0)` | `=INDEX(A7,1,1)` |
+|  9  | `=INDEX(A7,2,0)` | `=INDEX(A7,2,1)` |
 
 TODO:\\ You should be able to get the same results as below.
 
@@ -95,12 +97,13 @@ What can we do if want to see all the newly hired employees? We can accomplish t
 
 `=DIFFERENCE(G1:J3, A1:D4)`
 
-This value returned in cell `E7` is `[1*4]` which indicated that this is a table value with 1 row and 4 column. Next, type in the `Index` formula according to the below table:
+This value returned in cell `D7` is `[2*4]` which indicated that this is a table value with 2 rows and 4 columns. Next, type in the `Index` formula according to the below table:
 
-|     | ... |         E        |         F        |         G        |         H        |
+|     | ... |         D        |         E        |         F        |         G        |
 | --- | --- | ---------------- | ---------------- | ---------------- | ---------------- |
 | ... | ... |        ...       |        ...       |        ...       |        ...       |
-|  8  | ... | `=INDEX(E7,0,1)` | `=INDEX(E7,0,2)` | `=INDEX(E7,0,3)` | `=INDEX(E7,0,3)` |
+|  8  | ... | `=INDEX(D7,0,1)` | `=INDEX(D7,0,2)` | `=INDEX(D7,0,3)` | `=INDEX(D7,0,4)` |
+|  9  | ... | `=INDEX(D7,1,1)` | `=INDEX(D7,1,2)` | `=INDEX(D7,1,3)` | `=INDEX(D7,1,4)` |
 
 The result shows the set difference of these two regions, which is, intuitively, the newly hired employees.
 
