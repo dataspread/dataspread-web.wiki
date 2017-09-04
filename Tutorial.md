@@ -69,7 +69,7 @@ TODO:// Change the table according to the relational operators and add a screens
 This section will teach you how to write a formula and how to do sql queries in our application. 
 Click on cell `E1` and type in "Average Salary". Click on cell `E2` and enter the below formula:
 
-`=SUM(D2:D5)`
+`=AVERAGE(D2:D5)`
 
 Press enter and the formula will be evaluated with the value "110000" shown in cell `E2`.
 Let's see how to use the SQL query. Click on cell `A7` and enter the below query:
@@ -87,7 +87,7 @@ This query will return two rows which are Rhonda and Lee. Enter the four formula
 You should be able to get the same results as below.
 
 ### Load Table and Use Relational Operators
-This last section will tell you how to load your created table and how to use the relational operators.
+This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employees from the past, and the modified table(indexed at G1) represents the current employees.
 
 Click on cell `E7` and enter the below operator:
 
@@ -100,8 +100,8 @@ This value returned in cell `E7` is `[1*4]` which indicated that this is a table
 | ... | ... |        ...       |        ...       |        ...       |        ...       |
 |  8  | ... | `=INDEX(E7,0,1)` | `=INDEX(E7,0,2)` | `=INDEX(E7,0,3)` | `=INDEX(E7,0,3)` |
 
-The result shows the set difference of these two regions.
-Now we want to see the all the previous employee list. We can use a `UNION` operator for this task. Put the below formula into cell `A11`:
+The result shows the set difference of these two regions, which is, intuitively, the new employee.
+Now we want to see the all the previous and current employees' list. We can use a `UNION` operator for this task. Put the below formula into cell `A11`:
 
 `=UNION(A1:A4, E7)`
 
