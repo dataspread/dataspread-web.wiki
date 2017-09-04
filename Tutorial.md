@@ -89,19 +89,28 @@ You should be able to get the same results as below.
 ### Load Table and Use Relational Operators
 This last section will tell you how to load your created table and how to use the relational operators.
 
+Click on cell `E7` and enter the below operator:
+
 `=DIFFERENCE(G1:J3, A1:D4)`
 
-|     |         A        |         B        |
-| --- | ---------------- | ---------------- |
-| ... |        ...       |        ...       |
-|  8  | `=INDEX(E4,0,1)` | `=INDEX(E4,0,2)` |
-|  9  | `=INDEX(E4,1,0)` | `=INDEX(E4,1,1)` |
+This value returned in cell `E7` is `[1*4]` which indicated that this is a table value with 1 row and 4 column. Next, type in the `Index` formula according to the below table:
 
-`=UNION(A1:A4, C10)`
+|     | ... |         E        |         F        |         G        |         H        |
+| --- | ... | ---------------- | ---------------- | ---------------- | ---------------- |
+| ... | ... |        ...       |        ...       |        ...       |        ...       |
+|  8  | ... | `=INDEX(E7,0,1)` | `=INDEX(E7,0,2)` | `=INDEX(E7,0,3)` | `=INDEX(E7,0,3)` |
 
-|     |         A        |         B        |
-| --- | ---------------- | ---------------- |
-| ... |        ...       |        ...       |
-|  8  | `=INDEX(E4,0,1)` | `=INDEX(E4,0,2)` |
-|  9  | `=INDEX(E4,1,0)` | `=INDEX(E4,1,1)` |
+The result shows the set difference of these two regions.
+Now we want to see the all the previous employee list. We can use a `UNION` operator for this task. Put the below formula into cell `A11`:
+
+`=UNION(A1:A4, E7)`
+
+|      |         A         |         B         |         C         |         D         |
+| ---- | ----------------- | ----------------- | ----------------- | ----------------- |
+| ...  |        ...        |        ...        |        ...        |        ...        |
+|  12  | `=INDEX(A11,0,1)` | `=INDEX(A11,0,2)` | `=INDEX(A11,0,3)` | `=INDEX(A11,0,3)` |
+|  13  | `=INDEX(A11,1,1)` | `=INDEX(A11,1,2)` | `=INDEX(A11,1,3)` | `=INDEX(A11,1,3)` |
+|  14  | `=INDEX(A11,2,1)` | `=INDEX(A11,2,2)` | `=INDEX(A11,2,3)` | `=INDEX(A11,2,3)` |
+|  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,3)` |
+|  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,3)` |
 
