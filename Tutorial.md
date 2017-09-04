@@ -12,18 +12,18 @@ Click on the "Register" button on top-right, register with your unique username 
 ### Copy Data and Create Table
 Now let's create some data on the sheet. Please copy the table below.
 
-| Employee |  Dept  | Supervisor | Salary |
+| employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
 |  Jesse   |   IT   |  Paul      | 80000  |
 |  Mike    |  Sales |  Naomi     | 100000 |
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 130000 |
 
-Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of A1:C4. Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option. In the popup window, put your desired table name such as "employlist" and click on the "create" button. The format of the region should be changed as below. 
+Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of A1:C4. Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option. In the popup window, put your desired table name such as "employeelist" and click on the "create" button. The format of the region should be changed as below. 
 
 Please follow the previous steps again using the table below. These two tables will be used for the next two sections.
 
-| Employee |  Dept  | Supervisor | Salary |
+| employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
 |  Jesse   |   IT   |  Paul      | 80000  |
 |  Mike    |  Sales |  Naomi     | 100000 |
@@ -37,7 +37,12 @@ Click on cell "E1" and type in "Average Salary". Click on cell "E2" and enter th
 `=SUM(D2:D5)`
 
 Press enter and the formula will be evaluated with the value "110000" shown in cell "E2".
-Lets also try the query. Click on Cell "E3" and type in "Average Salary of Engr". Click on cell "E4" and enter the below query:
+Let's see how to use the SQL query. Click on cell "E4" and enter the below query:
 
-`=SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'")` 
+`=SQL("SELECT employee FROM employeelist WHERE Dept = 'Engr'")` 
+
+This query will return two rows which are Rhonda and Lee. Click on cell "E5" & "E6" and enter the below two formulas:
+`=INDEX`
+`=INDEX`
+
 ### Load Table and Use Relational Operators
