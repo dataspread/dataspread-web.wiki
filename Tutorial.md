@@ -64,6 +64,8 @@ Please follow the previous steps again using the table below using range `G1:G3`
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 140000 |
 
+TODO:// Change the table according to the relational operators and add a screenshot for the final sheet.
+
 ### Formula and Query Table
 This section will teach you how to write a formula and how to do sql queries in our application. 
 Click on cell `E1` and type in "Average Salary". Click on cell `E2` and enter the below formula:
