@@ -19,9 +19,9 @@ Now let's create some data on the sheet. Please copy the table below.
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 130000 |
 
-Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of A1:C4. Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option. In the popup window, put your desired table name such as "employeelist" and click on the "create" button. The format of the region should be changed as below. 
+Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:C4`. Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option. In the popup window, put your desired table name such as "employeelist" and click on the "create" button. The format of the region should be changed as below. 
 
-Please follow the previous steps again using the table below. These two tables will be used for the next two sections.
+Please follow the previous steps again using the table below using range `G1:G3`. These two tables will be used for the next two sections.
 
 | employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
@@ -32,12 +32,12 @@ Please follow the previous steps again using the table below. These two tables w
 
 ### Formula and Query Table
 This section will teach you how to write a formula and how to do sql queries in our application. 
-Click on cell "E1" and type in "Average Salary". Click on cell "E2" and enter the below formula:
+Click on cell `E1` and type in "Average Salary". Click on cell `E2` and enter the below formula:
 
 `=SUM(D2:D5)`
 
-Press enter and the formula will be evaluated with the value "110000" shown in cell "E2".
-Let's see how to use the SQL query. Click on cell "A7" and enter the below query:
+Press enter and the formula will be evaluated with the value "110000" shown in cell `E2`.
+Let's see how to use the SQL query. Click on cell `A7` and enter the below query:
 
 `=SQL("SELECT employee FROM employeelist WHERE dept = 'Engr'")` 
 
@@ -49,4 +49,7 @@ This query will return two rows which are Rhonda and Lee. Enter the four formula
 |  8  | `=INDEX(E4,0,1)` | `=INDEX(E4,0,2)` |
 |  9  | `=INDEX(E4,1,0)` | `=INDEX(E4,1,1)` |
 
+You should be able to get the same results as below.
+
 ### Load Table and Use Relational Operators
+This last section will tell you how to load your created table and how to use the relational operators.
