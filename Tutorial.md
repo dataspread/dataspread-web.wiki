@@ -22,6 +22,7 @@ Now let's create some data on the sheet. Please copy the table below.
 Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of A1:C4. Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option. In the popup window, put your desired table name such as "employlist" and click on the "create" button. The format of the region should be changed as below. 
 
 Please follow the previous steps again using the table below. These two tables will be used for the next two sections.
+
 | Employee |  Dept  | Supervisor | Salary |
 | -------- | ------ | ---------- | ------ |
 |  Jesse   |   IT   |  Paul      | 80000  |
@@ -32,8 +33,11 @@ Please follow the previous steps again using the table below. These two tables w
 ### Formula and Query Table
 This section will teach you how to write a formula and how to do sql queries in our application. 
 Click on cell "E1" and type in "Average Salary". Click on cell "E2" and enter the below formula:
-=SUM(D2:D5)
+
+`=SUM(D2:D5)`
+
 Press enter and the formula will be evaluated with the value "110000" shown in cell "E2".
 Lets also try the query. Click on Cell "E3" and type in "Average Salary of Engr". Click on cell "E4" and enter the below query:
-  
+
+`=INDEX(SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'"),2,1)`  
 ### Load Table and Use Relational Operators
