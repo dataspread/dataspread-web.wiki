@@ -1,4 +1,6 @@
-This tutorial aims to give you a brief overview of what DataSpread provides you which covers some basic operations and database functions. By completing this tutorial, you should be able to understand how to use DataSpread in a generic way. For more detailed operations, please refer to our [User Guide](Home).
+This tutorial aims to give you a brief overview of what DataSpread provides you which covers some basic operations and database functions. By completing this tutorial, you should have a basic idea about the features supported by DataSpread. For more details, refer to our [User Guide](Home).
+
+
 
 1. [Register Account and Manage Book](#register-account-and-manage-book)
 2. [Copy Data and Create Table](#copy-data-and-create-table)
@@ -15,7 +17,7 @@ Click on the "Register" button on top-right, register with your unique username 
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
 
-Then, click on the "submit" button and you will be automatically logged in with a new book opened. Next, Go to the "File" menu on top-left and select the "rename" option. 
+Then, click on the "submit" button, and you will be automatically logged in with a new book opened. Next, Go to the "File" menu on top-left and select the "rename" option. 
 
 ![Tutorial Menu](./Images/DataSpread-TutorialMenu.png)
 
@@ -47,7 +49,7 @@ Select the cell A1 and use your paste shortcut to copy the data. The above table
 
 ![Tutorial Copy](./Images/DataSpread-TutorialCopy.png)
 
-Next, select the region `A1:C4` (Don't include the salary column) and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option.
+Next, select the region `A1:C4` (Don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to the table and select the "create" option.
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
@@ -66,12 +68,12 @@ Please copy the table below to the sheet using range `G1:J3` which will be used 
 TODO:// a screenshot for the final sheet.
 
 ### Formula and Query Table
-This section will teach you how to write a formula and how to do sql queries in our application. 
+This section will teach you how to use formulae and execute SQL queries in DataSpread.
 Click on cell `E1` and type in "Average Salary". Click on cell `E2` and enter the below formula:
 
 `=AVERAGE(D2:D5)`
 
-Press enter and the formula will be evaluated with the value "110000" shown in cell `E2`.
+Press enter and DataSpread will evaluate with the value "110000" shown in cell `E2`.
 Let's see how to use the SQL query. Click on cell `A7` and enter the below query:
 
 `=SQL("SELECT employee FROM employeelist WHERE dept = 'Engr'")` 
@@ -87,7 +89,7 @@ This query will return two rows which are Rhonda and Lee. Enter the four formula
 TODO:\\ You should be able to get the same results as below.
 
 ### Load Table and Use Relational Operators
-This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employee list from the past, and the modified table(indexed at G1) represents the current employee list. 
+This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employee list from the past, and the modified table(indexed at G1) accounts for the current employee list. 
 
 What can we do if want to see all the newly hired employees? We can accomplish this task by using the `DIFFERENCE` operator. Click on cell `E7` and enter the below operator:
 
