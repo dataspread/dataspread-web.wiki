@@ -96,7 +96,9 @@ This query will return two rows which are Rhonda and Lee. Enter the four formula
 |  9  | `=INDEX(A7,1,0)` | `=INDEX(A7,1,1)` |
 |  9  | `=INDEX(A7,2,0)` | `=INDEX(A7,2,1)` |
 
-TODO:\\ You should be able to get the same results as below.
+You should be able to get the same results as below:
+
+![Tutorial SQL](./Images/DataSpread-TutorialSQL.png)
 
 ### Load Table and Use Relational Operators
 This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employee list from the past, and the modified table(indexed at G1) accounts for the current employee list. 
