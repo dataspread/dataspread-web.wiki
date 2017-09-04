@@ -96,7 +96,7 @@ Click on cell `E7` and enter the below operator:
 This value returned in cell `E7` is `[1*4]` which indicated that this is a table value with 1 row and 4 column. Next, type in the `Index` formula according to the below table:
 
 |     | ... |         E        |         F        |         G        |         H        |
-| --- | ... | ---------------- | ---------------- | ---------------- | ---------------- |
+| --- | --- | ---------------- | ---------------- | ---------------- | ---------------- |
 | ... | ... |        ...       |        ...       |        ...       |        ...       |
 |  8  | ... | `=INDEX(E7,0,1)` | `=INDEX(E7,0,2)` | `=INDEX(E7,0,3)` | `=INDEX(E7,0,3)` |
 
@@ -107,7 +107,7 @@ Now we want to see the all the previous employee list. We can use a `UNION` oper
 
 |      |         A         |         B         |         C         |         D         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
-| ...  |        ...        |        ...        |        ...        |        ...        |
+|  ... |        ...        |        ...        |        ...        |        ...        |
 |  12  | `=INDEX(A11,0,1)` | `=INDEX(A11,0,2)` | `=INDEX(A11,0,3)` | `=INDEX(A11,0,3)` |
 |  13  | `=INDEX(A11,1,1)` | `=INDEX(A11,1,2)` | `=INDEX(A11,1,3)` | `=INDEX(A11,1,3)` |
 |  14  | `=INDEX(A11,2,1)` | `=INDEX(A11,2,2)` | `=INDEX(A11,2,3)` | `=INDEX(A11,2,3)` |
