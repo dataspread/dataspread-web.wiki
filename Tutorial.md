@@ -41,10 +41,10 @@ Let's see how to use the SQL query. Click on cell "A7" and enter the below query
 
 `=SQL("SELECT employee FROM employeelist WHERE dept = 'Engr'")` 
 
-This query will return two rows which are Rhonda and Lee. Click on cell "E5" & "E6" and enter the below two formulas:
+This query will return two rows which are Rhonda and Lee. Enter the four formulas accordingly from the table below.
 
-|   |        A         |         B        |
-| - | ---------------- | ---------------- |
+| | A | B |
+| ... | ... | ... |
 | 8 | `=INDEX(E4,0,1)` | `=INDEX(E4,0,2)` |
 | 9 | `=INDEX(E4,1,0)` | `=INDEX(E4,1,1)` |
 
