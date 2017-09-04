@@ -37,14 +37,15 @@ Click on cell "E1" and type in "Average Salary". Click on cell "E2" and enter th
 `=SUM(D2:D5)`
 
 Press enter and the formula will be evaluated with the value "110000" shown in cell "E2".
-Let's see how to use the SQL query. Click on cell "E4" and enter the below query:
+Let's see how to use the SQL query. Click on cell "A7" and enter the below query:
 
 `=SQL("SELECT employee FROM employeelist WHERE dept = 'Engr'")` 
 
 This query will return two rows which are Rhonda and Lee. Click on cell "E5" & "E6" and enter the below two formulas:
 
-`=INDEX`
-
-`=INDEX`
+|   |        A         |         B        |
+| - | ---------------- | ---------------- |
+| 8 | `=INDEX(E4,0,1)` | `=INDEX(E4,0,2)` |
+| 9 | `=INDEX(E4,1,0)` | `=INDEX(E4,1,1)` |
 
 ### Load Table and Use Relational Operators
