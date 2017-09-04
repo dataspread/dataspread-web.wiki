@@ -12,12 +12,11 @@ Click on the "Register" button on top-right, register with your unique username 
 ### Copy Data and Create Table
 Now let's create some data on the sheet. 
 
-|       |    A    |    B    |    C    |
-| ----- | ------- | ------- | ------- |
-| **1** | Employee |  Dept  | Supervisor |
-| **2** |  Jesse   |   IT   |  Paul      |
-| **3** |  Mike    |  Sales |  Naomi     |
-| **4** |  Rhonda  |  Engr  |  Mel       |
+| Employee |  Dept  | Supervisor |
+| ------- | ------- | ------- |
+|  Jesse   |   IT   |  Paul      |
+|  Mike    |  Sales |  Naomi     |
+|  Rhonda  |  Engr  |  Mel       |
 
 ### Formula and Query Table
 ### Load Table and Use Relational Operators
