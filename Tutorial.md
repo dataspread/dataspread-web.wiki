@@ -77,6 +77,12 @@ Click on cell `E1` and type in "Avg(Salary)". Click on cell `E2` and enter the b
 
 Press enter and DataSpread will evaluate with the value "107500" shown in cell `E2`.
 
+![Tutorial Formula](./Images/DataSpread-TutorialFormula.png)
+
+Click on cell `D2` and change the value from `80000` to `90000`, you should see the formula value of cell `E2` changed to `110000`.
+
+![Tutorial ChangeSalary](./Images/DataSpread-TutorialChangeSalary.png)
+
 Let's see how to use the SQL query. Click on cell `A7` and enter the below query:
 
 `=SQL("SELECT employee,dept FROM employlist WHERE dept = 'Engr'")` 
