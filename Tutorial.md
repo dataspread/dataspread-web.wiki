@@ -65,7 +65,9 @@ Please copy the table below to the sheet using range `G1:J4` which will be used 
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 140000 |
 
-TODO:// a screenshot for the final sheet.
+You final sheet should be the same as below:
+
+![Tutorial FinalTable](./Images/DataSpread-TutorialFinalTable.png)
 
 ### Formula and Query Table
 This section will teach you how to use formulae and execute SQL queries in DataSpread.
