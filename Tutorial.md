@@ -39,5 +39,5 @@ Click on cell "E1" and type in "Average Salary". Click on cell "E2" and enter th
 Press enter and the formula will be evaluated with the value "110000" shown in cell "E2".
 Lets also try the query. Click on Cell "E3" and type in "Average Salary of Engr". Click on cell "E4" and enter the below query:
 
-`=INDEX(SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'"),2,1)`  
+`=SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'")` 
 ### Load Table and Use Relational Operators
