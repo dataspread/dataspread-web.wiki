@@ -43,7 +43,17 @@ Now let's create some data on the sheet. Please copy the table below.
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 130000 |
 
-Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:C4`. Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option. In the popup window, put your desired table name such as "employeelist" and click on the "create" button. A Message with "Table EMPLOYEELIST is Successfully Created" will be shown and the format of the region should be changed as below. 
+Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:C4`.
+
+![Tutorial Copy](./Images/DataSpread-TutorialCopy.png)
+
+Next, select this region and right click on the selected region. On the popup menu, move your cursor to table and select the "create" option.
+
+![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
+
+In the popup window, put your desired table name such as "employeelist" and click on the "create" button. A Message with "Table EMPLOYEELIST is Successfully Created" will be shown and the format of the region should be changed as below. 
+
+![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
 Please follow the previous steps again using the table below using range `G1:G3`. These two tables will be used for the next two sections.
 
