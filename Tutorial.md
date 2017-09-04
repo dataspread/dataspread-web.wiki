@@ -45,11 +45,11 @@ Now let's create some data on the sheet. Please copy the table below.
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 130000 |
 
-Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:D4`.
+Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:D5`.
 
 ![Tutorial Copy](./Images/DataSpread-TutorialCopy.png)
 
-Next, select the region `A1:C4` (Don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to the table and select the "create" option.
+Next, select the region `A1:C5` (Don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to the table and select the "create" option.
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
@@ -57,7 +57,7 @@ In the popup window, put your desired table name such as "employeelist" and clic
 
 ![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
-Please copy the table below to the sheet using range `G1:J3` which will be used in the last section.
+Please copy the table below to the sheet using range `G1:J4` which will be used in the last section.
 
 | employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
