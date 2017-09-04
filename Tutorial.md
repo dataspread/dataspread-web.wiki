@@ -103,9 +103,21 @@ You should be able to get the same results as below:
 ### Load Table and Use Relational Operators
 This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employee list from the past, and the modified table(indexed at G1) accounts for the current employee list. 
 
-What can we do if want to see all the newly hired employees? We can accomplish this task by using the `DIFFERENCE` operator. Click on cell `E7` and enter the below operator:
+Suppose we found an error in the employlist that Jesse should be Jessie instead. Now we need to update the table. Double click on the cell `A2` and change `Jesse` to `Jessie`.
 
-`=DIFFERENCE(G1:J3, A1:D4)`
+![Tutorial ChangeEmployee](./Images/DataSpread-TutorialChangeEmployee.png)
+
+Let's check if the update has gone through the database. We want to load this table to the sheet to see the changes. Select the range `I8:J10` and right click on the selected range. Move the cursor to the table menu and click on the link option.
+
+![Tutorial LoadTable](./Images/DataSpread-TutorialLoadTable.png)
+
+Select our table "employlist" and click on "ok". Our table with a range of `[3*2]` is shown in the selected region and `Jesse` is corrected to `Jessie`. Notice here we only load a small portion of the table, the size of that actual table is `[5*3]`.
+
+![Tutorial LoadedTable](./Images/DataSpread-TutorialLoadedTable.png)
+
+What can we do if want to see all the newly hired employees? We can accomplish this task by using the `DIFFERENCE` operator. Click on cell `D7` and enter the below operator:
+
+`=DIFFERENCE(G1:J4, A1:D5)`
 
 This value returned in cell `D7` is `[2*4]` which indicated that this is a table value with 2 rows and 4 columns. Next, type in the `Index` formula according to the below table:
 
@@ -115,15 +127,15 @@ This value returned in cell `D7` is `[2*4]` which indicated that this is a table
 |  8  | ... | `=INDEX(D7,0,1)` | `=INDEX(D7,0,2)` | `=INDEX(D7,0,3)` | `=INDEX(D7,0,4)` |
 |  9  | ... | `=INDEX(D7,1,1)` | `=INDEX(D7,1,2)` | `=INDEX(D7,1,3)` | `=INDEX(D7,1,4)` |
 
-The result shows the set difference of these two regions, which is, intuitively, the newly hired employees.
+The result shows the set difference of these two regions, which is, intuitively, the newly hired employees as below:
 
-TODO:\\ result screenshot
+![Tutorial Difference](./Images/DataSpread-TutorialDifference.png)
 
 Now we want to see the see all the hired employees including both previous and current. To achieve this goal, we can use the `UNION` operator. Put the below formula into cell `A11`:
 
 `=UNION(A1:A4, E7)`
 
-You will see a table value with `[5*4]` shown in cell `A11`. If you want to check the result of the `UNION`, Type in the `INDEX` formula according to the below table:
+You will see a table value with `[6*4]` shown in cell `A11`. If you want to check the result of the `UNION`, Type in the `INDEX` formula according to the below table:
 
 |      |         A         |         B         |         C         |         D         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
@@ -134,7 +146,7 @@ You will see a table value with `[5*4]` shown in cell `A11`. If you want to chec
 |  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,3)` |
 |  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,3)` |
 
-TODO:\\ You final sheet should be the same as below:
+![Tutorial Union](./Images/DataSpread-TutorialUnion.png)
 
 ### End
 By completing this tutorial, you are exposed to different functionalities that we provide in DataSpread. You can follow our [User Guide](Home) and explore more detailed functionalities.
