@@ -87,9 +87,9 @@ This query will return two rows which are Rhonda and Lee. Enter the four formula
 You should be able to get the same results as below.
 
 ### Load Table and Use Relational Operators
-This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employees from the past, and the modified table(indexed at G1) represents the current employees.
+This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employee list from the past, and the modified table(indexed at G1) represents the current employee list. 
 
-Click on cell `E7` and enter the below operator:
+What can we do if want to see all the newly hired employees? We can accomplish this task by using the `DIFFERENCE` operator. Click on cell `E7` and enter the below operator:
 
 `=DIFFERENCE(G1:J3, A1:D4)`
 
@@ -100,8 +100,8 @@ This value returned in cell `E7` is `[1*4]` which indicated that this is a table
 | ... | ... |        ...       |        ...       |        ...       |        ...       |
 |  8  | ... | `=INDEX(E7,0,1)` | `=INDEX(E7,0,2)` | `=INDEX(E7,0,3)` | `=INDEX(E7,0,3)` |
 
-The result shows the set difference of these two regions, which is, intuitively, the new employee.
-Now we want to see the all the previous and current employees' list. We can use a `UNION` operator for this task. Put the below formula into cell `A11`:
+The result shows the set difference of these two regions, which is, intuitively, the newly hired employees.
+Now we want to see the see all the hired employees including both previous and current. To achieve this goal, we can use the `UNION` operator. Put the below formula into cell `A11`:
 
 `=UNION(A1:A4, E7)`
 
