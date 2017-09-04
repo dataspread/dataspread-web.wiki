@@ -43,7 +43,7 @@ Now let's create some data on the sheet. Please copy the table below.
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 130000 |
 
-Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:C4`.
+Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:D4`.
 
 ![Tutorial Copy](./Images/DataSpread-TutorialCopy.png)
 
@@ -55,12 +55,11 @@ In the popup window, put your desired table name such as "employeelist" and clic
 
 ![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
-Please follow the previous steps again using the table below using range `G1:G3`. These two tables will be used for the next two sections.
+Please follow the previous steps again using the table below using range `G1:J3`. Name the table as "newemployeelist". These two tables will be used for the next two sections.
 
 | employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
-|  Jesse   |   IT   |  Paul      | 80000  |
-|  Mike    |  Sales |  Naomi     | 100000 |
+|  Jay     |   IT   |  Paul      | 100000 |
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 140000 |
 
@@ -89,3 +88,20 @@ You should be able to get the same results as below.
 
 ### Load Table and Use Relational Operators
 This last section will tell you how to load your created table and how to use the relational operators.
+
+`=DIFFERENCE(G1:J3, A1:D4)`
+
+|     |         A        |         B        |
+| --- | ---------------- | ---------------- |
+| ... |        ...       |        ...       |
+|  8  | `=INDEX(E4,0,1)` | `=INDEX(E4,0,2)` |
+|  9  | `=INDEX(E4,1,0)` | `=INDEX(E4,1,1)` |
+
+`=UNION(A1:A4, C10)`
+
+|     |         A        |         B        |
+| --- | ---------------- | ---------------- |
+| ... |        ...       |        ...       |
+|  8  | `=INDEX(E4,0,1)` | `=INDEX(E4,0,2)` |
+|  9  | `=INDEX(E4,1,0)` | `=INDEX(E4,1,1)` |
+
