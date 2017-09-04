@@ -105,6 +105,8 @@ Now we want to see the all the previous employee list. We can use a `UNION` oper
 
 `=UNION(A1:A4, E7)`
 
+You will see a table value with `[5*4]` shown in cell `A11`. If you want to check the result of the `UNION`, Type in the `INDEX` formula according to the below table:
+
 |      |         A         |         B         |         C         |         D         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
 |  ... |        ...        |        ...        |        ...        |        ...        |
@@ -114,3 +116,7 @@ Now we want to see the all the previous employee list. We can use a `UNION` oper
 |  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,3)` |
 |  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,3)` |
 
+You final sheet should be the same as below:
+
+### End
+By completing this tutorial, you are exposed to different functionalities that we provide in DataSpread. You can follow our [User Guide](Home) and explore more detailed functionalities.
