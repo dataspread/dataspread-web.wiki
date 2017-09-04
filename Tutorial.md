@@ -55,7 +55,7 @@ In the popup window, put your desired table name such as "employeelist" and clic
 
 ![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
-Please follow the previous steps again using the table below using range `G1:J3`. Name the table as "newemployeelist". These two tables will be used for the next two sections.
+Please copy the table below to the sheet using range `G1:J3` which will be used in the last section.
 
 | employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
