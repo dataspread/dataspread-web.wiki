@@ -111,7 +111,7 @@ Let's check if the update has gone through the database. We want to load this ta
 
 ![Tutorial LoadTable](./Images/DataSpread-TutorialLoadTable.png)
 
-Select our table "employlist" and click on "ok". Our table with a range of `[3*2]` is shown in the selected region and `Jesse` is corrected to `Jessie`. Notice here we only load a small portion of the table, the size of that actual table is `[5*3]`.
+Select our table "employlist" and click on "ok". Our table with a range of `[3 x 2]` is shown in the selected region and `Jesse` is corrected to `Jessie`. Notice here we only load a small portion of the table, the size of that actual table is `[5 x 3]`.
 
 ![Tutorial LoadedTable](./Images/DataSpread-TutorialLoadedTable.png)
 
@@ -119,7 +119,7 @@ What can we do if want to see all the newly hired employees? We can accomplish t
 
 `=DIFFERENCE(G1:J4, A1:D5)`
 
-This value returned in cell `D7` is `[2*4]` which indicated that this is a table value with 2 rows and 4 columns. Next, type in the `Index` formula according to the below table:
+This value returned in cell `D7` is `[2 x 4]` which indicated that this is a table value with 2 rows and 4 columns. Next, type in the `Index` formula according to the below table:
 
 |     | ... |         D        |         E        |         F        |         G        |
 | --- | --- | ---------------- | ---------------- | ---------------- | ---------------- |
@@ -133,9 +133,9 @@ The result shows the set difference of these two regions, which is, intuitively,
 
 Now we want to see the see all the hired employees including both previous and current. To achieve this goal, we can use the `UNION` operator. Put the below formula into cell `A11`:
 
-`=UNION(A1:D4, D7)`
+`=UNION(A1:D5, D7)`
 
-You will see a table value with `[6*4]` shown in cell `A11`. If you want to check the result of the `UNION`, Type in the `INDEX` formula according to the below table:
+You will see a table value with `[6 x 4]` shown in cell `A11`. If you want to check the result of the `UNION`, Type in the `INDEX` formula according to the below table:
 
 |      |         A         |         B         |         C         |         D         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
