@@ -133,7 +133,7 @@ The result shows the set difference of these two regions, which is, intuitively,
 
 Now we want to see the see all the hired employees including both previous and current. To achieve this goal, we can use the `UNION` operator. Put the below formula into cell `A11`:
 
-`=UNION(A1:A4, E7)`
+`=UNION(A1:D4, D7)`
 
 You will see a table value with `[6*4]` shown in cell `A11`. If you want to check the result of the `UNION`, Type in the `INDEX` formula according to the below table:
 
