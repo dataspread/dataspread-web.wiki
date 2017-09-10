@@ -13,19 +13,19 @@ When you open the application in the browser, you will be logged in as a guest w
 ![New Application](./Images/DataSpread-NewApplication.png)
 
 ### Register Account and Manage Book
-Click on the "Register" button on top-right, register with your unique username and password. 
+Click on the "Register" button on top-right, and register with your unique username and password. 
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
 
-Then, click on the "submit" button, and you will be automatically logged in with a new book opened. Next, Go to the "File" menu on top-left and select the "rename" option. 
+Then, click on the "submit" button, and you will be automatically logged in with a new book opened. Next, go to the "File" menu on top-left and select the "rename" option. 
 
 ![Tutorial Menu](./Images/DataSpread-TutorialMenu.png)
 
-Put a name for this book such as "tutorial" and Click on "save" button. 
+Put a name for this book such as "tutorial" and click on the "save" button. 
 
 ![Tutorial RenameBook](./Images/DataSpread-TutorialRenameBook.png)
 
-Go to the "File" menu again and select the "open" option. You should get a popup window with "tutorial" in the book list. 
+Go to the "File" menu again and select the "open" option. You should get a pop-up window with "tutorial" in the book list. 
 
 ![Tutorial CheckBook](./Images/DataSpread-TutorialCheckBook.png)
 
@@ -49,11 +49,11 @@ Select the cell A1 and use your paste shortcut to copy the data. The above table
 
 ![Tutorial Copy](./Images/DataSpread-TutorialCopy.png)
 
-Next, select the region `A1:C5` (Don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to the table and select the "create" option.
+Next, select the region `A1:C5` (don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to the table and select the "create" option.
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
-In the popup window, put your desired table name such as "employlist" and click on the "create" button. A Message with "Table EMPLOYEELIST is Successfully Created" will be shown and the format of the region should be changed as below. 
+In the popup window, put in your desired table name such as "employlist" and click on the "create" button. A message with "Table EMPLOYEELIST is Successfully Created" will be shown and the format of the region should be changed as below. 
 
 ![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
@@ -79,7 +79,7 @@ Press enter and DataSpread will evaluate with the value "107500" shown in cell `
 
 ![Tutorial Formula](./Images/DataSpread-TutorialFormula.png)
 
-Click on cell `D2` and change the value from `80000` to `90000`, you should see the formula value of cell `E2` changed to `110000`.
+Click on cell `D2` and change the value from `80000` to `90000`, and you should see the formula value of cell `E2` changed to `110000`.
 
 ![Tutorial ChangeSalary](./Images/DataSpread-TutorialChangeSalary.png)
 
@@ -111,7 +111,7 @@ Let's check if the update has gone through the database. We want to load this ta
 
 ![Tutorial LoadTable](./Images/DataSpread-TutorialLoadTable.png)
 
-Select our table "employlist" and click on "ok". Our table with a range of `[3 x 2]` is shown in the selected region and `Jesse` is corrected to `Jessie`. Notice here we only load a small portion of the table, the size of that actual table is `[5 x 3]`.
+Select our table "employlist" and click on "ok". Our table with a range of `[3 x 2]` is shown in the selected region and `Jesse` is corrected to `Jessie`. Notice here we only load a small portion of the table, and the size of that actual table is `[5 x 3]`.
 
 ![Tutorial LoadedTable](./Images/DataSpread-TutorialLoadedTable.png)
 
@@ -131,11 +131,11 @@ The result shows the set difference of these two regions, which is, intuitively,
 
 ![Tutorial Difference](./Images/DataSpread-TutorialDifference.png)
 
-Now we want to see the see all the hired employees including both previous and current. To achieve this goal, we can use the `UNION` operator. Put the below formula into cell `A11`:
+Now we want to see the see all the hired employees including both previous and current. To achieve this goal, we can use the `UNION` operator. Put the formula below into cell `A11`:
 
 `=UNION(A1:D5, D7)`
 
-You will see a table value with `[6 x 4]` shown in cell `A11`. If you want to check the result of the `UNION`, Type in the `INDEX` formula according to the below table:
+You will see a table value with `[6 x 4]` shown in cell `A11`. If you want to check the result of the `UNION`, type in the `INDEX` formula according to the below table:
 
 |      |         A         |         B         |         C         |         D         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
