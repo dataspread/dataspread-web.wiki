@@ -89,12 +89,12 @@ Let's see how to use the SQL query. Click on cell `A7` and enter the below query
 
 This query will return two rows which are Rhonda and Lee. Enter the four formulas accordingly from the table below.
 
-|     |         A        |         B        |
-| --- | ---------------- | ---------------- |
-| ... |        ...       |        ...       |
-|  8  | `=INDEX(A7,0,1)` | `=INDEX(A7,0,2)` |
-|  9  | `=INDEX(A7,1,0)` | `=INDEX(A7,1,1)` |
-|  9  | `=INDEX(A7,2,0)` | `=INDEX(A7,2,1)` |
+|     |        A       |        B       |
+| --- | -------------- | -------------- |
+| ... |       ...      |       ...      |
+|  8  | =INDEX(A7,0,1) | =INDEX(A7,0,2) |
+|  9  | =INDEX(A7,1,0) | =INDEX(A7,1,1) |
+|  9  | =INDEX(A7,2,0) | =INDEX(A7,2,1) |
 
 You should be able to get the same results as below:
 
