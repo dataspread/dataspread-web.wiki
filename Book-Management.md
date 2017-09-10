@@ -3,11 +3,11 @@ The books will be auto-saved once modified, the operations allowed are Load, Ren
 
 ![Book Operations](./Images/DataSpread-BookOperations.png)
 ### New Book
-Click on the "new" button, then a new book with auto generated book name will be created. 2 blank sheets are created in the new book. The book will not be saved if the user does not perform any action on the book.
+Select the "new" option, then a new book with auto-generated book name will be created. 2 blank sheets are created in the new book. The book will not be saved if the user does not perform any action on the book.
 
 ![New Book](./Images/DataSpread-NewBook.png)
 ### Rename
-To rename the book, click on the "Rename" button, put the table name and then click "save".
+To rename the book, Select the "Rename" option, put the table name and then click "save".
 
 ![Rename Book](./Images/DataSpread-RenameBook.png)
 ### Load and Delete Book
@@ -15,11 +15,11 @@ You can also delete your book from the open book window.
 
 ![Open Book](./Images/DataSpread-OpenBook.png)
 ### Import Book
-For import, DataSpread allows import of XLS/XLSX files as books. For export, click on the export and it will automatically download the excel version.
+For import, DataSpread allows import of XLS/XLSX files as books.
 
 ![Import Book](./Images/DataSpread-UploadBook.png)
 # Sheet operations
-The operations allowed are Save, Rename, Delete, Reorder, Import(CSV). All the sheet operations except import and export can be found on the left bottom of the book.
+The operations allowed are Save, Rename, Delete, Reorder, Import(CSV). All the sheet operations except import can be found on the left bottom of the book.
 
 ![Sheet Operations](./Images/DataSpread-SheetOperations.png)
 ### Save
