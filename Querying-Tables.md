@@ -1,5 +1,5 @@
 # SQL Queries
-Once a user have created the [Tables], they can query the table using SQL via the `SQL` function.
+Once a user have created the [[Tables|Tables Management]], they can query the table using SQL via the `SQL` function.
 The output of this function has the **Table** value type.
 
 ### Syntax
@@ -188,6 +188,3 @@ use the function `INDEX`, as in the example below.
 | **7** | `=INDEX(A5,1,1)` Jesse  | `=INDEX(A5,1,2)` IT    | `=INDEX(A5,1,3)` Paul |
 | **8** | `=INDEX(A5,2,1)` Mike   | `=INDEX(A5,2,2)` Sales | `=INDEX(A5,2,3)` Naomi |
 | **9** | `=INDEX(A5,3,1)` Rhonda | `=INDEX(A5,3,2)` Engr  | `=INDEX(A5,3,3)` Mel |
-
-
-[Tables]: [[Tables Management]]
