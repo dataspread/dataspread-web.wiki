@@ -145,6 +145,7 @@ You will see a table value with `[6 x 4]` shown in cell `A11`. If you want to ch
 |  14  | `=INDEX(A11,2,1)` | `=INDEX(A11,2,2)` | `=INDEX(A11,2,3)` | `=INDEX(A11,2,4)` |
 |  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,4)` |
 |  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,4)` |
+|  17  | `=INDEX(A11,5,1)` | `=INDEX(A11,5,2)` | `=INDEX(A11,5,3)` | `=INDEX(A11,5,4)` |
 
 Your final sheet should be the same as below:
 
