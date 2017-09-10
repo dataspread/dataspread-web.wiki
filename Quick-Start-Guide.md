@@ -140,11 +140,11 @@ You will see a table value with `[6 x 4]` shown in cell `A11`. If you want to ch
 |      |         A         |         B         |         C         |         D         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
 |  ... |        ...        |        ...        |        ...        |        ...        |
-|  12  | `=INDEX(A11,0,1)` | `=INDEX(A11,0,2)` | `=INDEX(A11,0,3)` | `=INDEX(A11,0,3)` |
-|  13  | `=INDEX(A11,1,1)` | `=INDEX(A11,1,2)` | `=INDEX(A11,1,3)` | `=INDEX(A11,1,3)` |
-|  14  | `=INDEX(A11,2,1)` | `=INDEX(A11,2,2)` | `=INDEX(A11,2,3)` | `=INDEX(A11,2,3)` |
-|  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,3)` |
-|  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,3)` |
+|  12  | `=INDEX(A11,0,1)` | `=INDEX(A11,0,2)` | `=INDEX(A11,0,3)` | `=INDEX(A11,0,4)` |
+|  13  | `=INDEX(A11,1,1)` | `=INDEX(A11,1,2)` | `=INDEX(A11,1,3)` | `=INDEX(A11,1,4)` |
+|  14  | `=INDEX(A11,2,1)` | `=INDEX(A11,2,2)` | `=INDEX(A11,2,3)` | `=INDEX(A11,2,4)` |
+|  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,4)` |
+|  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,4)` |
 
 Your final sheet should be the same as below:
 
