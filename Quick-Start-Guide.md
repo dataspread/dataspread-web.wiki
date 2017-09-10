@@ -137,14 +137,14 @@ Now we want to see the see all the hired employees including both previous and c
 
 You will see a table value with `[6 x 4]` shown in cell `A11`. If you want to check the result of the `UNION`, type in the `INDEX` formula according to the below table:
 
-|      |         A         |         B         |         C         |         D         |
-| ---- | ----------------- | ----------------- | ----------------- | ----------------- |
-|  ... |        ...        |        ...        |        ...        |        ...        |
-|  12  | `=INDEX(A11,0,1)` | `=INDEX(A11,0,2)` | `=INDEX(A11,0,3)` | `=INDEX(A11,0,3)` |
-|  13  | `=INDEX(A11,1,1)` | `=INDEX(A11,1,2)` | `=INDEX(A11,1,3)` | `=INDEX(A11,1,3)` |
-|  14  | `=INDEX(A11,2,1)` | `=INDEX(A11,2,2)` | `=INDEX(A11,2,3)` | `=INDEX(A11,2,3)` |
-|  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,3)` |
-|  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,3)` |
+|      |        A        |        B        |        C        |        D        |
+| ---- | --------------- | --------------- | --------------- | --------------- |
+|  ... |       ...       |       ...       |       ...       |       ...       |
+|  12  | =INDEX(A11,0,1) | =INDEX(A11,0,2) | =INDEX(A11,0,3) | =INDEX(A11,0,3) |
+|  13  | =INDEX(A11,1,1) | =INDEX(A11,1,2) | =INDEX(A11,1,3) | =INDEX(A11,1,3) |
+|  14  | =INDEX(A11,2,1) | =INDEX(A11,2,2) | =INDEX(A11,2,3) | =INDEX(A11,2,3) |
+|  15  | =INDEX(A11,3,1) | =INDEX(A11,3,2) | =INDEX(A11,3,3) | =INDEX(A11,3,3) |
+|  16  | =INDEX(A11,4,1) | =INDEX(A11,4,2) | =INDEX(A11,4,3) | =INDEX(A11,4,3) |
 
 Your final sheet should be the same as below:
 
