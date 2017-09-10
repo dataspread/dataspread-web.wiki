@@ -94,7 +94,7 @@ This query will return two rows which are Rhonda and Lee. Enter the four formula
 | ... |        ...       |        ...       |
 |  8  | `=INDEX(A7,0,1)` | `=INDEX(A7,0,2)` |
 |  9  | `=INDEX(A7,1,0)` | `=INDEX(A7,1,1)` |
-|  9  | `=INDEX(A7,2,0)` | `=INDEX(A7,2,1)` |
+|  10  | `=INDEX(A7,2,0)` | `=INDEX(A7,2,1)` |
 
 You should be able to get the same results as below:
 
