@@ -1,5 +1,5 @@
 The tables functionality enables users to declare a region of the spreadsheet synced with a relational table in the underlying database. DataSpread adds a context menu to deal with tables as shown in the following figure. 
-We next detail the operations that a user can perform using this context menu. All the table operations act on a selected region.
+We will talk about those operations that a user can perform using this context menu in the below sections. All the table operations act on a selected region.
 
 ![Table Operations](./Images/DataSpread-TableOperations.png)
 
