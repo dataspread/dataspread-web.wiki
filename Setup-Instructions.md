@@ -1,6 +1,6 @@
 You can directly use DataSpread via our cloud-hosted [site][siteinfo].
 
-To host DataSpread locally, you can either use one of the pre-build war files available [here][warlink], or build the war file yourself from the source.
+To host DataSpread locally, you can either use one of the pre-built war files available [here][warlink], or build the war file yourself from the source.
 
 ### Required Software
 
@@ -30,7 +30,7 @@ To host DataSpread locally, you can either use one of the pre-build war files av
 
 3. Install Apache Tomcat. You can use the guide [here][tomcat_install]. Make a note of the directory where tomcat is installed. This directory is known as `TOMCAT_HOME` in all documentation. 
 
-4. Update the Tomcat configuration. You need to update the following two files, which are present in `conf` folder under `TOMCAT_HOME` folder.  
+4. Update the Tomcat configuration. You need to update the following two files, which are present in the `conf` folder under `TOMCAT_HOME` folder.  
 
     1. `web.xml` by adding the following text at the end of the file before the closing XML tag.   
 	```
