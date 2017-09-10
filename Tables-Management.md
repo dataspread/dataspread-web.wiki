@@ -10,7 +10,7 @@ Users can create a relational table from the spreadsheet cells. For this first s
 Link a table means to display data from an existing database to the sheet in the selected region. To declare a region on the spreadsheet as mapped with a table from the underlying database, select an area on the spreadsheet and choose the link option. Selecting the link option brings up a dialog to pick a table to be associated with the selected area.   
  
 ### Unlink a table 
-Select any cell from the table and choose the unlink operation to remove the association between the table area and the table from the underlying database. Notice here that the table in the database is not deleted, this action only remove the link between the sheet and the table.
+Select any cell from the table and choose the unlink operation to remove the association between the table area and the table from the underlying database. Notice here that the table in the database is not deleted, this action only removes the link between the sheet and the table.
 
 ### Append/Delete rows
 To add rows to a table, select cells organized as rows just below a linked table and choose the append rows option. To remove a tuple select a tuple from the table and choose delete row option. 
