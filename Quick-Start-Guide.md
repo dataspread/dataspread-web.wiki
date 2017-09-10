@@ -1,4 +1,4 @@
-This tutorial aims to give you a brief overview of what DataSpread provides you which covers some basic operations and database functions. By completing this tutorial, you should have a basic idea about the features supported by DataSpread. For more details, refer to our [User Guide](Home).
+This tutorial aims to give you a brief overview of what DataSpread provides you. We will cover some basic operations and database functions. By completing this tutorial, you should have a basic idea about the features supported by DataSpread. For more details, refer to our [User Guide](Home).
 
 
 
