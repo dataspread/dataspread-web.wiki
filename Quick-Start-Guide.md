@@ -53,7 +53,7 @@ Next, select the region `A1:C5` (don't include the salary column) and right clic
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
-In the popup window, put in your desired table name such as "employlist" and click on the "create" button. A message with "Table EMPLOYEELIST is Successfully Created" will be shown and the format of the region should be changed as below. 
+In the popup window, put in your desired table name such as "employlist" and click on "create". A message with "Table EMPLOYEELIST is Successfully Created" will be shown and the format of the region should be changed as below. 
 
 ![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
