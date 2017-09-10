@@ -8,7 +8,7 @@ Click on the register button and put your username and password. Then click on s
 ![Register](./Images/DataSpread-RegisterUser.png)
 
 ### Login
-Click on the button that shows admin or your last login username, a new dialog window will open. Put your username and password and click on login. If the login is successful, you will be login into your account directly. Otherwise, you will receive some error message on the dialog.
+Click on the button that shows admin or your last used username, a new dialog window will open. Put your username and password and click on login. If the login is successful, you will be login into your account directly. Otherwise, you will receive some error message on the dialog.
 
 ![Login](./Images/DataSpread-LoginUser.png)
 
