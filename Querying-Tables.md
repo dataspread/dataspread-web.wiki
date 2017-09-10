@@ -1,5 +1,5 @@
 # SQL Queries
-Once a user have created the [[Tables|Tables Management]], they can query the table using SQL via the `SQL` function.
+Once a user has created the [[Tables|Tables Management]], they can query the table using SQL via the `SQL` function.
 The output of this function has the **Table** value type.
 
 ### Syntax
@@ -28,7 +28,7 @@ Assume that the following table named *EmployeeList* has been created.
 |  Lanisha |  Engr  |
 
 After entering the formula `=SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'")` into cell A1, it will display the value [3x2].
-The displayed value indicates that the cell contains a **Table** value, within which there are
+The displayed value indicates that the cell contains a **Table** value, of which there are
 3 rows and 2 columns/attributes. In order to view the entries inside the table value, one must
 use the function `INDEX`, as in the example below.
 
@@ -140,7 +140,7 @@ Consider the following worksheet.
 | **4** |  Rhonda  |  Engr  |  Mel       |
 
 After entering the formula `=PROJECT(A1:C4, "Supervisor", "Employee")` into cell A5, it will display the value [3 x 2].
-The displayed value indicates that the cell contains a **Table** value, within which there are
+The displayed value indicates that the cell contains a **Table** value, of which there are
 3 rows and 2 columns/attributes. In order to view the entries inside the table value, one must
 use the function `INDEX`, as in the example below.
 
@@ -177,7 +177,7 @@ Consider the following worksheet.
 | **4** |  Rhonda  |  Engr  |  Mel       |
 
 After entering the formula `=RENAME(A1:C4, "Dept", "Team")` into cell A5, it will display the value [3 x 3].
-The displayed value indicates that the cell contains a **Table** value, within which there are
+The displayed value indicates that the cell contains a **Table** value, of which there are
 3 rows and 3 columns/attributes. In order to view the entries inside the table value, one must
 use the function `INDEX`, as in the example below.
 
