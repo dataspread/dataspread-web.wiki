@@ -1,12 +1,12 @@
 # SQL Queries
-Once a user has created the [[Tables|Tables Management]], they can query the table using SQL via the `SQL` function.
+Once a user has created a [[table|Tables Management]], they can query the table using SQL via the `SQL` function.
 The output of this function has the **Table** value type.
 
 ### Syntax
 
     SQL(query, [param1], ...)
 
-The query and the params must be **String** values.
+The query and the parameterss must be **String** values.
 (We hope to support Number and other types of parameters in future releases.)
 The query must be a single SQL SELECT statement, possibly containing `?`.
 When `?` exists in the query, the query is treated like a SQL prepared statement,
@@ -27,8 +27,8 @@ Assume that the following table named *EmployeeList* has been created.
 |  Lee     |  Engr  |
 |  Lanisha |  Engr  |
 
-After entering the formula `=SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'")` into cell A1, it will display the value [3x2].
-The displayed value indicates that the cell contains a **Table** value, of which there are
+After entering the formula `=SQL("SELECT * FROM EmployeeList WHERE Dept = 'Engr'")` into cell A1, it will display the value "[3x2]".
+This value indicates that the cell contains a **Table** value, of which there are
 3 rows and 2 columns/attributes. In order to view the entries inside the table value, one must
 use the function `INDEX`, as in the example below.
 
@@ -40,7 +40,7 @@ use the function `INDEX`, as in the example below.
 | **4** | `=INDEX(A1,2,1)` Lee      | `=INDEX(A1,2,2)` Engr |
 | **5** | `=INDEX(A1,3,1)` Lanisha  | `=INDEX(A1,3,2)` Engr |
 
-One can also call `SQL` on the result of these operations directly.
+A user can also call `SQL` on the result of these operations directly.
 
 |       |    A    |
 | ----- | ------- |
