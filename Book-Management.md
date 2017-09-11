@@ -1,13 +1,13 @@
 # Book operations
-The books will be auto-saved once modified, the operations allowed are Load, Rename, Delete and Import(XLS, XLSX). All the operations can be found under the file menu.
+The books will be auto-saved once modified. The operations allowed are Load, Rename, Delete and Import(XLS, XLSX). All the operations can be found under the file menu.
 
 ![Book Operations](./Images/DataSpread-BookOperations.png)
 ### New Book
-Select the "new" option, then a new book with auto-generated book name will be created. 2 blank sheets are created in the new book. The book will not be saved if the user does not perform any action on the book.
+Select the "new" option, and a new book with an auto-generated book name will be created. 2 blank sheets are created in the new book. The book will not be saved if the user does not perform any action on the book.
 
 ![New Book](./Images/DataSpread-NewBook.png)
 ### Rename
-To rename the book, Select the "Rename" option, put the table name and then click "save".
+To rename the book, Select the "Rename" option, input the table name, and then click "save".
 
 ![Rename Book](./Images/DataSpread-RenameBook.png)
 ### Load and Delete Book
