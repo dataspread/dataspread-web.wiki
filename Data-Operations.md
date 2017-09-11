@@ -19,4 +19,4 @@ DataSpread is an Excel like application and therefore it provides most of the co
 ### Editing & Formatting
 The top bar is similar to Excel and it provides most of the basic formatting and editing options.
 ### Formula
-Similar to Excel formulae, click on the cell and type the formula with an equal sign ("=") at first which indicates that this is a formula.
+Similar to Excel formulae, click on the cell and type the formula with an equal sign ("=") at the beginning.
