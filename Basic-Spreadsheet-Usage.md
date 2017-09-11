@@ -1,5 +1,5 @@
 Here, we describe basic spreadsheet functionality that will help you get started with DataSpread.
-For basic concepts and operations, please take a reference to the [Google Sheets User Guide]. We provide most of the functionalities and we share the similarity of the interface.
+For basic concepts and operations, please reference the [Google Sheets User Guide]. We provide most of the functionalities of Google Sheets and we have a similar interface.
 
 ![New Application](./Images/DataSpread-NewApplication.png)
 
