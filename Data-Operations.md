@@ -1,5 +1,5 @@
 # Row/Column operations
-The operations allowed are Insert, Delete, Cut, Copy and Paste.
+The operations allowed are Insert, Delete, Cut, Copy, and Paste.
 For insert and delete, formula shifting is automatically handled.
 
 ### Row/Column & Cells Operations
