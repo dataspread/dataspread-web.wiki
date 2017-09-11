@@ -7,37 +7,37 @@ Select the "new" option, and a new book with an auto-generated book name will be
 
 ![New Book](./Images/DataSpread-NewBook.png)
 ### Rename
-To rename the book, Select the "Rename" option, input the table name, and then click "save".
+To rename the book, select the "Rename" option, input the table name, and then click "save".
 
 ![Rename Book](./Images/DataSpread-RenameBook.png)
 ### Load and Delete Book
-You can also delete your book from the open book window.
+Upon selecting the "Open" option, the user can open or delete a book by selecting the appropriate button at the bottom of the window.
 
 ![Open Book](./Images/DataSpread-OpenBook.png)
 ### Import Book
-For import, DataSpread allows import of XLS/XLSX files as books.
+DataSpread allows importation of XLS/XLSX files as books.
 
 ![Import Book](./Images/DataSpread-UploadBook.png)
 # Sheet operations
-The operations allowed are Save, Rename, Delete, Reorder, Import(CSV). All the sheet operations except import can be found on the left bottom of the book.
+The operations allowed are Save, Rename, Delete, Reorder, and Import(CSV). All the sheet operations except "Import" can be found at the bottom left corner of the book.
 
 ![Sheet Operations](./Images/DataSpread-SheetOperations.png)
 ### Save
 The sheet is auto saved all the time. You can also save the sheet manually.
 ### Add Sheet
-Click on the green "add" button located on the left bottom, and a new sheet will be created in the sheet bar. 
+Click on the green "add" button located on the bottom left of the screen, and a new sheet will be created in the sheet bar. 
 
 ![Add Sheet](./Images/DataSpread-AddSheet.png)
 ### Switch Sheet
-To switch the sheet, just click on the sheet you want from the sheet bar.
+To switch sheets, just click on the sheet you want to view from the sheet bar.
 
 ![Switch Sheet](./Images/DataSpread-SwitchSheet.png)
 ### Rename Sheet
-Right-click on the sheet from the sheet bar you want to rename and click on rename, type the new name and press enter. You can also double click on the sheet from the sheet bar to rename the sheet. We don't allow same sheet names in a single book.
+Right-click on the sheet from the sheet bar that you want to rename, click on "Rename", type the new name, and press enter. You can also double click on the sheet from the sheet bar to rename the sheet. We don't allow same sheet names in a single book.
 
 ![Rename Sheet](./Images/DataSpread-RenameSheet.png)
 ### Delete Sheet
-Right click on the sheet from the sheet bar, and choose "delete" to delete the sheet. 
+Right click on the sheet from the sheet bar, and choose "Delete" to delete the sheet. 
 ### Reorder Sheet
 Right click on the sheet that you want to reorder, and you can choose to move left or right accordingly.
 ### Import & Export Sheet
