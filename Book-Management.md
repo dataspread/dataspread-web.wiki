@@ -29,7 +29,7 @@ Click on the green "add" button located on the bottom left of the screen, and a 
 
 ![Add Sheet](./Images/DataSpread-AddSheet.png)
 ### Switch Sheet
-To switch sheets, just click on the sheet you want to view from the sheet bar.
+To switch sheets, click the second icon in the bottom left that looks like a list and click on the sheet you want to view from the sheet bar.
 
 ![Switch Sheet](./Images/DataSpread-SwitchSheet.png)
 ### Rename Sheet
