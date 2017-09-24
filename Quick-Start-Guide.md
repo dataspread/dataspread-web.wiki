@@ -13,7 +13,7 @@ _**Step 1:**_ When you open the application/[web-hosted site][site] in the brows
 ![New Application](./Images/DataSpread-NewApplication.png)
 
 ### 1. Register Account and Manage Book
-Click on the "Register" button on top-right, and register with your unique username and password. 
+_**Step 2:**_ Click on the "Register" button on top-right, and register with your unique username and password. 
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
 
