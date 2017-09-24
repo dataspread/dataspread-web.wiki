@@ -17,26 +17,26 @@ _**Step 2:**_ Click on the "Register" button on top-right, and register with you
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
 
-Then, click on the "submit" button, and you will be automatically logged in with a new book opened. Next, go to the "File" menu on top-left and select the "rename" option. 
+_**Step 3:**_ Then, click on the "submit" button, and you will be automatically logged in with a new book opened. Next, go to the "File" menu on top-left and select the "rename" option. 
 
 ![Tutorial Menu](./Images/DataSpread-TutorialMenu.png)
 
-Put a name for this book such as "tutorial" and click on the "save" button. 
+_**Step 4:**_ Put a name for this book such as "tutorial" and click on the "save" button. 
 
 ![Tutorial RenameBook](./Images/DataSpread-TutorialRenameBook.png)
 
-Go to the "File" menu again and select the "open" option. You should get a pop-up window with "tutorial" in the book list. 
+_**Step 5:**_ Go to the "File" menu again and select the "open" option. You should get a pop-up window with "tutorial" in the book list. 
 
 ![Tutorial CheckBook](./Images/DataSpread-TutorialCheckBook.png)
 
-Let's check out some sheet operations. Click on the green "+" button on bottom-left which will create a new sheet. 
+_**Step 6:**_ Let's check out some sheet operations. Click on the green "+" button on bottom-left which will create a new sheet. 
 
 ![Tutorial AddSheet](./Images/DataSpread-TutorialAddSheet.png)
 
-Double click on "sheet3" which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm the action.
+_**Step 7:**_ Double click on "sheet3" which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm the action.
 
 ### 2. Copy Data and Create Table
-Now let's create some data on the sheet. Please copy the table below.
+_**Step 8:**_ Now let's create some data on the sheet. Please copy the table below.
 
 | employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
@@ -45,19 +45,19 @@ Now let's create some data on the sheet. Please copy the table below.
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 130000 |
 
-Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:D5`.
+_**Step 9:**_ Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:D5`.
 
 ![Tutorial Copy](./Images/DataSpread-TutorialCopy.png)
 
-Next, select the region `A1:C5` (don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to the table and select the "create" option.
+_**Step 10:**_ Next, select the region `A1:C5` (don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to the table and select the "create" option.
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
-In the popup window, put in your desired table name such as "employlist" and click on "create". A message with "Table EMPLOYLIST is Successfully Created" will be shown and the format of the region should be changed as below. 
+_**Step 11:**_ In the popup window, put in your desired table name such as "employlist" and click on "create". A message with "Table EMPLOYLIST is Successfully Created" will be shown and the format of the region should be changed as below. 
 
 ![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
-Please copy the table below to the sheet using range `G1:J4` which will be used in the last section.
+_**Step 12:**_ Please copy the table below to the sheet using range `G1:J4` which will be used in the last section.
 
 | employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
@@ -71,7 +71,7 @@ You final sheet should be the same as below:
 
 ### 3. Formula and Query Table
 This section will teach you how to use formulae and execute SQL queries in DataSpread.
-Click on cell `E1` and type in "Avg(Salary)". Click on cell `E2` and enter the below formula:
+_**Step 13:**_ Click on cell `E1` and type in "Avg(Salary)". Click on cell `E2` and enter the below formula:
 
 `=AVERAGE(D2:D5)`
 
@@ -79,15 +79,15 @@ Press enter and DataSpread will evaluate with the value "107500" shown in cell `
 
 ![Tutorial Formula](./Images/DataSpread-TutorialFormula.png)
 
-Click on cell `D2` and change the value from `80000` to `90000`, and you should see the formula value of cell `E2` changed to `110000`.
+_**Step 14:**_ Click on cell `D2` and change the value from `80000` to `90000`, and you should see the formula value of cell `E2` changed to `110000`.
 
 ![Tutorial ChangeSalary](./Images/DataSpread-TutorialChangeSalary.png)
 
-Let's see how to use the SQL query. Click on cell `A7` and enter the below query:
+_**Step 15:**_ Let's see how to use the SQL query. Click on cell `A7` and enter the below query:
 
 `=SQL("SELECT employee,dept FROM employlist WHERE dept = 'Engr'")` 
 
-This query will return two rows which are Rhonda and Lee. Enter the four formulas accordingly from the table below.
+_**Step 16:**_ This query will return two rows which are Rhonda and Lee. Enter the four formulas accordingly from the table below.
 
 |     |         A        |         B        |
 | --- | ---------------- | ---------------- |
@@ -103,23 +103,23 @@ You should be able to get the same results as below:
 ### 4. Load Table and Use Relational Operators
 This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employee list from the past, and the modified table(indexed at G1) accounts for the current employee list. 
 
-Suppose we found an error in the employlist that Jesse should be Jessie instead. Now we need to update the table. Double click on the cell `A2` and change `Jesse` to `Jessie`.
+_**Step 17:**_ Suppose we found an error in the employlist that Jesse should be Jessie instead. Now we need to update the table. Double click on the cell `A2` and change `Jesse` to `Jessie`.
 
 ![Tutorial ChangeEmployee](./Images/DataSpread-TutorialChangeEmployee.png)
 
-Let's check if the update has gone through the database. We want to load this table to the sheet to see the changes. Select the range `I8:J10` and right click on the selected range. Move the cursor to the table menu and click on the link option.
+_**Step 18:**_ Let's check if the update has gone through the database. We want to load this table to the sheet to see the changes. Select the range `I8:J10` and right click on the selected range. Move the cursor to the table menu and click on the link option.
 
 ![Tutorial LoadTable](./Images/DataSpread-TutorialLoadTable.png)
 
-Select our table "employlist" and click on "ok". Our table with a range of `[3 x 2]` is shown in the selected region and `Jesse` is corrected to `Jessie`. Notice here we only load a small portion of the table, and the size of that actual table is `[5 x 3]`.
+_**Step 19:**_ Select our table "employlist" and click on "ok". Our table with a range of `[3 x 2]` is shown in the selected region and `Jesse` is corrected to `Jessie`. Notice here we only load a small portion of the table, and the size of that actual table is `[5 x 3]`.
 
 ![Tutorial LoadedTable](./Images/DataSpread-TutorialLoadedTable.png)
 
-What can we do if want to see all the newly hired employees? We can accomplish this task by using the `DIFFERENCE` operator. Click on cell `D7` and enter the below operator:
+_**Step 20:**_ What can we do if want to see all the newly hired employees? We can accomplish this task by using the `DIFFERENCE` operator. Click on cell `D7` and enter the below operator:
 
 `=DIFFERENCE(G1:J4, A1:D5)`
 
-This value returned in cell `D7` is `[2 x 4]` which indicated that this is a table value with 2 rows and 4 columns. Next, type in the `Index` formula according to the below table:
+_**Step 21:**_ This value returned in cell `D7` is `[2 x 4]` which indicated that this is a table value with 2 rows and 4 columns. Next, type in the `Index` formula according to the below table:
 
 |     | ... |         D        |         E        |         F        |         G        |
 | --- | --- | ---------------- | ---------------- | ---------------- | ---------------- |
@@ -131,11 +131,11 @@ The result shows the set difference of these two regions, which is, intuitively,
 
 ![Tutorial Difference](./Images/DataSpread-TutorialDifference.png)
 
-Now we want to see the see all the hired employees including both previous and current. To achieve this goal, we can use the `UNION` operator. Put the formula below into cell `A11`:
+_**Step 22:**_ Now we want to see the see all the hired employees including both previous and current. To achieve this goal, we can use the `UNION` operator. Put the formula below into cell `A11`:
 
 `=UNION(A1:D5, D7)`
 
-You will see a table value with `[6 x 4]` shown in cell `A11`. If you want to check the result of the `UNION`, type in the `INDEX` formula according to the below table:
+_**Step 23:**_ You will see a table value with `[6 x 4]` shown in cell `A11`. If you want to check the result of the `UNION`, type in the `INDEX` formula according to the below table:
 
 |      |         A         |         B         |         C         |         D         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
