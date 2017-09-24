@@ -1,7 +1,7 @@
 This tutorial aims to give you a brief overview of what DataSpread provides you. We will cover some basic operations and database functions. By completing this tutorial, you should have a basic idea about the features supported by DataSpread. For more details, refer to our [User Guide](Home).
 
 
-1. [Start][1-start]
+1. [Start][#1-start]
 2. [Register Account and Manage Book](#2-register-account-and-manage-book)
 3. [Copy Data and Create Table](#3-copy-data-and-create-table)
 4. [Formula and Query Table](#4-formula-and-qeury-table)
