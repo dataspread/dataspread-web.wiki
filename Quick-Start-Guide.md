@@ -12,7 +12,7 @@ When you open the application in the browser, you will be logged in as a guest w
 
 ![New Application](./Images/DataSpread-NewApplication.png)
 
-### Register Account and Manage Book
+### 1. Register Account and Manage Book
 Click on the "Register" button on top-right, and register with your unique username and password. 
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
@@ -69,7 +69,7 @@ You final sheet should be the same as below:
 
 ![Tutorial FinalTable](./Images/DataSpread-TutorialFinalTable.png)
 
-### Formula and Query Table
+### 2. Formula and Query Table
 This section will teach you how to use formulae and execute SQL queries in DataSpread.
 Click on cell `E1` and type in "Avg(Salary)". Click on cell `E2` and enter the below formula:
 
