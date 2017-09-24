@@ -1,18 +1,18 @@
 This tutorial aims to give you a brief overview of what DataSpread provides you. We will cover some basic operations and database functions. By completing this tutorial, you should have a basic idea about the features supported by DataSpread. For more details, refer to our [User Guide](Home).
 
 
+1. [Start][1-start]
+2. [Register Account and Manage Book](#2-register-account-and-manage-book)
+3. [Copy Data and Create Table](#3-copy-data-and-create-table)
+4. [Formula and Query Table](#4-formula-and-qeury-table)
+5. [Load Table and Use Relational Operators](#5-load-table-and-use-relational-operators)
 
-1. [Register Account and Manage Book](#1-register-account-and-manage-book)
-2. [Copy Data and Create Table](#2-copy-data-and-create-table)
-3. [Formula and Query Table](#3-formula-and-qeury-table)
-4. [Load Table and Use Relational Operators](#4-load-table-and-use-relational-operators)
-
-### Start
+### 1. Start
 _**Step 1:**_ When you open the application/[web-hosted site][site] in the browser, you will be logged in as a guest with a new book opened in the application.
 
 ![New Application](./Images/DataSpread-NewApplication.png)
 
-### 1. Register Account and Manage Book
+### 2. Register Account and Manage Book
 _**Step 2:**_ Click on the "Register" button on top-right, and register with your unique username and password. 
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
@@ -35,7 +35,7 @@ _**Step 6:**_ Let's check out some sheet operations. Click on the green "+" butt
 
 _**Step 7:**_ Double click on "sheet3" which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm the action.
 
-### 2. Copy Data and Create Table
+### 3. Copy Data and Create Table
 _**Step 8:**_ Now let's create some data on the sheet. Please copy the table below.
 
 | employee |  dept  | supervisor | salary |
@@ -69,7 +69,7 @@ You final sheet should be the same as below:
 
 ![Tutorial FinalTable](./Images/DataSpread-TutorialFinalTable.png)
 
-### 3. Formula and Query Table
+### 4. Formula and Query Table
 This section will teach you how to use formulae and execute SQL queries in DataSpread.
 _**Step 13:**_ Click on cell `E1` and type in "Avg(Salary)". Click on cell `E2` and enter the below formula:
 
@@ -100,7 +100,7 @@ You should be able to get the same results as below:
 
 ![Tutorial SQL](./Images/DataSpread-TutorialSQL.png)
 
-### 4. Load Table and Use Relational Operators
+### 5. Load Table and Use Relational Operators
 This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employee list from the past, and the modified table(indexed at G1) accounts for the current employee list. 
 
 _**Step 17:**_ Suppose we found an error in the employlist that Jesse should be Jessie instead. Now we need to update the table. Double click on the cell `A2` and change `Jesse` to `Jessie`.
