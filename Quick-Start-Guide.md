@@ -2,7 +2,7 @@ This tutorial aims to give you a brief overview of what DataSpread provides you.
 
 
 
-1. [Register Account and Manage Book](#1.register-account-and-manage-book)
+1. [Register Account and Manage Book](#1.-register-account-and-manage-book)
 2. [Copy Data and Create Table](#copy-data-and-create-table)
 3. [Formula and Query Table](#formula-and-qeury-table)
 4. [Load Table and Use Relational Operators](#load-table-and-use-relational-operators)
