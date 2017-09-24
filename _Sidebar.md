@@ -1,5 +1,5 @@
-### [[Home]]
-# [[Quick Start Guide]]
+# [[Home]]
+### [[Quick Start Guide]]
 1. [[Introduction]]
 2. [[Setup Instructions]]
 3. [[Basic Spreadsheet Usage]]
