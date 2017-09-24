@@ -1,4 +1,5 @@
 # [[Home]]
+0. [[Quick Start Guide]]
 1. [[Introduction]]
 2. [[Setup Instructions]]
 3. [[Basic Spreadsheet Usage]]
@@ -8,4 +9,3 @@
 4. [[Tables Management]]
 5. [[Formulae Using Tables]]
 6. [[Querying Tables]]
-### [[Quick Start Guide]]
