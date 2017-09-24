@@ -8,7 +8,7 @@ This tutorial aims to give you a brief overview of what DataSpread provides you.
 4. [Load Table and Use Relational Operators](#4-load-table-and-use-relational-operators)
 
 ### Start
-When you open the application/[web-hosted site][site] in the browser, you will be logged in as a guest with a new book opened in the application.
+When you open the application/ [web-hosted site][site] in the browser, you will be logged in as a guest with a new book opened in the application.
 
 ![New Application](./Images/DataSpread-NewApplication.png)
 
