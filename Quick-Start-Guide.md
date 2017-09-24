@@ -69,7 +69,7 @@ You final sheet should be the same as below:
 
 ![Tutorial FinalTable](./Images/DataSpread-TutorialFinalTable.png)
 
-### 2. Formula and Query Table
+### 3. Formula and Query Table
 This section will teach you how to use formulae and execute SQL queries in DataSpread.
 Click on cell `E1` and type in "Avg(Salary)". Click on cell `E2` and enter the below formula:
 
@@ -100,7 +100,7 @@ You should be able to get the same results as below:
 
 ![Tutorial SQL](./Images/DataSpread-TutorialSQL.png)
 
-### Load Table and Use Relational Operators
+### 4. Load Table and Use Relational Operators
 This last section will tell you how to load your created table and how to use the relational operators. We will use the previous two tables from above as examples. The original table(indexed at A1) represents the employee list from the past, and the modified table(indexed at G1) accounts for the current employee list. 
 
 Suppose we found an error in the employlist that Jesse should be Jessie instead. Now we need to update the table. Double click on the cell `A2` and change `Jesse` to `Jessie`.
