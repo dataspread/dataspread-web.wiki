@@ -3,9 +3,9 @@ This tutorial aims to give you a brief overview of what DataSpread provides you.
 
 
 1. [Register Account and Manage Book](#1-register-account-and-manage-book)
-2. [Copy Data and Create Table](#copy-data-and-create-table)
-3. [Formula and Query Table](#formula-and-qeury-table)
-4. [Load Table and Use Relational Operators](#load-table-and-use-relational-operators)
+2. [Copy Data and Create Table](#2-copy-data-and-create-table)
+3. [Formula and Query Table](#3-formula-and-qeury-table)
+4. [Load Table and Use Relational Operators](#4-load-table-and-use-relational-operators)
 
 ### Start
 When you open the application in the browser, you will be logged in as a guest with a new book opened in the application.
@@ -35,7 +35,7 @@ Let's check out some sheet operations. Click on the green "+" button on bottom-l
 
 Double click on "sheet3" which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm the action.
 
-### Copy Data and Create Table
+### 2. Copy Data and Create Table
 Now let's create some data on the sheet. Please copy the table below.
 
 | employee |  dept  | supervisor | salary |
