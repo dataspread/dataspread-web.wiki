@@ -13,7 +13,7 @@ You can directly use DataSpread via our cloud-hosted [site][siteinfo].
     1. [[Book Management]]
     2. [[Data Operations]]
     3. [[User Management]]
-4. [[Tables Management]]
+4. [[Table Management]]
 5. [[Formulae Using Tables]]
 6. [[Querying Tables]]
 
