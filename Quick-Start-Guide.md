@@ -2,7 +2,7 @@ This tutorial aims to give you a brief overview of what DataSpread provides you.
 
 
 
-1. [Register Account and Manage Book](#1.-register-account-and-manage-book)
+1. [Register Account and Manage Book](#register-account-and-manage-book)
 2. [Copy Data and Create Table](#copy-data-and-create-table)
 3. [Formula and Query Table](#formula-and-qeury-table)
 4. [Load Table and Use Relational Operators](#load-table-and-use-relational-operators)
@@ -12,7 +12,7 @@ When you open the application in the browser, you will be logged in as a guest w
 
 ![New Application](./Images/DataSpread-NewApplication.png)
 
-### 1. Register Account and Manage Book
+1. ### Register Account and Manage Book
 Click on the "Register" button on top-right, and register with your unique username and password. 
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
