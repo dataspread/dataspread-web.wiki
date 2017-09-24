@@ -12,7 +12,7 @@ When you open the application in the browser, you will be logged in as a guest w
 
 ![New Application](./Images/DataSpread-NewApplication.png)
 
-1. ### Register Account and Manage Book
+### 1. Register Account and Manage Book
 Click on the "Register" button on top-right, and register with your unique username and password. 
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
