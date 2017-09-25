@@ -1,4 +1,4 @@
-This tutorial aims to give you a brief overview of what DataSpread provides you. We will cover some basic operations and database functions. By completing this tutorial, you should have a basic idea about the features supported by DataSpread. For more details, refer to our [User Guide](Home).
+This tutorial aims to give you a brief overview of what DataSpread provides, spanning basic operations and formula specification to more complex relational operations. After completing this tutorial, you should have a basic idea of DataSpread's key features. For more details, please refer our [User Guide](Home).
 
 
 1. [Start](#1-start)
@@ -8,35 +8,35 @@ This tutorial aims to give you a brief overview of what DataSpread provides you.
 5. [Load Table and Use Relational Operators](#5-load-table-and-use-relational-operators)
 
 ### 1. Start
-_**Step 1:**_ When you open the application/[web-hosted site][site] in the browser, you will be logged in as a guest with a new book opened in the application.
+_**Step 1:**_ When you open the application (if you installed DataSpread locally) or [our web-hosted site][site] in the browser, you will be logged in as a guest user, with a new book open within our application.
 
 ![New Application](./Images/DataSpread-NewApplication.png)
 
-### 2. Register Account and Manage Book
-_**Step 2:**_ Click on the "Register" button on top-right, and register with your unique username and password. 
+### 2. Register Account and Manage Books
+_**Step 2:**_ Click on the "Register" button on the top-right corner, and register with your unique username and password. 
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
 
-_**Step 3:**_ Then, click on the "submit" button, and you will be automatically logged in with a new book opened. Next, go to the "File" menu on top-left and select the "rename" option. 
+_**Step 3:**_ Then, click on the "submit" button. You will be automatically logged in, with a new book open within our application. Next, go to the "File" menu on the top-left corner and select the "rename" option. 
 
 ![Tutorial Menu](./Images/DataSpread-TutorialMenu.png)
 
-_**Step 4:**_ Put a name for this book such as "tutorial" and click on the "save" button. 
+_**Step 4:**_ Add a name for this book such as "tutorial" and click on the "save" button. 
 
 ![Tutorial RenameBook](./Images/DataSpread-TutorialRenameBook.png)
 
-_**Step 5:**_ Go to the "File" menu again and select the "open" option. You should get a pop-up window with "tutorial" in the book list. 
+_**Step 5:**_ Return to the "File" menu once again and select the "open" option. A pop-up window should appear, with "tutorial" in the book list. 
 
 ![Tutorial CheckBook](./Images/DataSpread-TutorialCheckBook.png)
 
-_**Step 6:**_ Let's check out some sheet operations. Click on the green "+" button on bottom-left which will create a new sheet. 
+_**Step 6:**_ Now, let's try out some sheet operations. Click on the green "+" button on the bottom-left corner which will create a new sheet. 
 
 ![Tutorial AddSheet](./Images/DataSpread-TutorialAddSheet.png)
 
-_**Step 7:**_ Double click on "sheet3" which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm the action.
+_**Step 7:**_ Double click on "sheet3", which will allow you to rename the sheet. Rename the sheet to "My Sheet" and press enter to confirm.
 
 ### 3. Copy Data and Create Table
-_**Step 8:**_ Now let's create some data on the sheet. Please copy the table below.
+_**Step 8:**_ Now, let's create some data on the sheet. Copy the contents of the table below.
 
 | employee |  dept  | supervisor | salary |
 | -------- | ------ | ---------- | ------ |
@@ -45,11 +45,11 @@ _**Step 8:**_ Now let's create some data on the sheet. Please copy the table bel
 |  Rhonda  |  Engr  |  Mel       | 120000 |
 |  Lee     |  Engr  |  Mel       | 130000 |
 
-_**Step 9:**_ Select the cell A1 and use your paste shortcut to copy the data. The above table should be automatically filled into the sheet with a range of `A1:D5`.
+_**Step 9:**_ Select the cell A1 and use your paste shortcut to paste the data. The above table should be automatically filled into the sheet with a range of `A1:D5`.
 
 ![Tutorial Copy](./Images/DataSpread-TutorialCopy.png)
 
-_**Step 10:**_ Next, select the region `A1:C5` (don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to the table and select the "create" option.
+_**Step 10:**_ Next, select the region `A1:C5` (i.e., don't include the salary column) and right click on the selected area. On the popup menu, move your cursor to "table" and select the "create" option.
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
