@@ -1,4 +1,4 @@
-# [[[[Quick Start Guide]]
+# [[Quick Start Guide]]
 # [[User Guide]]
 1. [[Setup Instructions]]
 2. [[Basic Spreadsheet Usage]]
