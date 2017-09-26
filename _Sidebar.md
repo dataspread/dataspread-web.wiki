@@ -1,5 +1,5 @@
-### [[Quick Start Guide]]
-### [[User Guide]]
+# ![[Quick Start Guide]]
+# [[User Guide]]
 1. [[Setup Instructions]]
 2. [[Basic Spreadsheet Usage]]
     1. [[Book Management]]
