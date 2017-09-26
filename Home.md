@@ -2,9 +2,8 @@
 
 DataSpread is a _spreadsheet-database hybrid system_ with a spreadsheet front end and a database backend. Thus, DataSpread inherits the flexibility and ease-of-use of spreadsheets, as well as the scalability and power of databases. DataSpread is a multi-year project supported by the National Science Foundation via award number 1633755.
 
-You can directly use DataSpread via our cloud-hosted [site][siteinfo].
+You can directly use DataSpread via our cloud-hosted [site][siteinfo]. Try this step-by-step guide to get a quick glimpse of what DataSpread is and what it can do [[Quick Start Guide]].
 
-## [[Quick Start Guide]] - Try this step-by-step guide to get a quick glimpse of what DataSpread is and what it can do.
 ## [[User Guide]]
 1. [[Setup Instructions]]
 2. [[Basic Spreadsheet Usage]]
