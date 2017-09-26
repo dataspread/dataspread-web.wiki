@@ -4,15 +4,16 @@ DataSpread is a _spreadsheet-database hybrid system_ with a spreadsheet front en
 
 You can directly use DataSpread via our cloud-hosted [site][siteinfo].
 
-1. [[Quick Start Guide]] - Try this step-by-step guide to get a quick glimpse of what DataSpread is and what it can do.
-2. [[Setup Instructions]]
-3. [[Basic Spreadsheet Usage]]
+## [[Quick Start Guide]] - Try this step-by-step guide to get a quick glimpse of what DataSpread is and what it can do.
+## [[User Guide]]
+1. [[Setup Instructions]]
+2. [[Basic Spreadsheet Usage]]
     1. [[Book Management]]
     2. [[Data Operations]]
     3. [[User Management]]
-4. [[Table Management]]
-5. [[Formulae Using Tables]]
-6. [[Querying Tables]]
+3. [[Table Management]]
+4. [[Formulae Using Tables]]
+5. [[Querying Tables]]
 
 
 [siteinfo]: http://kite.cs.illinois.edu:8080
