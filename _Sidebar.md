@@ -1,5 +1,5 @@
 ## [[Quick Start Guide]]
-    Try this step-by-step guide to get a quick glimpse of what DataSpread is and what it can do.
+    Step-by-step guide
 ## [[User Guide]]
 1. [[Setup Instructions]]
 2. [[Basic Spreadsheet Usage]]
