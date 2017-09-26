@@ -1,5 +1,9 @@
 ## [[Quick Start Guide]]
-    - Step-by-step guide
+    1. [Start](#1-start)
+    2. [Register Account and Manage Book](#2-register-account-and-manage-book)
+    3. [Copy Data and Create Table](#3-copy-data-and-create-table)
+    4. [Formula and Query Table](#4-formula-and-qeury-table)
+    5. [Load Table and Use Relational Operators](#5-load-table-and-use-relational-operators)
 ## [[User Guide]]
 1. [[Setup Instructions]]
 2. [[Basic Spreadsheet Usage]]
