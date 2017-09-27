@@ -13,10 +13,10 @@ Right click on the cell, and move the cursor to "insert" or "delete“ for more 
 
 ![Cell Operations](./Images/DataSpread-CellOperations.png)
 # Data operations
-DataSpread is an Excel like application and therefore it provides most of the common data operations that Excel provides.
+DataSpread is an Excel or Google-Sheet-like application and therefore it provides most of the common data operations that Excel or Google Sheets provides.
 
 ![Data Operations Sample](./Images/DataSpread-FormatAndFormula.png)
 ### Editing & Formatting
-The top bar is similar to Excel and it provides most of the basic formatting and editing options.
+The top bar is similar to Excel; it provides most of the basic formatting and editing options.
 ### Formula
-Similar to Excel formulae, click on the cell and type the formula with an equal sign ("=") at the beginning.
+Similar to Excel formulae, click on the cell and type in the formula with an equal sign ("=") at the beginning.
