@@ -1,9 +1,9 @@
 # Book operations
-The books will be auto-saved once modified. The operations allowed are Load, Rename, Delete and Import(XLS, XLSX). All the operations can be found under the file menu.
+The book or workbook you operate on will be auto-saved once modified. The operations allowed are Load, Rename, Delete and Import(XLS, XLSX). All of the operations can be found under the file menu.
 
 ![Book Operations](./Images/DataSpread-BookOperations.png)
 ### New Book
-Select the "new" option, and a new book with an auto-generated book name will be created. 2 blank sheets are created in the new book. The book will not be saved if the user does not perform any action on the book.
+Select the "new" option, and a new book with an auto-generated book name will be created. 2 blank sheets are created in the new book. This book will not be saved if the user does not perform any action on the book.
 
 ![New Book](./Images/DataSpread-NewBook.png)
 ### Rename
@@ -15,15 +15,15 @@ Upon selecting the "Open" option, the user can open or delete a book by selectin
 
 ![Open Book](./Images/DataSpread-OpenBook.png)
 ### Import Book
-DataSpread allows importation of XLS/XLSX files as books.
+DataSpread allows the import of XLS/XLSX files as books.
 
 ![Import Book](./Images/DataSpread-UploadBook.png)
 # Sheet operations
-The operations allowed are Save, Rename, Delete, Reorder, and Import(CSV). All the sheet operations except "Import" can be found at the bottom left corner of the book.
+The operations allowed are Save, Rename, Delete, Reorder, and Import (CSV). All of the sheet operations except "Import" can be found at the bottom left corner of the book.
 
 ![Sheet Operations](./Images/DataSpread-SheetOperations.png)
 ### Save
-The sheet is auto saved all the time. You can also save the sheet manually.
+The sheet is auto-saved frequently. You can also save the sheet manually.
 ### Add Sheet
 Click on the green "add" button located on the bottom left of the screen, and a new sheet will be created in the sheet bar. 
 
@@ -33,7 +33,7 @@ To switch sheets, click the second icon in the bottom left that looks like a lis
 
 ![Switch Sheet](./Images/DataSpread-SwitchSheet.png)
 ### Rename Sheet
-Right-click on the sheet from the sheet bar that you want to rename, click on "Rename", type the new name, and press enter. You can also double click on the sheet from the sheet bar to rename the sheet. We don't allow same sheet names in a single book.
+Right-click on the sheet from the sheet bar that you want to rename, click on "Rename", type the new name, and press enter. You can also double click on the sheet from the sheet bar to rename the sheet. We don't allow the same sheet name to be repeated within a single book.
 
 ![Rename Sheet](./Images/DataSpread-RenameSheet.png)
 ### Delete Sheet
