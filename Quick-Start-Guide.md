@@ -4,7 +4,7 @@ This tutorial aims to give you a brief overview of what DataSpread provides, spa
 1. [Start](#1-start)
 2. [Register Account and Manage Book](#2-register-account-and-manage-book)
 3. [Copy Data and Create Table](#3-copy-data-and-create-table)
-4. [Formula and Query Table](#4-formula-and-qeury-table)
+4. [Formula and Query Table](#4-formula-and-query-table)
 5. [Load Table and Use Relational Operators](#5-load-table-and-use-relational-operators)
 
 ### 1. Start
@@ -13,23 +13,23 @@ _**Step 1:**_ When you open the application (if you installed DataSpread locally
 ![New Application](./Images/DataSpread-NewApplication.png)
 
 ### 2. Register Account and Manage Books
-_**Step 2:**_ Click on the "Register" button on the top-right corner, and register with your unique username and password. 
+_**Step 2:**_ Click on the "Register" button on the top-right corner, and register with your unique username and password.
 
 ![Tutorial Register](./Images/DataSpread-TutorialRegister.png)
 
-_**Step 3:**_ Then, click on the "submit" button. You will be automatically logged in, with a new book open within our application. Next, go to the "File" menu on the top-left corner and select the "rename" option. 
+_**Step 3:**_ Then, click on the "submit" button. You will be automatically logged in, with a new book open within our application. Next, go to the "File" menu on the top-left corner and select the "rename" option.
 
 ![Tutorial Menu](./Images/DataSpread-TutorialMenu.png)
 
-_**Step 4:**_ Add a name for this book such as "tutorial" and click on the "save" button. 
+_**Step 4:**_ Add a name for this book such as "tutorial" and click on the "save" button.
 
 ![Tutorial RenameBook](./Images/DataSpread-TutorialRenameBook.png)
 
-_**Step 5:**_ Return to the "File" menu once again and select the "open" option. A pop-up window should appear, with "tutorial" in the book list. 
+_**Step 5:**_ Return to the "File" menu once again and select the "open" option. A pop-up window should appear, with "tutorial" in the book list.
 
 ![Tutorial CheckBook](./Images/DataSpread-TutorialCheckBook.png)
 
-_**Step 6:**_ Now, let's try out some sheet operations. Click on the green "+" button on the bottom-left corner which will create a new sheet. 
+_**Step 6:**_ Now, let's try out some sheet operations. Click on the green "+" button on the bottom-left corner which will create a new sheet.
 
 ![Tutorial AddSheet](./Images/DataSpread-TutorialAddSheet.png)
 
@@ -53,7 +53,7 @@ _**Step 10:**_ Next, select the region `A1:C5` (i.e., don't include the salary c
 
 ![Tutorial CreateTable](./Images/DataSpread-TutorialCreateTable.png)
 
-_**Step 11:**_ In the popup window, write down your desired table name, such as "employlist", and click on "create". A message with "Table EMPLOYLIST is Successfully Created" will be shown and the formatting of the associated region should be changed as shown below. 
+_**Step 11:**_ In the popup window, write down your desired table name, such as "employlist", and click on "create". A message with "Table EMPLOYLIST is Successfully Created" will be shown and the formatting of the associated region should be changed as shown below.
 
 ![Tutorial CreateTableSuccess](./Images/DataSpread-TutorialCreateTableSuccess.png)
 
@@ -85,7 +85,7 @@ _**Step 14:**_ Click on cell `D2` and change the value from `80000` to `90000`, 
 
 _**Step 15:**_ Now let's see how to employ SQL queries within DataSpread. Click on cell `A7` and enter the query shown below:
 
-`=SQL("SELECT employee,dept FROM employlist WHERE dept = 'Engr'")` 
+`=SQL("SELECT employee,dept FROM employlist WHERE dept = 'Engr'")`
 
 _**Step 16:**_ This query will return two rows corresponding to Rhonda and Lee. Enter the four formulas accordingly from the table below.
 
@@ -101,7 +101,7 @@ You should get the same results as the ones shown below:
 ![Tutorial SQL](./Images/DataSpread-TutorialSQL.png)
 
 ### 5. Load Table and Use Relational Operators
-This last section will describe how to load the table you've already created, as well as how to use relational operators. We will use the previous two tables above as examples. The original table (indexed at A1) represents our past employee list, while the modified table (indexed at G1) displays our current employee list. 
+This last section will describe how to load the table you've already created, as well as how to use relational operators. We will use the previous two tables above as examples. The original table (indexed at A1) represents our past employee list, while the modified table (indexed at G1) displays our current employee list.
 
 _**Step 17:**_ Suppose we found an error in the table employlist: the value `Jesse` should be `Jessie` instead. Now, we need to update the employlist table. Double click on the cell `A2` and change the value `Jesse` to `Jessie`.
 

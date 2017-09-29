@@ -82,7 +82,8 @@ Each row in the range is treated as a tuple.
 For `UNION`, `DIFFERENCE`, and `INTERSECTION`, T1 and T2 must have
 the same schema; that is, their sets of attributes must be identical,
 otherwise it returns a `#VALUE!` error.
-`CROSSPRODUCT` does not carry the same requirement.
+For `CROSSPRODUCT`, however, T1 and T2 must have disjoint sets of
+attributes, otherwise it returns a `#VALUE!` error.
 
 ### Example
 Consider the following worksheet.
@@ -114,6 +115,49 @@ One can also call `INDEX` on the result of these operations directly.
 |       |    A    |
 | ----- | ------- |
 | **11** | `=INDEX(UNION(A1:B4,C1:D4),4,1)` Lee |
+
+## Select
+
+The Select function is used to create a copy of a Table
+that only contains a specified subset of tuples.
+
+### Syntax
+
+    SELECT(T, filter)
+
+T must contain a **Table** value.
+Instead of a Table value, one can use a (contiguous)
+range of non-Table values instead; it would be treated as a Table.
+The filter must be a Boolean expression which may utilize
+functions supported by DataSpread. The filter can refer to attributes
+in table T, but the reference must be appended with the prefix `ATTR_`.
+
+### Example
+Consider the following worksheet.
+
+|       |    A    |    B    |    C    |
+| ----- | ------- | ------- | ------- |
+| **1** | Employee |  Dept  | Salary  |
+| **2** |  Jesse   |   IT   |  80000  |
+| **3** |  Mike    |  Sales | 100000  |
+| **4** |  Rhonda  |  Engr  | 120000  |
+
+After entering the formula `=SELECT(A1:C4, ABS(ATTR_Salary-95000) > 6000)` into cell A5, it will display the value [2 x 3].
+The displayed value indicates that the cell contains a **Table** value, of which there are
+2 rows and 3 columns/attributes. In order to view the entries inside the table value, one must
+use the function `INDEX`, as in the example below.
+
+|       |    A    |    B    |    C    |
+| ----- | ------- | ------- | ------- |
+| **5** | `=SELECT(A1:C4, ABS(ATTR_Salary-95000) > 6000` [2 x 3] |    |    |
+| **6** | `=INDEX(A5,0,1)` Employee | `=INDEX(A5,0,2)` Dept | `=INDEX(A5,0,3)` Salary |
+| **7** | `=INDEX(A5,1,1)` Jesse  | `=INDEX(A5,1,2)` IT | `=INDEX(A5,1,3)` 80000 |
+| **8** | `=INDEX(A5,2,1)` Rhonda | `=INDEX(A5,2,2)` Engr | `=INDEX(A5,2,3)` 120000 |
+
+Here are a few more examples.
+* `=SELECT(A1:C4, true)` all tuples
+* `=SELECT(A1:C4, ATTR_Salary < D1)` tuples whose Salary attribute has value less than that in the cell D1.
+* `=SELECT(A1:C4, OR(RIGHT(ATTR_Employee, 1) = "a", LEFT(ATTR_Employee, 1) = "M"))` tuples whose Employee attribute ends with "a" or begins with "M".
 
 ## Project
 
@@ -152,10 +196,11 @@ use the function `INDEX`, as in the example below.
 | **8** | `=INDEX(A5,2,1)` Naomi | `=INDEX(A5,2,2)` Mike |
 | **9** | `=INDEX(A5,3,1)` Mel   | `=INDEX(A5,3,2)` Rhonda |
 
+
 ## Rename
 
-The Project function is used to create a copy of a Table
-that only contains a specified subset of attributes.
+The Rename function is used to create a copy of a Table
+where one attribute has its name changed as specified.
 
 ### Syntax
 
@@ -188,3 +233,52 @@ use the function `INDEX`, as in the example below.
 | **7** | `=INDEX(A5,1,1)` Jesse  | `=INDEX(A5,1,2)` IT    | `=INDEX(A5,1,3)` Paul |
 | **8** | `=INDEX(A5,2,1)` Mike   | `=INDEX(A5,2,2)` Sales | `=INDEX(A5,2,3)` Naomi |
 | **9** | `=INDEX(A5,3,1)` Rhonda | `=INDEX(A5,3,2)` Engr  | `=INDEX(A5,3,3)` Mel |
+
+
+## Join
+
+The Join function is used to create a _join_, a cross product
+of two tables filtered under given conditions, of two tables.
+
+### Syntax
+
+    JOIN(T1, T2, [filter])
+
+T must contain a **Table** value.
+Instead of a Table value, one can use a (contiguous)
+range of non-Table values instead; it would be treated as a Table.
+
+If the filter is not used, this function return a _natural join_ of
+the two tables. That is, a tuple appears in the result if and only if
+for any attribute that is shared by T1 and T2, the corresponding values
+for that attribute in T1 and in T2 are the same.
+
+If the filter is used, T1 and T2 must have disjoint sets of
+attributes, otherwise it returns a `#VALUE!` error.
+The filter must be a Boolean expression which may utilize
+functions supported by DataSpread. The filter can refer to attributes
+in table T, but the reference must be appended with the prefix `ATTR_`.
+
+### Example
+Consider the following worksheet.
+
+|       |    A    |    B    |    C    |    D    |
+| ----- | ------- | ------- | ------- | ------- |
+| **1** | Employee |  Dept  |  Dept   |  Floor  |
+| **2** |  Jesse   |   IT   |  Engr   |  1  |
+| **3** |  Mike    |  Sales |  IT     |  2  |
+| **4** |  Rhonda  |  Engr  |   |   |
+| **5** |  Lee     |  Engr  |   |   |
+
+After entering the formula `=JOIN(A1:B5, C1:D3)` into cell A6, it will display the value [3 x 3].
+The displayed value indicates that the cell contains a **Table** value, of which there are
+3 rows and 3 columns/attributes. In order to view the entries inside the table value, one must
+use the function `INDEX`, as in the example below.
+
+|       |    A    |    B    |    C    |
+| ----- | ------- | ------- | ------- |
+| **5** | `=JOIN(A1:B5, C1:D3)` [3 x 3] |    |    |
+| **6** | `=INDEX(A6,0,1)` Employee | `=INDEX(A6,0,2)` Dept | `=INDEX(A6,0,3)` Floor |
+| **7** | `=INDEX(A6,1,1)` Jesse  | `=INDEX(A6,1,2)` IT    | `=INDEX(A6,1,3)` 2 |
+| **8** | `=INDEX(A6,2,1)` Rhonda   | `=INDEX(A6,2,2)` Engr | `=INDEX(A6,2,3)` 1 |
+| **9** | `=INDEX(A6,3,1)` Lee | `=INDEX(A6,3,2)` Engr  | `=INDEX(A6,3,3)` 1 |
