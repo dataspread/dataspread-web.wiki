@@ -1,8 +1,8 @@
-This tutorial aims to give you a brief overview of what DataSpread provides, spanning basic operations and formula specification to more complex relational operations. After completing this tutorial, you should have a basic idea of DataSpread's key features. For more details, please refer our [User Guide](Home).
+This tutorial aims to give you a brief overview of what DataSpread provides, spanning basic operations and formula specification to more complex relational operations. After completing this tutorial, you should have a basic idea of DataSpread's key features. For more details, please refer to our [User Guide](Home).
 
 
 1. [Start](#1-start)
-2. [Register Account and Manage Book](#2-register-account-and-manage-book)
+2. [Register Account and Manage Books](#2-register-account-and-manage-books)
 3. [Copy Data and Create Table](#3-copy-data-and-create-table)
 4. [Formula and Query Table](#4-formula-and-query-table)
 5. [Load Table and Use Relational Operators](#5-load-table-and-use-relational-operators)

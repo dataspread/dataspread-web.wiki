@@ -277,8 +277,8 @@ use the function `INDEX`, as in the example below.
 
 |       |    A    |    B    |    C    |
 | ----- | ------- | ------- | ------- |
-| **5** | `=JOIN(A1:B5, C1:D3)` [3 x 3] |    |    |
-| **6** | `=INDEX(A6,0,1)` Employee | `=INDEX(A6,0,2)` Dept | `=INDEX(A6,0,3)` Floor |
-| **7** | `=INDEX(A6,1,1)` Jesse  | `=INDEX(A6,1,2)` IT    | `=INDEX(A6,1,3)` 2 |
-| **8** | `=INDEX(A6,2,1)` Rhonda   | `=INDEX(A6,2,2)` Engr | `=INDEX(A6,2,3)` 1 |
-| **9** | `=INDEX(A6,3,1)` Lee | `=INDEX(A6,3,2)` Engr  | `=INDEX(A6,3,3)` 1 |
+| **6** | `=JOIN(A1:B5, C1:D3)` [3 x 3] |    |    |
+| **7** | `=INDEX(A6,0,1)` Employee | `=INDEX(A6,0,2)` Dept | `=INDEX(A6,0,3)` Floor |
+| **8** | `=INDEX(A6,1,1)` Jesse  | `=INDEX(A6,1,2)` IT    | `=INDEX(A6,1,3)` 2 |
+| **9** | `=INDEX(A6,2,1)` Rhonda   | `=INDEX(A6,2,2)` Engr | `=INDEX(A6,2,3)` 1 |
+| **10** | `=INDEX(A6,3,1)` Lee | `=INDEX(A6,3,2)` Engr  | `=INDEX(A6,3,3)` 1 |
