@@ -4,6 +4,11 @@ DataSpread is a _spreadsheet-database hybrid system_ with a spreadsheet front en
 
 You can directly use DataSpread via our cloud-hosted [site][siteinfo]. Try this step-by-step guide to get a quick glimpse of what DataSpread is and what it can do [[Quick Start Guide]].
 
+### Motivation
+Spreadsheet software is the tool of choice for ad-hoc tabular data management with adoption by billions of users. However, spreadsheets are not scalable, unlike database systems. DataSpread is a system that **holistically unifies databases and spreadsheets** with the goal of interactively operating on large datasets.
+
+DataSpread retains all of the advantages of spreadsheets, including ease of use, ad-hoc analysis and visualization capabilities, and a schema-free nature, while also adding the expressiveness, scalability and collaboration abilities of traditional relational databases. DataSpread has a spreadsheet front-end and a regular relational database back-end.
+
 ### Features
 DataSpread is built using [PostgreSQL][postgressite] and [ZKSpreadsheet][zksite], an open-source web-based spreadsheet tool.
 
@@ -19,15 +24,23 @@ In addition, starting from version 0.3, DataSpread supports **tables management*
 
 Also starting from version 0.3, DataSpread no longer requires users to wait for complex or large formulae to be evaluated, by displaying placeholder values, and filling these values asynchronously via our **asynchronous formula evaluation engine**.
 
-## [[User Guide]]
-1. [[Setup Instructions]]
-2. [[Basic Spreadsheet Usage]]
-    1. [[Book Management]]
-    2. [[Data Operations]]
-    3. [[User Management]]
-3. [[Tables Management]]
-4. [[Formulae Using Tables]]
-5. [[Querying Tables]]
+### Key Design Innovations
+
+* DataSpread employs a _flexible hybrid data model_ to represent spreadsheet data within a database.
+* DataSpread uses _positional indexing techniques_ to both locate data by position and keeps it up-to-date as the data is updated.
+* DataSpread employs an _LRU caching mechanism_ to retrieve and keep in memory data from the database on demand.
+* DataSpread employs _speculative fetching_ to fetch additional data beyond the user's current spreadsheet window.
+* DataSpread enables users to _associate spreadsheet regions with relational tables_ and allows simple table manipulation operations.  
+* DataSpread evaluates _formulae asynchronously_ thereby not requiring the users to wait for long running operations to complete.
+* DataSpread introduces _front-end SQL and relational operations_ to enable users to issue SQL queries to the underlying database.  
+
+### Future Plan
+
+* Optimize the computation of spreadsheet formulae by using joint formula evaluation and optimization.
+* Support create multiple views for displayed tables using different orderings.  
+* Allow for multi-user sharing/collaboration of spreadsheets.
 
 
+[zksite]: https://www.zkoss.org/product/zkspreadsheet
+[postgressite]: https://www.postgresql.org/
 [siteinfo]: http://kite.cs.illinois.edu:8080
