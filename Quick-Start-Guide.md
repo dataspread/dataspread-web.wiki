@@ -149,15 +149,44 @@ _**Step 23:**_ On pressing enter, you will see a table value with `[6 x 4]` disp
 |  17  | `=INDEX(A11,5,1)` | `=INDEX(A11,5,2)` | `=INDEX(A11,5,3)` | `=INDEX(A11,5,4)` |
 |  18  | `=INDEX(A11,6,1)` | `=INDEX(A11,6,2)` | `=INDEX(A11,6,3)` | `=INDEX(A11,6,4)` |
 
-Your sheet should be the same as the one displayed below:
+Your result should be the same as the one displayed below:
 
 ![Tutorial Union](./Images/DataSpread-TutorialUnion.png)
 
-_**Step 24:**_ Now we want to select all the employees whose salary is lower than 110000. To do so, we can use the `SELECT` operator. Place the formula below into cell `F11`:
+_**Step 24:**_ Suppose each department has a bonus for this year. Copy the following bonus table into region `F12:G15`:
+
+|  dept  |  bonus  |
+| ------ | ------- |
+|   IT   |  10000  |
+|  Sales |  5000   |
+|  Engr  |  15000  |
+
+_**Step 25:**_ Now how can we add the bonus to each employee according to the department. We can use the `Join` operator. Place the formula below into cell `A20`:
+
+`=JOIN(A11,F12:G15)`
+
+_**Step 26:**_ On pressing enter, You will see a table value with `[6 x 5]` in cell `A20`. You can check the result according to the table below:
+
+|      |         A         |         B         |         C         |         D         |         E         |
+| ---- | ----------------- | ----------------- | ----------------- | ----------------- | ----------------- |
+|  ... |        ...        |        ...        |        ...        |        ...        |        ...        |
+|  12  | `=INDEX(A20,0,1)` | `=INDEX(A20,0,2)` | `=INDEX(A20,0,3)` | `=INDEX(A20,0,4)` | `=INDEX(A20,0,5)` |
+|  13  | `=INDEX(A20,1,1)` | `=INDEX(A20,1,2)` | `=INDEX(A20,1,3)` | `=INDEX(A20,1,4)` | `=INDEX(A20,1,5)` |
+|  14  | `=INDEX(A20,2,1)` | `=INDEX(A20,2,2)` | `=INDEX(A20,2,3)` | `=INDEX(A20,2,4)` | `=INDEX(A20,2,5)` |
+|  15  | `=INDEX(A20,3,1)` | `=INDEX(A20,3,2)` | `=INDEX(A20,3,3)` | `=INDEX(A20,3,4)` | `=INDEX(A20,3,5)` |
+|  16  | `=INDEX(A20,4,1)` | `=INDEX(A20,4,2)` | `=INDEX(A20,4,3)` | `=INDEX(A20,4,4)` | `=INDEX(A20,4,5)` |
+|  17  | `=INDEX(A20,5,1)` | `=INDEX(A20,5,2)` | `=INDEX(A20,5,3)` | `=INDEX(A20,5,4)` | `=INDEX(A20,5,5)` |
+|  18  | `=INDEX(A20,6,1)` | `=INDEX(A20,6,2)` | `=INDEX(A20,6,3)` | `=INDEX(A20,6,4)` | `=INDEX(A20,6,5)` |
+
+Your result should be the same as below:
+
+![Tutorial Join](./Images/DataSpread-TutorialJoin.png)
+
+_**Step 27:**_ Now we want to select all the employees whose salary is lower than 110000. To do so, we can use the `SELECT` operator. Place the formula below into cell `F11`:
 
 `=SELECT(A11:D17, ATTR_salary<110000)`
 
-_**Step 25:**_On pressing enter, you will see a table value with `[3 x 4]` displayed in cell `F11`. If you want to check the result of the `SELECT`, type in the `INDEX` formula into cells, according to the table shown below:
+_**Step 28:**_ On pressing enter, you will see a table value with `[3 x 4]` displayed in cell `F11`. If you want to check the result of the `SELECT`, type in the `INDEX` formula into cells, according to the table shown below:
 
 |      |         F         |         G         |         H         |         I         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
