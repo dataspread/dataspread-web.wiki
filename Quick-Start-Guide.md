@@ -151,7 +151,7 @@ Your sheet should be the same as the one displayed below:
 
 ![Tutorial Union](./Images/DataSpread-TutorialUnion.png)
 
-_**Step 24:**_ Now we want to select 
+_**Step 24:**_ Now we want to select all the employees whose salary is lower than 110000.
 
 ### End
 By completing this tutorial, you are exposed to the various functionalities provided by DataSpread. You can follow our [User Guide](Home) and explore these functionalities in more detail.
