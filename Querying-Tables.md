@@ -60,7 +60,8 @@ We have basic support of the following relational operators:
       `CROSSPRODUCT`,
       `SELECT`,
       `PROJECT`, and
-      `RENAME`.
+      `RENAME`, and
+      `JOIN`.
 The output of these functions has the **Table** value type.
 
 ## Union, Difference, Intersection, and Cross Product
