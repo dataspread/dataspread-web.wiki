@@ -59,7 +59,7 @@ We have basic support of the following relational operators:
       `INTERSECTION`,
       `CROSSPRODUCT`,
       `SELECT`,
-      `PROJECT`, and
+      `PROJECT`,
       `RENAME`, and
       `JOIN`.
 The output of these functions has the **Table** value type.
