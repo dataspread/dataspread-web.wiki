@@ -147,6 +147,7 @@ _**Step 23:**_ On pressing enter, you will see a table value with `[6 x 4]` disp
 |  15  | `=INDEX(A11,3,1)` | `=INDEX(A11,3,2)` | `=INDEX(A11,3,3)` | `=INDEX(A11,3,4)` |
 |  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,4)` |
 |  17  | `=INDEX(A11,5,1)` | `=INDEX(A11,5,2)` | `=INDEX(A11,5,3)` | `=INDEX(A11,5,4)` |
+|  18  | `=INDEX(A11,6,1)` | `=INDEX(A11,6,2)` | `=INDEX(A11,6,3)` | `=INDEX(A11,6,4)` |
 
 Your sheet should be the same as the one displayed below:
 
