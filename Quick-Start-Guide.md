@@ -147,9 +147,11 @@ _**Step 23:**_ On pressing enter, you will see a table value with `[6 x 4]` disp
 |  16  | `=INDEX(A11,4,1)` | `=INDEX(A11,4,2)` | `=INDEX(A11,4,3)` | `=INDEX(A11,4,4)` |
 |  17  | `=INDEX(A11,5,1)` | `=INDEX(A11,5,2)` | `=INDEX(A11,5,3)` | `=INDEX(A11,5,4)` |
 
-Your final sheet should be the same as the one displayed below:
+Your sheet should be the same as the one displayed below:
 
 ![Tutorial Union](./Images/DataSpread-TutorialUnion.png)
+
+_**Step 24:**_ Now we want to select 
 
 ### End
 By completing this tutorial, you are exposed to the various functionalities provided by DataSpread. You can follow our [User Guide](Home) and explore these functionalities in more detail.
