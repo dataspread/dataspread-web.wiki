@@ -151,8 +151,25 @@ Your sheet should be the same as the one displayed below:
 
 ![Tutorial Union](./Images/DataSpread-TutorialUnion.png)
 
-_**Step 24:**_ Now we want to select all the employees whose salary is lower than 110000.
+_**Step 24:**_ Now we want to select all the employees whose salary is lower than 110000. To do so, we can use the `SELECT` operator. Place the formula below into cell `F11`:
 
+`=SELECT(A11:D17, ATTR_salary<110000)`
+
+_**Step 25:**_On pressing enter, you will see a table value with `[3 x 4]` displayed in cell `F11`. If you want to check the result of the `SELECT`, type in the `INDEX` formula into cells, according to the table shown below:
+
+|      |         F         |         G         |         H         |         I         |
+| ---- | ----------------- | ----------------- | ----------------- | ----------------- |
+|  ... |        ...        |        ...        |        ...        |        ...        |
+|  12  | `=INDEX(F11,0,1)` | `=INDEX(F11,0,2)` | `=INDEX(F11,0,3)` | `=INDEX(F11,0,4)` |
+|  13  | `=INDEX(F11,1,1)` | `=INDEX(F11,1,2)` | `=INDEX(F11,1,3)` | `=INDEX(F11,1,4)` |
+|  14  | `=INDEX(F11,2,1)` | `=INDEX(F11,2,2)` | `=INDEX(F11,2,3)` | `=INDEX(F11,2,4)` |
+|  15  | `=INDEX(F11,3,1)` | `=INDEX(F11,3,2)` | `=INDEX(F11,3,3)` | `=INDEX(F11,3,4)` |
+
+Your should have the same result as below:
+
+![Tutorial Select](./Images/DataSpread-TutorialSelect.png)
+
+_**Step 26:**_ 
 ### End
 By completing this tutorial, you are exposed to the various functionalities provided by DataSpread. You can follow our [User Guide](Home) and explore these functionalities in more detail.
 
