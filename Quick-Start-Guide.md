@@ -188,12 +188,12 @@ _**Step 27:**_ Now we want to select all the employees whose income this year is
 
 _**Step 28:**_ On pressing enter, you will see a table value with `[2 x 5]` displayed in cell `G20`. If you want to check the result of the `SELECT`, type in the `INDEX` formula into cells, according to the table shown below:
 
-|      |         G         |         H         |         I         |         J         |
-| ---- | ----------------- | ----------------- | ----------------- | ----------------- |
-|  ... |        ...        |        ...        |        ...        |        ...        |
-|  21  | `=INDEX(G20,0,1)` | `=INDEX(G20,0,2)` | `=INDEX(G20,0,3)` | `=INDEX(G20,0,4)` |
-|  22  | `=INDEX(G20,1,1)` | `=INDEX(G20,1,2)` | `=INDEX(G20,1,3)` | `=INDEX(G20,1,4)` |
-|  23  | `=INDEX(G20,2,1)` | `=INDEX(G20,2,2)` | `=INDEX(G20,2,3)` | `=INDEX(G20,2,4)` |
+|      |         G         |         H         |         I         |         J         |         K         |
+| ---- | ----------------- | ----------------- | ----------------- | ----------------- | ----------------- |
+|  ... |        ...        |        ...        |        ...        |        ...        |        ...        |
+|  21  | `=INDEX(G20,0,1)` | `=INDEX(G20,0,2)` | `=INDEX(G20,0,3)` | `=INDEX(G20,0,4)` | `=INDEX(G20,0,5)` |
+|  22  | `=INDEX(G20,1,1)` | `=INDEX(G20,1,2)` | `=INDEX(G20,1,3)` | `=INDEX(G20,1,4)` | `=INDEX(G20,1,5)` |
+|  23  | `=INDEX(G20,2,1)` | `=INDEX(G20,2,2)` | `=INDEX(G20,2,3)` | `=INDEX(G20,2,4)` | `=INDEX(G20,2,5)` |
 
 You should have the final sheet as below:
 
