@@ -126,6 +126,7 @@ _**Step 21:**_ The value returned in cell `D7` is `[2 x 4]` which indicates that
 | ... | ... |        ...       |        ...       |        ...       |        ...       |
 |  8  | ... | `=INDEX(D7,0,1)` | `=INDEX(D7,0,2)` | `=INDEX(D7,0,3)` | `=INDEX(D7,0,4)` |
 |  9  | ... | `=INDEX(D7,1,1)` | `=INDEX(D7,1,2)` | `=INDEX(D7,1,3)` | `=INDEX(D7,1,4)` |
+|  10 | ... | `=INDEX(D7,2,1)` | `=INDEX(D7,2,2)` | `=INDEX(D7,2,3)` | `=INDEX(D7,2,4)` |
 
 The result shows the set difference of these two regions, which is, precisely the newly hired employees, as displayed below:
 
