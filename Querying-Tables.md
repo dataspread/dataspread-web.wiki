@@ -150,7 +150,7 @@ use the function `INDEX`, as in the example below.
 
 |       |    A    |    B    |    C    |
 | ----- | ------- | ------- | ------- |
-| **5** | `=SELECT(A1:C4, ABS(ATTR_Salary-95000) > 6000` [2 x 3] |    |    |
+| **5** | `=SELECT(A1:C4, ABS(ATTR_Salary-95000) > 6000)` [2 x 3] |    |    |
 | **6** | `=INDEX(A5,0,1)` Employee | `=INDEX(A5,0,2)` Dept | `=INDEX(A5,0,3)` Salary |
 | **7** | `=INDEX(A5,1,1)` Jesse  | `=INDEX(A5,1,2)` IT | `=INDEX(A5,1,3)` 80000 |
 | **8** | `=INDEX(A5,2,1)` Rhonda | `=INDEX(A5,2,2)` Engr | `=INDEX(A5,2,3)` 120000 |
@@ -249,13 +249,14 @@ T must contain a **Table** value.
 Instead of a Table value, one can use a (contiguous)
 range of non-Table values instead; it would be treated as a Table.
 
-If the filter is not used, this function return a _natural join_ of
+If the filter is not used, this function performs a _natural join_ of
 the two tables. That is, a tuple appears in the result if and only if
 for any attribute that is shared by T1 and T2, the corresponding values
 for that attribute in T1 and in T2 are the same.
 
-If the filter is used, T1 and T2 must have disjoint sets of
-attributes, otherwise it returns a `#VALUE!` error.
+If the filter is used, this function performs a _theta join_ of
+the two tables, with the specified filter as the ``theta'' condition.
+T1 and T2 must have disjoint sets of attributes, otherwise it returns a `#VALUE!` error.
 The filter must be a Boolean expression which may utilize
 functions supported by DataSpread. The filter can refer to attributes
 in table T, but the reference must be appended with the prefix `ATTR_`.
@@ -263,23 +264,37 @@ in table T, but the reference must be appended with the prefix `ATTR_`.
 ### Example
 Consider the following worksheet.
 
-|       |    A    |    B    |    C    |    D    |
-| ----- | ------- | ------- | ------- | ------- |
-| **1** | Employee |  Dept  |  Dept   |  Floor  |
-| **2** |  Jesse   |   IT   |  Engr   |  1  |
-| **3** |  Mike    |  Sales |  IT     |  2  |
-| **4** |  Rhonda  |  Engr  |   |   |
-| **5** |  Lee     |  Engr  |   |   |
+|       |    A    |    B    |    C    |    D    |    E    |     F    |    G    |
+| ----- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| **1** | Employee |  Dept  |  Salary | Dept   |  Floor  | Benefit | ReqSalary
+| **2** |  Jesse   |   IT   |  80000  | Engr   |  1  | Massage | 90000 |
+| **3** |  Mike    |  Sales | 100000  | IT     |  2  | Pension | 130000
+| **4** |  Rhonda  |  Engr  | 120000  |   |   |   |   |
+| **5** |  Lee     |  Engr  | 140000  |   |   |   |   |
 
-After entering the formula `=JOIN(A1:B5, C1:D3)` into cell A6, it will display the value [3 x 3].
+After entering the formula `=JOIN(A1:B5, D1:E3)` into cell A6, it will display the value [3 x 3].
 The displayed value indicates that the cell contains a **Table** value, of which there are
 3 rows and 3 columns/attributes. In order to view the entries inside the table value, one must
 use the function `INDEX`, as in the example below.
 
 |       |    A    |    B    |    C    |
 | ----- | ------- | ------- | ------- |
-| **6** | `=JOIN(A1:B5, C1:D3)` [3 x 3] |    |    |
+| **6** | `=JOIN(A1:B5, D1:E3)` [3 x 3] |    |    |
 | **7** | `=INDEX(A6,0,1)` Employee | `=INDEX(A6,0,2)` Dept | `=INDEX(A6,0,3)` Floor |
 | **8** | `=INDEX(A6,1,1)` Jesse  | `=INDEX(A6,1,2)` IT    | `=INDEX(A6,1,3)` 2 |
 | **9** | `=INDEX(A6,2,1)` Rhonda   | `=INDEX(A6,2,2)` Engr | `=INDEX(A6,2,3)` 1 |
 | **10** | `=INDEX(A6,3,1)` Lee | `=INDEX(A6,3,2)` Engr  | `=INDEX(A6,3,3)` 1 |
+
+After entering the formula `=JOIN(A1:C5, F1:G3, ATTR_Salary > ATTR_ReqSalary)` into cell A11, it will display the value [4 x 5].
+The displayed value indicates that the cell contains a **Table** value, of which there are
+3 rows and 3 columns/attributes. In order to view the entries inside the table value, one must
+use the function `INDEX`, as in the example below.
+
+|       |    A    |    B    |    C    |    D    |    E    |
+| ----- | ------- | ------- | ------- | ------- | ------- |
+| **11** | `=JOIN(A1:C5, F1:G3, ATTR_Salary > ATTR_ReqSalary)` [4 x 5] |    |    |    |    |
+| **12** | `=INDEX(A11,0,1)` Employee | `=INDEX(A11,0,2)` Dept | `=INDEX(A6,0,3)` Salary | `=INDEX(A6,0,4)` Benefit | `=INDEX(A6,0,5)` ReqSalary |
+| **13** | `=INDEX(A11,1,1)` Mike  | `=INDEX(A11,1,2)` Sales    | `=INDEX(A6,1,3)` 100000 | `=INDEX(A6,1,4)` Massage |  `=INDEX(A6,1,5)` 90000 |
+| **14** | `=INDEX(A11,2,1)` Rhonda   | `=INDEX(A11,2,2)` Engr | `=INDEX(A6,2,3)` 120000 | `=INDEX(A6,2,4)` Massage |  `=INDEX(A6,2,5)` 90000 |
+| **15** | `=INDEX(A11,3,1)` Lee | `=INDEX(A11,3,2)` Engr  | `=INDEX(A6,3,3)` 140000 | `=INDEX(A6,3,4)` Massage |  `=INDEX(A6,3,5)` 90000 |
+| **16** | `=INDEX(A11,4,1)` Lee | `=INDEX(A11,4,2)` Engr  | `=INDEX(A6,4,3)` 140000 | `=INDEX(A6,4,4)` Pension |  `=INDEX(A6,4,5)` 130000 |
