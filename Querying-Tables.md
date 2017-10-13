@@ -293,8 +293,8 @@ use the function `INDEX`, as in the example below.
 |       |    A    |    B    |    C    |    D    |    E    |
 | ----- | ------- | ------- | ------- | ------- | ------- |
 | **11** | `=JOIN(A1:C5, F1:G3, ATTR_Salary > ATTR_ReqSalary)` [4 x 5] |    |    |    |    |
-| **12** | `=INDEX(A11,0,1)` Employee | `=INDEX(A11,0,2)` Dept | `=INDEX(A6,0,3)` Salary | `=INDEX(A6,0,4)` Benefit | `=INDEX(A6,0,5)` ReqSalary |
-| **13** | `=INDEX(A11,1,1)` Mike  | `=INDEX(A11,1,2)` Sales    | `=INDEX(A6,1,3)` 100000 | `=INDEX(A6,1,4)` Massage |  `=INDEX(A6,1,5)` 90000 |
-| **14** | `=INDEX(A11,2,1)` Rhonda   | `=INDEX(A11,2,2)` Engr | `=INDEX(A6,2,3)` 120000 | `=INDEX(A6,2,4)` Massage |  `=INDEX(A6,2,5)` 90000 |
-| **15** | `=INDEX(A11,3,1)` Lee | `=INDEX(A11,3,2)` Engr  | `=INDEX(A6,3,3)` 140000 | `=INDEX(A6,3,4)` Massage |  `=INDEX(A6,3,5)` 90000 |
-| **16** | `=INDEX(A11,4,1)` Lee | `=INDEX(A11,4,2)` Engr  | `=INDEX(A6,4,3)` 140000 | `=INDEX(A6,4,4)` Pension |  `=INDEX(A6,4,5)` 130000 |
+| **12** | `=INDEX(A11,0,1)` Employee | `=INDEX(A11,0,2)` Dept | `=INDEX(A11,0,3)` Salary | `=INDEX(A11,0,4)` Benefit | `=INDEX(A11,0,5)` ReqSalary |
+| **13** | `=INDEX(A11,1,1)` Mike  | `=INDEX(A11,1,2)` Sales    | `=INDEX(A11,1,3)` 100000 | `=INDEX(A11,1,4)` Massage |  `=INDEX(A11,1,5)` 90000 |
+| **14** | `=INDEX(A11,2,1)` Rhonda   | `=INDEX(A11,2,2)` Engr | `=INDEX(A11,2,3)` 120000 | `=INDEX(A11,2,4)` Massage |  `=INDEX(A11,2,5)` 90000 |
+| **15** | `=INDEX(A11,3,1)` Lee | `=INDEX(A11,3,2)` Engr  | `=INDEX(A11,3,3)` 140000 | `=INDEX(A11,3,4)` Massage |  `=INDEX(A11,3,5)` 90000 |
+| **16** | `=INDEX(A11,4,1)` Lee | `=INDEX(A11,4,2)` Engr  | `=INDEX(A11,4,3)` 140000 | `=INDEX(A11,4,4)` Pension |  `=INDEX(A11,4,5)` 130000 |
