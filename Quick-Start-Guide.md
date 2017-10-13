@@ -161,7 +161,7 @@ _**Step 24:**_ Suppose each department has a bonus for this year. Copy the follo
 |  Sales |  5000   |
 |  Engr  |  15000  |
 
-_**Step 25:**_ Now how can we add the bonus to each employee according to the department. We can use the `Join` operator. Place the formula below into cell `A20`:
+_**Step 25:**_ Now how can we add the bonus to each employee according to the department. We can use the natural `Join` operator. Place the formula below into cell `A20`:
 
 `=JOIN(A11,F12:G15)`
 
