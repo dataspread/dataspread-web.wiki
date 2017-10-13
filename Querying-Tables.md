@@ -255,7 +255,7 @@ for any attribute that is shared by T1 and T2, the corresponding values
 for that attribute in T1 and in T2 are the same.
 
 If the filter is used, this function performs a _theta join_ of
-the two tables, with the specified filter as the ``theta'' condition.
+the two tables, with the specified filter as the "theta" condition.
 T1 and T2 must have disjoint sets of attributes, otherwise it returns a `#VALUE!` error.
 The filter must be a Boolean expression which may utilize
 functions supported by DataSpread. The filter can refer to attributes
@@ -285,14 +285,14 @@ use the function `INDEX`, as in the example below.
 | **9** | `=INDEX(A6,2,1)` Rhonda   | `=INDEX(A6,2,2)` Engr | `=INDEX(A6,2,3)` 1 |
 | **10** | `=INDEX(A6,3,1)` Lee | `=INDEX(A6,3,2)` Engr  | `=INDEX(A6,3,3)` 1 |
 
-After entering the formula `=JOIN(A1:C5, F1:G3, ATTR_Salary > ATTR_ReqSalary)` into cell A11, it will display the value [4 x 5].
+After entering the formula `=JOIN(A1:C5, F1:G3, ATTR_Salary >= ATTR_ReqSalary)` into cell A11, it will display the value [4 x 5].
 The displayed value indicates that the cell contains a **Table** value, of which there are
-3 rows and 3 columns/attributes. In order to view the entries inside the table value, one must
+4 rows and 5 columns/attributes. In order to view the entries inside the table value, one must
 use the function `INDEX`, as in the example below.
 
 |       |    A    |    B    |    C    |    D    |    E    |
 | ----- | ------- | ------- | ------- | ------- | ------- |
-| **11** | `=JOIN(A1:C5, F1:G3, ATTR_Salary > ATTR_ReqSalary)` [4 x 5] |    |    |    |    |
+| **11** | `=JOIN(A1:C5, F1:G3, ATTR_Salary >= ATTR_ReqSalary)` [4 x 5] |    |    |    |    |
 | **12** | `=INDEX(A11,0,1)` Employee | `=INDEX(A11,0,2)` Dept | `=INDEX(A11,0,3)` Salary | `=INDEX(A11,0,4)` Benefit | `=INDEX(A11,0,5)` ReqSalary |
 | **13** | `=INDEX(A11,1,1)` Mike  | `=INDEX(A11,1,2)` Sales    | `=INDEX(A11,1,3)` 100000 | `=INDEX(A11,1,4)` Massage |  `=INDEX(A11,1,5)` 90000 |
 | **14** | `=INDEX(A11,2,1)` Rhonda   | `=INDEX(A11,2,2)` Engr | `=INDEX(A11,2,3)` 120000 | `=INDEX(A11,2,4)` Massage |  `=INDEX(A11,2,5)` 90000 |
