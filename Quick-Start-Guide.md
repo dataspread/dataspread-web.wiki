@@ -87,7 +87,8 @@ _**Step 15:**_ Now let's see how to employ SQL queries within DataSpread. Click 
 
 `=SQL("SELECT employee,dept FROM employlist WHERE dept = 'Engr'")`
 
-_**Step 16:**_ This query will return two rows corresponding to Rhonda and Lee. Enter the four formulas accordingly from the table below.
+_**Step 16:**_ This query will return two rows corresponding to Rhonda and Lee. Enter the formulas accordingly from the table below. 
+Hints: For the further use of multiple index functions, you can type in the first index formula and drag from the bottom right to autofill all the cells in the region with the corresponding parameters.
 
 |     |         A        |         B        |
 | --- | ---------------- | ---------------- |
