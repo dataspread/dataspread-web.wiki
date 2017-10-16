@@ -88,7 +88,6 @@ _**Step 15:**_ Now let's see how to employ SQL queries within DataSpread. Click 
 `=SQL("SELECT employee,dept FROM employlist WHERE dept = 'Engr'")`
 
 _**Step 16:**_ This query will return two rows corresponding to Rhonda and Lee. Enter the formulas accordingly from the table below. 
-Hints: For the further use of multiple index functions, you can type in the first index formula and drag from the bottom right to autofill all the cells in the region with the corresponding parameters.
 
 |     |         A        |         B        |
 | --- | ---------------- | ---------------- |
@@ -96,6 +95,10 @@ Hints: For the further use of multiple index functions, you can type in the firs
 |  8  | `=INDEX(A7,0,1)` | `=INDEX(A7,0,2)` |
 |  9  | `=INDEX(A7,1,1)` | `=INDEX(A7,1,2)` |
 |  10  | `=INDEX(A7,2,1)` | `=INDEX(A7,2,2)` |
+
+Hints: For the further use of multiple index functions, you can type in the first `INDEX` formula and drag from the bottom right to auto-fill all the cells in the region with the corresponding parameters. Notice that you need to specify the index region with the `$` sign to make the reference cell fixed across all the functions. The formula for the first cell should be `=INDEX($A$7,0,1)`. For detailed usage of the `INDEX` function, please refer to [][].
+
+![Tutorial Drag&Drop](./Images/DataSpread-TutorialDrag&Drop.png)
 
 You should get the same results as the ones shown below:
 
