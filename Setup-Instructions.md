@@ -4,7 +4,6 @@ To host DataSpread locally, you can either use one of the pre-built war files av
 
 ### Required Software
 
-* [Apache Ant][ant] >= 1.6
 * [Java Platform (JDK)][java] >= 8
 * [PostgreSQL][posrgres] >= 9.5
 * [PostgreSQL JDBC driver][jdbc] - 9.4.1208
