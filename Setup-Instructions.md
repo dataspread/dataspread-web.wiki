@@ -1,4 +1,4 @@
-You can directly use DataSpread via our cloud-hosted [site][siteinfo]. This is the easiest way to explore DataSpread!
+You can directly use DataSpread via our [cloud-hosted site][siteinfo]. This is the easiest way to explore DataSpread!
 
 To host DataSpread locally, you can either use one of the pre-built war files available [here][warlink], or build the war file yourself from the source.
 
