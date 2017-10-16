@@ -96,7 +96,7 @@ _**Step 16:**_ This query will return two rows corresponding to Rhonda and Lee. 
 |  9  | `=INDEX(A7,1,1)` | `=INDEX(A7,1,2)` |
 |  10  | `=INDEX(A7,2,1)` | `=INDEX(A7,2,2)` |
 
-Hints: For the further use of multiple index functions, you can type in the first `INDEX` formula and drag from the bottom right to auto-fill all the cells in the region with the corresponding parameters. Notice that you need to specify the index region with the `$` sign to make the reference cell fixed across all the functions. The formula for the first cell should be `=INDEX($A$7,0,1)`. For detailed usage of the `INDEX` function, please refer to [][].
+Hints: For the further use of multiple index functions, you can type in the first `INDEX` formula and drag from the bottom right to auto-fill all the cells in the region with the corresponding parameters. Notice that you need to specify the index region with the `$` sign to make the reference cell fixed across all the functions. The formula for the first cell should be `=INDEX($A$7,0,1)`. For detailed usage of the `INDEX` function, please refer to [[Formulae Using Tables]].
 
 ![Tutorial Drag&Drop](./Images/DataSpread-TutorialDrag&Drop.png)
 
@@ -105,7 +105,7 @@ You should get the same results as the ones shown below:
 ![Tutorial SQL](./Images/DataSpread-TutorialSQL.png)
 
 ### 5. Load Table and Use Relational Operators
-This last section will describe how to load the table you've already created, as well as how to use relational operators. We will use the previous two tables above as examples. The original table (indexed at A1) represents our past employee list, while the modified table (indexed at G1) displays our current employee list.
+This last section will describe how to load the table you've already created, as well as how to use relational operators. We will use the previous two tables above as examples. The original table (indexed at `A1`) represents our past employee list, while the modified table (indexed at `G1`) displays our current employee list.
 
 _**Step 17:**_ Suppose we found an error in the table employlist: the value `Jesse` should be `Jessie` instead. Now, we need to update the employlist table. Double click on the cell `A2` and change the value `Jesse` to `Jessie`.
 
