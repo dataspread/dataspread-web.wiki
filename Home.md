@@ -2,7 +2,7 @@
 
 DataSpread is a _spreadsheet-database hybrid system_ with a spreadsheet front end and a database backend. Thus, DataSpread inherits the flexibility and ease-of-use of spreadsheets, as well as the scalability and power of databases. DataSpread is a multi-year project supported by the National Science Foundation via award number 1633755.
 
-You can directly use DataSpread via our [cloud-hosted site][siteinfo]. Try this step-by-step guide to get a quick glimpse of what DataSpread is and what it can do [[Quick Start Guide]].
+You can directly use DataSpread via our [cloud-hosted site][siteinfo]. Try our [[Quick Start Guide]] to get a quick glimpse of what DataSpread can do.
 
 ### Motivation
 Spreadsheet software is the tool of choice for ad-hoc tabular data management with adoption by billions of users. However, spreadsheets are not scalable, unlike database systems. DataSpread is a system that **holistically unifies databases and spreadsheets** with the goal of interactively operating on large datasets.
@@ -20,7 +20,7 @@ Also like traditional spreadsheet software, DataSpread supports the use of 225+ 
 
 It supports all of these operations while scaling to *arbitrarily large* spreadsheets.
 
-In addition, starting from version 0.3, DataSpread supports **tables management** and **SQL and relational algebra**, all within the spreadsheet interface. That is, DataSpread allows users to declare and use tables from the spreadsheet front-end or the relational database back-end, and reuse the same tables multiple times across the same or different spreadsheets. Moreover, DataSpread enables users to express SQL queries or relational algebra within the spreadsheet interface, allowing users to compose complex relational expressions beyond what spreadsheets can currently offer. For example, expressing joins is now a simple matter of a few clicks on the frontend.
+Starting from version 0.3, DataSpread supports **tables management** and **SQL and relational algebra**, all within the spreadsheet interface. That is, DataSpread allows users to declare and use tables from the spreadsheet front-end or the relational database back-end, and reuse the same tables multiple times across the same or different spreadsheets. Moreover, DataSpread enables users to express SQL queries or relational algebra within the spreadsheet interface, allowing users to compose complex relational expressions beyond what spreadsheets can currently offer. For example, expressing joins is now a simple matter of a few clicks on the frontend.
 
 Also starting from version 0.3, DataSpread no longer requires users to wait for complex or large formulae to be evaluated, by displaying placeholder values, and filling these values asynchronously via our **asynchronous formula evaluation engine**.
 
