@@ -87,7 +87,7 @@ _**Step 15:**_ Now let's see how to employ SQL queries within DataSpread. Click 
 
 `=SQL("SELECT employee,dept FROM employlist WHERE dept = 'Engr'")`
 
-_**Step 16:**_ This query will return two rows corresponding to Rhonda and Lee. Enter the formulas accordingly from the table below. 
+_**Step 16:**_ This query will return two rows corresponding to Rhonda and Lee. Enter the formulae accordingly from the table below. 
 
 |     |         A        |         B        |
 | --- | ---------------- | ---------------- |
@@ -123,7 +123,7 @@ _**Step 20:**_ What if we want to see all of the newly hired employees? We can a
 
 `=DIFFERENCE(G1:J4, A1:D5)`
 
-_**Step 21:**_ The value returned in cell `D7` is `[2 x 4]` which indicates that the result is a table with 2 rows and 4 columns. Next, type in the `Index` formula according to the table shown below:
+_**Step 21:**_ The value returned in cell `D7` is `[2 x 4]` which indicates that the result is a table with 2 rows and 4 columns. Next, type in the `Index` formula according to the table shown below. Or, if you'd like, as in Step 16, we can fill in `INDEX($D$7,0,1)` corresponding to the first cell and then drag across to populate the rest of the cells. 
 
 |     | ... |         D        |         E        |         F        |         G        |
 | --- | --- | ---------------- | ---------------- | ---------------- | ---------------- |
@@ -131,6 +131,7 @@ _**Step 21:**_ The value returned in cell `D7` is `[2 x 4]` which indicates that
 |  8  | ... | `=INDEX(D7,0,1)` | `=INDEX(D7,0,2)` | `=INDEX(D7,0,3)` | `=INDEX(D7,0,4)` |
 |  9  | ... | `=INDEX(D7,1,1)` | `=INDEX(D7,1,2)` | `=INDEX(D7,1,3)` | `=INDEX(D7,1,4)` |
 |  10 | ... | `=INDEX(D7,2,1)` | `=INDEX(D7,2,2)` | `=INDEX(D7,2,3)` | `=INDEX(D7,2,4)` |
+
 
 The result shows the set difference of these two regions, which is, precisely the newly hired employees, as displayed below:
 
@@ -140,7 +141,7 @@ _**Step 22:**_ Now, say we want to see all of the hired employees, including bot
 
 `=UNION(A1:D5, D7)`
 
-_**Step 23:**_ On pressing enter, you will see a table value with `[6 x 4]` displayed in cell `A11`. If you want to check the result of the `UNION`, type in the `INDEX` formula into cells, according to the table shown below:
+_**Step 23:**_ On pressing enter, you will see a table value with `[6 x 4]` displayed in cell `A11`. If you want to check the result of the `UNION`, type in the `INDEX` formula into cells (or type and drag, as in Step 16), according to the table shown below:
 
 |      |         A         |         B         |         C         |         D         |
 | ---- | ----------------- | ----------------- | ----------------- | ----------------- |
@@ -165,7 +166,7 @@ _**Step 24:**_ Suppose each department has a bonus for this year. Copy the follo
 |  Sales |  5000   |
 |  Engr  |  15000  |
 
-_**Step 25:**_ Now how can we add the bonus to each employee according to the department. We can use the natural `Join` operator. The `Join` operator will take the first row of each region as it's attributes. In this case, since both table have `dept` attribute, the join will be performed base on `dept`. Place the formula below into cell `A20`:
+_**Step 25:**_ Next, we'd like to add the bonus to each employee according to the department. We can use the natural `Join` operator. The `Join` operator will take the first row of each region as it's attributes. In this case, since both table have `dept` attribute, the join will be performed base on `dept`. Place the formula below into cell `A20`:
 
 `=JOIN(A11,F12:G15)`
 
