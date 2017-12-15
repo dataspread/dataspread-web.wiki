@@ -3,6 +3,7 @@ The navigation panel provides a high level overview of the Spreadsheet. This hel
 * The first and last row numbers of the rows the node spans (**[Start, End]**)
 * The number of children of that node (**Sub-categories**)
 * The histogram distribution of the children nodes.
+
 We will talk about the operations that a user can perform on the navigation panel in the sections below. 
 
 ### Show/Hide the Navigation Panel
@@ -11,8 +12,19 @@ The navigation panel is hidden by default. After either importing or loading a s
 ### Scroll the Navigation Tree
 The navigation tree always displays the highest level of abstraction, i.e. the uppermost level of the tree. At each level, users can scroll through the navigation tree to view all the nodes within that level.
 
+### Expand/Collapse a Node
+Each node (except leaf nodes) in the navigation tree can be expanded. When a node is expanded, it's children nodes are displayed. On the other hand, when an expanded node is collapsed, the children nodes are hidden.
+
 ### Click Through the Tree Nodes (substitutes scroll)
 Each node at any given level spans several rows within the spreadsheet. When user clicks on a node, the spreadsheet focus is shifted to the first row corresponding to that node. This is a substitution of the users scrolling to specific regions of interest. This feature comes in handy for large spreadsheets.
 
 ### Click Through the Histogram Columns (also substitutes scroll)
-Has the same effect as clicking through the nodes. The columns in the histogram of a node at level _**k**_ corresponds to the children of that node, i.e. nodes in the next level _**k+1**_.
+Has the same effect as clicking through the nodes. The columns in the histogram of a node at level _**k**_ corresponds to the children of that node, i.e. nodes in the next level _**k+1**_. This provides an alternate option to expanding a node and clicking through it's children.
+
+### Organize the Spreadsheet by Different Attributes
+Users can choose to organize a spreadsheet by any attribute. This can be done by selecting an attribute from the drop down menu **Organize By** in the navigation panel. Whenever user selects an attribute, the spreadsheet is sorted and a new navigation tree based on the selected attribute is displayed. In the absence of a organizing attribute (when a spreadsheet is either imported or opened for the first time), the navigation tree is constructed by uniformly distributing the rows to each node, at any given level.
+
+### Restrictions
+* The navigation feature only works for tabular data, currently.
+* All the computation is in memory and one shot. Therefore, larger the spreadsheet slower the construction time for the navigation panel/
+* Only string sort is supported when organizing the spreadsheet.
