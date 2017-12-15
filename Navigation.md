@@ -9,8 +9,10 @@ For example, in Figure 1, we can see the first two nodes at topmost level of the
 ### Show/Hide the Navigation Panel
 The navigation panel is hidden by default. After either importing or loading a spreadsheet, users can choose to display the navigation panel by checking View->Navigation Panel (Figure 1). Unchecking the option would hide the panel. 
 ![Figure 1: Show/Hide Navigation Panel](./Images/viewNav.JPG)
+
 ### Scroll the Navigation Tree
 The navigation tree always displays the highest level of abstraction, i.e. the topmost level of the tree. At each level, users can scroll through the navigation tree to view all the nodes within that level.
+![Figure 2: Expand/Collapse a Node](./Images/scrollNav.JPG)
 
 ### Expand/Collapse a Node
 Each node (except leaf nodes) in the navigation tree can be expanded. When a node is expanded, it's children nodes are displayed. On the other hand, when an expanded node is collapsed, the children nodes are hidden. Note that, the color of the histogram of all the nodes at any given level is the same, but different from other levels. For example, in Figure 1 , the color of the histograms at level 0 is red(ish) while at level 1, the color is violet.
