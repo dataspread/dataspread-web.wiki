@@ -11,6 +11,7 @@ The navigation panel is hidden by default. After either importing or loading a s
 <p align="center"> 
 Figure 1: Show/Hide Navigation Panel.
 </p>
+
 ### Scroll the Navigation Tree
 The navigation tree always displays the highest level of abstraction, i.e. the topmost level of the tree. At each level, users can scroll through the navigation tree to view all the nodes within that level.
 ![](./Images/scrollNav.JPG)
