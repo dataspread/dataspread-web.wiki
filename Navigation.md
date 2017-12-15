@@ -26,5 +26,6 @@ Users can choose to organize a spreadsheet by any attribute. This can be done by
 
 ### Restrictions
 * The navigation feature only works for tabular data, currently.
-* All the computation is in memory and one shot. Therefore, larger the spreadsheet slower the construction time for the navigation panel/
+* The first row of the table is the header.
+* All the computation is in memory and one shot. Therefore, larger the spreadsheet slower the construction time for the navigation panel.
 * Only string sort is supported when organizing the spreadsheet.
