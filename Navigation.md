@@ -13,13 +13,13 @@ The navigation panel is hidden by default. After either importing or loading a s
 The navigation tree always displays the highest level of abstraction, i.e. the topmost level of the tree. At each level, users can scroll through the navigation tree to view all the nodes within that level.
 
 ### Expand/Collapse a Node
-Each node (except leaf nodes) in the navigation tree can be expanded. When a node is expanded, it's children nodes are displayed. On the other hand, when an expanded node is collapsed, the children nodes are hidden.
+Each node (except leaf nodes) in the navigation tree can be expanded. When a node is expanded, it's children nodes are displayed. On the other hand, when an expanded node is collapsed, the children nodes are hidden. Note that, the color of the histogram of all the nodes at any given level is the same, but different from other levels. For example, in Figure 1 , the color of the histograms at level 0 is red(ish) while at level 1, the color is violet.
 
 ### Click Through the Tree Nodes (substitutes scroll)
 Each node at any given level spans several rows within the spreadsheet. When user clicks on a node, the spreadsheet focus is shifted to the first row corresponding to that node. This is a substitution of the users scrolling to specific regions of interest. This feature comes in handy for large spreadsheets.
 
 ### Click Through the Histogram Columns (also substitutes scroll)
-This has the same effect as clicking through the nodes. The columns in the histogram of a node at level _**k**_ corresponds to the children of that node, i.e. nodes in the next level _**k+1**_. This provides an alternate option to expanding a node and clicking through it's children. Note that, the color of the histogram of all the nodes at any given level is the same, but different from other levels. For example, in Figure 1 , the color of the histograms at level 0 is red(ish) while at level 1, the color is violet.
+This has the same effect as clicking through the nodes. The columns in the histogram of a node at level _**k**_ corresponds to the children of that node, i.e. nodes in the next level _**k+1**_. This provides an alternate option to expanding a node and clicking through it's children. 
 
 ### Organize the Spreadsheet by Different Attributes
 Users can choose to organize a spreadsheet by any attribute. This can be done by selecting an attribute from the drop down menu **Organize By** in the navigation panel. Whenever user selects an attribute, the spreadsheet is sorted and a new navigation tree based on the selected attribute is displayed. In the absence of a organizing attribute (when a spreadsheet is either imported or opened for the first time), the navigation tree is constructed by uniformly distributing the rows to each node, at any given level.
