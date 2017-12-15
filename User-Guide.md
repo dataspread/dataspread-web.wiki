@@ -6,3 +6,4 @@
 3. [[Tables Management]]
 4. [[Formulae Using Tables]]
 5. [[Querying Tables]]
+6. [[Navigation]]
