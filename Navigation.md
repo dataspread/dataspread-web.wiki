@@ -1,19 +1,18 @@
-The table functionality enables users to declare a region of the spreadsheet that will be synced with a relational table in the underlying database. DataSpread adds a context menu to deal with tables as shown in the following figure.
-We will talk about the operations that a user can perform using this context menu in the sections below. All of the table operations act on a selected region.
+The navigation panel provides a high level overview of the Spreadsheet. This helps users to sift through a large amount of data by abstracting the spreadsheet at different levels of granularity. The abstraction is a hierarchical navigation tree. At any given level of the tree, users can click through the nodes to access specific portions of the spreadsheet they are interested in without having to scroll through millions of rows. Each nodes contains the following information:
+* The name of the node (**Name**)
+* The first and last row numbers of the rows the node spans (**[Start, End]**)
+* The number of children of that node (**Sub-categories**)
+* The histogram distribution of the children nodes.
+We will talk about the operations that a user can perform on the navigation panel in the sections below. 
 
-![Table Operations](./Images/DataSpread-TableOperations.png)
+### Show/Hide the Navigation Panel
+The navigation panel is hidden by default. After either importing or loading a spreadsheet, users can choose to display the navigation panel by checking View->Navigation Panel. Unchecking the option would hide the panel. 
 
-### Create a table
-Users can create a relational table from a collection of spreadsheet cells. To do this, first select an area that has data organized as rows and columns as shown in the figure above. Choose the Create Table option from the right click menu; this prompts the user for a table name. After entering a table name, DataSpread creates a table in the underlying database and links the table to the selected region.
+### Scroll the Navigation Tree
+The navigation tree always displays the highest level of abstraction, i.e. the uppermost level of the tree. At each level, users can scroll through the navigation tree to view all the nodes within that level.
 
-### Link a table (Display Table)
-Linking a table implies displaying data from an existing table in the underlying database to the sheet in the selected region. To declare a region on the spreadsheet as "linked" with a table from the underlying database, select an area on the spreadsheet and choose the link option from the right click menu. Selecting the link option brings up a dialog to pick a table to be associated with the selected area. Note that if the table to be associated with the area is larger than the area, only a portion of the table (rows and columns) will be displayed.
+### Click Through the Tree Nodes (substitutes scroll)
+Each node at any given level spans several rows within the spreadsheet. When user clicks on a node, the spreadsheet focus is shifted to the first row corresponding to that node. This is a substitution of the users scrolling to specific regions of interest. This feature comes in handy for large spreadsheets.
 
-### Unlink a table
-Select any cell from the table and choose the unlink operation to remove the association between the table area in the sheet and the table from the underlying database. Notice here that the table in the database is not deleted, this action only removes the link between the sheet and the table.
-
-### Append/Delete rows
-To add rows to a table, select the cells just below a linked table that you would like to add and choose the Add Tuples option. To remove a row, select it on the table and choose Delete Tuples option.
-
-### Append/Delete Columns
-To add columns to a table, select cells just right of a linked table that you would like to add and choose the Add Columns option. To delete a column, select it on the table and choose the Delete Columns option.
+### Click Through the Histogram Columns (also substitutes scroll)
+Has the same effect as clicking through the nodes. The columns in the histogram of a node at level _**k**_ corresponds to the children of that node, i.e. nodes in the next level _**k+1**_.
