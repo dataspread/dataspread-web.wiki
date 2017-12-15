@@ -1,16 +1,16 @@
-The navigation panel provides a high level overview of the Spreadsheet. This helps users to sift through a large amount of data by abstracting the spreadsheet at different levels of granularity. The abstraction is a hierarchical navigation tree. At any given level of the tree, users can click through the nodes to access specific portions of the spreadsheet they are interested in without having to scroll through millions of rows. Each nodes contains the following information:
+The navigation panel provides a high level overview of the Spreadsheet. This helps users to sift through a large amount of data by abstracting the spreadsheet at different levels of granularity. The abstraction is a hierarchical navigation tree. At any given level of the tree, users can click through the nodes to access specific portions of the spreadsheet they are interested in without having to scroll through millions of rows. Each node contains the following information:
 * The name of the node (**Name**)
 * The first and last row numbers of the rows the node spans (**[Start, End]**)
 * The number of children of that node (**Sub-categories**)
 * The histogram distribution of the children nodes.
 
-We will talk about the operations that a user can perform on the navigation panel in the sections below. 
+For example, in Figure 2, we can see the first two nodes at topmost level of the tree. We will talk about the operations that a user can perform on the navigation panel in the sections below. 
 
 ### Show/Hide the Navigation Panel
-The navigation panel is hidden by default. After either importing or loading a spreadsheet, users can choose to display the navigation panel by checking View->Navigation Panel. Unchecking the option would hide the panel. 
+The navigation panel is hidden by default. After either importing or loading a spreadsheet, users can choose to display the navigation panel by checking View->Navigation Panel (Figure 1). Unchecking the option would hide the panel. 
 
 ### Scroll the Navigation Tree
-The navigation tree always displays the highest level of abstraction, i.e. the uppermost level of the tree. At each level, users can scroll through the navigation tree to view all the nodes within that level.
+The navigation tree always displays the highest level of abstraction, i.e. the topmost level of the tree. At each level, users can scroll through the navigation tree to view all the nodes within that level.
 
 ### Expand/Collapse a Node
 Each node (except leaf nodes) in the navigation tree can be expanded. When a node is expanded, it's children nodes are displayed. On the other hand, when an expanded node is collapsed, the children nodes are hidden.
