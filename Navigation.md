@@ -8,7 +8,7 @@ For example, in Figure 1, we can see the first two nodes at topmost level of the
 ### Show/Hide the Navigation Panel
 The navigation panel is hidden by default. After either importing or loading a spreadsheet, users can choose to display the navigation panel by checking View->Navigation Panel (Figure 1). Unchecking the option would hide the panel. 
 ![](./Images/viewNav.JPG)
-* Figure 1: Show/Hide Navigation Panel.
+<p align="center"> Figure 1: Show/Hide Navigation Panel.<p>
 ### Scroll the Navigation Tree
 The navigation tree always displays the highest level of abstraction, i.e. the topmost level of the tree. At each level, users can scroll through the navigation tree to view all the nodes within that level.
 ![](./Images/scrollNav.JPG)
