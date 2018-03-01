@@ -5,14 +5,25 @@ We currently support the following set of API.
 * `/getBooks`
 
   Gets a list of books names.
+  
+  Output: List<String>
+
+  Sample: ["GPA","strike_locations","global_inflation_rates","tuition_waivers"]
 
 * `/getSheets/{book}`
 
   Gets a list of sheet names for a specific book.
 
+  Output: List<String>
+
+  Sample:["Strikes","activities","equipments"]
+
+
 * `/getCell/{book}/{sheet}/{row}/{col}`
 
   Gets a specific cell of a sheet based on a row and column number.
+
+  Output: 
 
 * `/getCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
 
