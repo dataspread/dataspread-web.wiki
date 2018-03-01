@@ -6,7 +6,7 @@ We currently support the following set of API.
 
   Gets a list of books names.
   
-  Output: List"<String>"
+  Output: List(String)
 
   Sample: ["GPA","strike_locations","global_inflation_rates","tuition_waivers"]
 
@@ -14,7 +14,7 @@ We currently support the following set of API.
 
   Gets a list of sheet names for a specific book.
 
-  Output: List"<String>"
+  Output: List(String)
 
   Sample:["Strikes","activities","equipments"]
 
