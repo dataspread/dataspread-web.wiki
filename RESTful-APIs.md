@@ -41,7 +41,7 @@ We currently support the following set of API.
 
   Output: Boolean
 
-  Sample: True/False
+  Sample: {success="True"}
 
 * `/putCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
 
@@ -50,7 +50,7 @@ This request accepts the value as the body of the request.
 
   Output: Boolean
 
-  Sample: True/False
+  Sample: {success="True"}
 
 ### TODOs
 * Get Sheet Metadata, e.g., the total number of rows and columns.
