@@ -8,7 +8,7 @@ We currently support the following set of API.
   
   Output: List(String)
 
-  Sample: ["GPA","strike_locations","global_inflation_rates","tuition_waivers"]
+  Sample: {books=["GPA","strike_locations","global_inflation_rates","tuition_waivers"]}
 
 * `/getSheets/{book}`
 
@@ -16,27 +16,41 @@ We currently support the following set of API.
 
   Output: List(String)
 
-  Sample:["Strikes","activities","equipments"]
+  Sample: {sheets=["Strikes","activities","equipments"]}
 
 
 * `/getCell/{book}/{sheet}/{row}/{col}`
 
   Gets a specific cell of a sheet based on a row and column number.
 
-  Output: 
+  Output: Cell
+
+  Sample: {row="1", col="1", value="test", formula=""}
 
 * `/getCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
 
   Get a collection of cells based on a range. 
 
+  Output: List(Cell)
+
+  Sample: [cells=[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]
+
 * `/putCell/{book}/{sheet}/{row}/{col}/{value}`
 
   Update the value of a cell.
+
+  Output: Boolean
+
+  Sample: True/False
 
 * `/putCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
 
   Update the value of all the cells that are specified by a range.
 This request accepts the value as the body of the request. 
+
+  Output: Boolean
+
+  Sample: True/False
 
 ### TODOs
 * Get Sheet Metadata, e.g., the total number of rows and columns.
