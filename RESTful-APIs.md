@@ -33,7 +33,7 @@ We currently support the following set of API.
 
   Output: List(Cell)
 
-  Sample: [cells=[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]
+  Sample: {cells=[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]}
 
 * `/putCell/{book}/{sheet}/{row}/{col}/{value}`
 
