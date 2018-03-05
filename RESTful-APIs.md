@@ -25,7 +25,7 @@ We currently support the following set of API.
 
   Output: Cell
 
-  Sample: {row="1", col="1", value="test", formula=""}
+  Sample: {cell={row="1", col="1", value="test", formula=""}}
 
 * `/getCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
 
