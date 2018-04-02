@@ -39,6 +39,8 @@ We currently support the following set of API.
 
   Update the value of a cell.
 
+  Input: Path variables: book, sheet, row, col, value. 
+
   Output: Boolean
 
   Sample: {"success":"True"}
@@ -47,6 +49,8 @@ We currently support the following set of API.
 
   Update the value of all the cells that are specified by a range.
 This request accepts the value as the body of the request. 
+
+  Input: Path variables: book, sheet, row1, row2, col1, col2. Request body: value.
 
   Output: Boolean
 
