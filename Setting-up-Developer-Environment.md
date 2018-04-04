@@ -1,6 +1,4 @@
-You can directly use DataSpread via our [cloud-hosted site][siteinfo]. This is the easiest way to explore DataSpread!
-
-To host DataSpread locally, you can either use one of the pre-built war files available [here][warlink], or build the war file yourself from the source.
+Please follow the below steps for the developer environment.
 
 ### Required Software
 
@@ -37,9 +35,13 @@ To host DataSpread locally, you can either use one of the pre-built war files av
  
 6. Install IntelliJ. You need to make sure you download the ultimate version. You can get the educational account by applying [here][intelliJ account].
 
-7. Check out this repository through IntelliJ using either git or Github. Enable Tool Bars and Tool Buttons in the IntelliJ view. On the right toolbar, click on Maven project and import the dependency. Create a new configuration for local tomcat server. Under deployment section, use the webapp:war exploded as the artifact.
+7. Check out this repository through IntelliJ using either git or Github.
 
-8. Now you are ready to run the DataSpread program. Visit the URL where Tomcat is installed. It will typically be [http://localhost:8080/DataSpread_war/][install_loc] for a local install.
+8. Enable Tool Bars and Tool Buttons in the IntelliJ view. On the right toolbar, click on Maven project and import the dependency. 
+
+9. Under the Run menu, create a new configuration for local tomcat server. Under deployment section, use the webapp:war exploded as the artifact.
+
+8. Now you are ready to run the DataSpread program. Run the application and a new webpage will automatically pop up. If not, you can also type in [http://localhost:8080] in any browser.
 
 
 License
