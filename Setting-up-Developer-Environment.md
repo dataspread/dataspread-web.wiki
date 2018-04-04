@@ -41,7 +41,7 @@ Please follow the below steps for the developer environment.
 
 9. Under the Run menu, create a new configuration for local tomcat server. Under deployment section, use the webapp:war exploded as the artifact.
 
-8. Now you are ready to run the DataSpread program. Run the application and a new webpage will automatically pop up. If not, you can also type in [http://localhost:8080] in any browser.
+8. Now you are ready to run the DataSpread program. Run the application and a new webpage will automatically pop up. If not, you can also type in http://localhost:8080 in any browser.
 
 
 License
