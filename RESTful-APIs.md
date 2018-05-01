@@ -56,6 +56,45 @@ This request accepts the value as the body of the request.
 
   Sample: {"success":"True"}
 
+* `/createTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
+
+  Create a new table in the specified book, sheet, and range on the sheet.
+
+  Input: Path variables: book, sheet, row1, row2, col1, col2. 
+
+  Output: Boolean
+
+  Sample: {"success":"True"}
+
+* `/linkTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
+
+  Link a table from the database to the specified book, sheet, and range on the sheet.
+
+  Input: Path variables: book, sheet, row1, row2, col1, col2.
+
+  Output: Range
+
+  Sample: {"range": {"row1 = 1", "col1 = 1", "row2 = 3", "col2 = 4"}}
+
+* `/sortTable/{table}/{order}`
+
+  Sort a table by the given order clause.
+
+  Input: Path variables: table, order.
+
+  Output: Boolean
+
+  Sample: {"success":"True"}
+
+* `/filterTable/{table}/{filter}`
+
+  Filter the table with the given filter clause. 
+
+  Input: Path variables: table, filter.
+
+  Output: Boolean
+
+  Sample: {"success":"True"}
 ### TODOs
 * Get Sheet Metadata, e.g., the total number of rows and columns.
 * Insert/Delete row/column.
