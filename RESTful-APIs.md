@@ -56,7 +56,7 @@ This request accepts the value as the body of the request.
 
   Sample: {"success":"True"}
 
-# **Table Functions**
+## **Table Functions**
 
 * `/createTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
 
