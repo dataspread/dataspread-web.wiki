@@ -56,6 +56,8 @@ This request accepts the value as the body of the request.
 
   Sample: {"success":"True"}
 
+# **Table Functions**
+
 * `/createTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
 
   Create a new table in the specified book, sheet, and range on the sheet.
