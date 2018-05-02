@@ -74,29 +74,33 @@ This request accepts the value as the body of the request.
 
   Input: Path variables: book, sheet, row1, row2, col1, col2.
 
-  Output: Range
+  Output: List(Cell)
 
-  Sample: {"range": {"row1 = 1", "col1 = 1", "row2 = 3", "col2 = 4"}}
+  Sample: {"cells":[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]}
 
-* `/sortTable/{table}/{order}`
+* `/sortTable/{table}/{order}/{row1}-{row2}/{col1}-{col2}`
 
   Sort a table by the given order clause.
 
-  Input: Path variables: table, order.
+  Input: Path variables: table, order(the statement in the ORDER BY clause in SQL query), the range(row1, row2, row3, row4).
 
-  Output: Boolean
+  Input Sample: order: "column1, column2...ASC|DESC". 
 
-  Sample: {"success":"True"}
+  Output: Range
 
-* `/filterTable/{table}/{filter}`
+  Output Sample: {"range": {"row1 = 1", "col1 = 1", "row2 = 3", "col2 = 4"}}
+
+* `/filterTable/{table}/{filter}/{row1}-{row2}/{col1}-{col2}`
 
   Filter the table with the given filter clause. 
 
-  Input: Path variables: table, filter.
+  Input: Path variables: table, filter(the statement in the WHERE clause in SQL query), the range(row1, row2, row3, row4).
 
-  Output: Boolean
+  Input Sample: filter: "column1 = 1, column2 = 2".
 
-  Sample: {"success":"True"}
+  Output: Range
+
+  Output Sample: {"range": {"row1 = 1", "col1 = 1", "row2 = 3", "col2 = 4"}}
 ### TODOs
 * Get Sheet Metadata, e.g., the total number of rows and columns.
 * Insert/Delete row/column.
