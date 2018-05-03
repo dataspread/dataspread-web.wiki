@@ -18,7 +18,6 @@ We currently support the following set of API.
 
   Sample: {"sheets":["Strikes","activities","equipments"]}
 
-
 * `api/getCell/{book}/{sheet}/{row}/{col}`
 
   Gets a specific cell of a sheet based on a row and column number.
@@ -101,116 +100,6 @@ This request accepts the value as the body of the request.
   Output: a list of sheet names and a collection of cells of the first sheet
 
   Sample: {"sheets":["Strikes","activities","equipments"], "cells":[{row="1", col="1", value="test", formula=""}]}
-
-* `/getBooks`
-
-  Gets a list of books names.
-  
-  Output: List(String)
-
-  Sample: {"books":["GPA","strike_locations","global_inflation_rates","tuition_waivers"]}
-
-* `/getSheets/{book}`
-
-  Gets a list of sheet names for a specific book.
-
-  Output: List(String)
-
-  Sample: {"sheets":["Strikes","activities","equipments"]}
-
-
-* `/getCell/{book}/{sheet}/{row}/{col}`
-
-  Gets a specific cell of a sheet based on a row and column number.
-
-  Output: Cell
-
-  Sample: {"cell":{row="1", col="1", value="test", formula=""}}
-
-* `/getCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
-
-  Get a collection of cells based on a range. 
-
-  Output: List(Cell)
-
-  Sample: {"cells":[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]}
-
-* `/putCell/{book}/{sheet}/{row}/{col}/{value}`
-
-  Update the value of a cell.
-
-  Input: Path variables: book, sheet, row, col, value. 
-
-  Output: Boolean
-
-  Sample: {"success":"True"}
-
-* `/putCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
-
-  Update the value of all the cells that are specified by a range.
-This request accepts the value as the body of the request. 
-
-  Input: Path variables: book, sheet, row1, row2, col1, col2. Request body: value.
-
-  Output: Boolean
-
-  Sample: {"success":"True"}
-
-## **Book Functions**
-
-* `/getBooks`
-
-  Gets a list of books names.
-  
-  Output: List(String)
-
-  Sample: {"books":["GPA","strike_locations","global_inflation_rates","tuition_waivers"]}
-
-* `/addBook/{book}`
-
-  Add a new book
-
-  Input: Path variables: book
-
-  Sample: /addBook/students
-
-  Output: Boolean
-
-  Sample: {"success":"True"}
-
-* `/changeBookname/{book}/{new_book}`
-
-  Change the existing book name
-
-  Input: Path variables: book, new_book
-
-  Sample: /addBook/students/teachers
-
-  Output: Boolean
-
-  Sample: {"success":"True"}
-
-* `/openBook/{book}/{new_book}`
-
-  Change the existing book name
-
-  Input: Path variables: book, new_book
-
-  Sample: /addBook/students/teachers
-
-  Output: Boolean
-
-  Sample: {"success":"True"}
-
-## **Sheet Functions**
-
-* `/getSheets/{book}`
-
-  Gets a list of sheet names for a specific book.
-
-  Output: List(String)
-
-  Sample: {"sheets":["Strikes","activities","equipments"]}
 
 ## **Table Functions**
 
