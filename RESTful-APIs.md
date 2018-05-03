@@ -78,13 +78,13 @@ This request accepts the value as the body of the request.
 
   Sample: {"cells":[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]}
 
-* `/sortTable/{table}/{order}/{row1}-{row2}/{col1}-{col2}`
+* `/sortTable/{table}/{attribute}/{order}/{row1}-{row2}/{col1}-{col2}`
 
   Sort a table by the given order clause.
 
   Input: Path variables: table, order(the statement in the ORDER BY clause in SQL query), the range(row1, row2, row3, row4).
 
-  Input Sample: order: "column1, column2...ASC|DESC". 
+  Input Sample: Suppose there's a table called students with attributes name, class, and GPA. We want to sort this table by GPA from highest to lowest in the given range. The table input would be the table name "students", the attribute would be "GPA", and the order would be "DESC" for descending order. 
 
   Output: Range
 
@@ -96,7 +96,7 @@ This request accepts the value as the body of the request.
 
   Input: Path variables: table, filter(the statement in the WHERE clause in SQL query), the range(row1, row2, row3, row4).
 
-  Input Sample: filter: "column1 = 1, column2 = 2".
+  Input Sample: Suppose there's a table called students with attributes name, class, and GPA. We want to filter out all the non-seniors from the students table in the given range. The table input would be the table name "students", the filter input would be "class = senior".
 
   Output: Range
 
