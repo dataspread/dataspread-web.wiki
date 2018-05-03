@@ -103,7 +103,7 @@ This request accepts the value as the body of the request.
 
 ## **Table Functions**
 
-* `/createTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
+* `api/createTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
 
   Create a new table in the specified book, sheet, and range on the sheet.
 
@@ -113,7 +113,7 @@ This request accepts the value as the body of the request.
 
   Sample: {"success":"True"}
 
-* `/linkTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
+* `api/linkTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
 
   Link a table from the database to the specified book, sheet, and range on the sheet.
 
@@ -123,7 +123,7 @@ This request accepts the value as the body of the request.
 
   Sample: {"cells":[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]}
 
-* `/sortTable/{table}/{attribute}/{order}/{row1}-{row2}/{col1}-{col2}`
+* `api/sortTable/{table}/{attribute}/{order}/{row1}-{row2}/{col1}-{col2}`
 
   Sort a table by the given order clause.
 
@@ -135,7 +135,7 @@ This request accepts the value as the body of the request.
 
   Output Sample: {"range": {"row1 = 1", "col1 = 1", "row2 = 3", "col2 = 4"}}
 
-* `/filterTable/{table}/{filter}/{row1}-{row2}/{col1}-{col2}`
+* `api/filterTable/{table}/{filter}/{row1}-{row2}/{col1}-{col2}`
 
   Filter the table with the given filter clause. 
 
