@@ -56,6 +56,62 @@ This request accepts the value as the body of the request.
 
   Sample: {"success":"True"}
 
+## **Book Functions**
+
+* `/getBooks`
+
+  Gets a list of books names.
+  
+  Output: List(String)
+
+  Sample: {"books":["GPA","strike_locations","global_inflation_rates","tuition_waivers"]}
+
+* `/addBook/{book}`
+
+  Add a new book
+
+  Input: Path variables: book
+
+  Sample: /addBook/students
+
+  Output: Boolean
+
+  Sample: {"success":"True"}
+
+* `/changeBookname/{book}/{new_book}`
+
+  Change the existing book name
+
+  Input: Path variables: book, new_book
+
+  Sample: /addBook/students/teachers
+
+  Output: Boolean
+
+  Sample: {"success":"True"}
+
+* `/openBook/{book}/{new_book}`
+
+  Change the existing book name
+
+  Input: Path variables: book, new_book
+
+  Sample: /addBook/students/teachers
+
+  Output: Boolean
+
+  Sample: {"success":"True"}
+
+## **Sheet Functions**
+
+* `/getSheets/{book}`
+
+  Gets a list of sheet names for a specific book.
+
+  Output: List(String)
+
+  Sample: {"sheets":["Strikes","activities","equipments"]}
+
 ## **Table Functions**
 
 * `/createTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
