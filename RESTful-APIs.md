@@ -8,7 +8,7 @@ We currently support the following set of API.
 
 ### [Books][]
 - **[[<code>GET</code> lalala|GET_list]]**
-[[GET lalala|GET_list]]
+[[<code>GET</code> lalala|GET_list]]
 - **[<code>GET</code> Account](/accounts/GET_id.md)**
 - **[<code>GET</code> Account Plans list](/plans/GET_list.md)**
 - **[<code>GET</code> Account Plan](/plans/GET_id.md)**
