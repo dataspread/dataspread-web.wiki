@@ -7,7 +7,7 @@ We currently support the following set of API.
 - **[<code>GET</code> Available Phone Numbers list](/available_phone_numbers/GET_list.md)**
 
 ### [Books][]
-- **[[<code>GET</code> GET_list|GET_list]]**
+- **[[<code>GET</code> lalala|GET_list]]**
 [[ssd f|GET_list]]
 - **[<code>GET</code> Account](/accounts/GET_id.md)**
 - **[<code>GET</code> Account Plans list](/plans/GET_list.md)**
