@@ -2,6 +2,38 @@ To allow programmatic access to the functionality provided by DataSpread we intr
 These APIs abstract the backend functionality of DataSpread and be used to build an interface for DataSpread. 
 We currently support the following set of API. 
 
+### General
+- **[<code>GET</code> Time Zones list](/time_zones/GET_list.md)**
+- **[<code>GET</code> Available Phone Numbers list](/available_phone_numbers/GET_list.md)**
+
+### [Books][]
+- **[<code>GET</code> Accounts list](/accounts/GET_list.md)**
+- **[<code>GET</code> Account](/accounts/GET_id.md)**
+- **[<code>GET</code> Account Plans list](/plans/GET_list.md)**
+- **[<code>GET</code> Account Plan](/plans/GET_id.md)**
+
+### [Sheets][]
+- **[<code>GET</code> Services list](/services/GET_list.md)**
+- **[<code>GET</code> Service](/services/GET_id.md)**
+- **[<code>POST</code> Create Service](/services/POST_create.md)**
+- **[<code>PUT</code> Update Service](/services/PUT_update_id.md)**
+- **[<code>DELETE</code> Cancel Service](/services/DELETE_id.md)**
+- **[<code>POST</code> Set Service Setting](/service_settings/POST_create.md)**
+
+
+### [Format][]
+- **[<code>GET</code> Channel Type List](/channel_types/GET_list.md)**
+- **[<code>GET</code> Channel Type](/channel_types/GET_id.md)**
+- **[<code>POST</code> Create Channel Type](/channel_types/POST_create.md)**
+- **[<code>PUT</code> Update Channel Type](/channel_types/PUT_update_id.md)**
+- **[<code>DELETE</code> Delete Channel Type](/channel_types/DELETE_id.md)**
+
+### [Authenication][]
+- **[<code>GET</code> Service Channel](/service_channels/GET_id.md)**
+- **[<code>POST</code> Create Service Channel](/service_channels/POST_create.md)**
+- **[<code>PUT</code> Update Service Channel](/service_channels/PUT_update_id.md)**
+- **[<code>DELETE</code> Delete Service Channel](/service_channels/DELETE_id.md)**
+
 * `api/getBooks`
 
   Gets a list of books names.
@@ -152,3 +184,7 @@ This request accepts the value as the body of the request.
 * Link table.
 * Push formula updates from the back-end.
 * Integrate with DataSpread interface. 
+
+[Books]: /accounts/
+[Sheets]: /services/
+[Format]: /channel-types
