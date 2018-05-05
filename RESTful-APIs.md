@@ -7,10 +7,10 @@ We currently support the following set of API.
 - **[<code>GET</code> Get Cells](GET_Cells)**
 - **[<code>PUT</code> Put Cells](PUT_cells)**
 
-### [Books](Book Object)
+### [Books](Book_Object)
 
-- **[<code>GET</code> Get Books](/API/Books/Get Books)**
-- **[<code>POST</code> Add Book](Add Book)**
+- **[<code>GET</code> Get Books](/API/Books/Get_Books)**
+- **[<code>POST</code> Add Book](Add_Book)**
 - **[<code>GET</code> Share Book](SHARE_book)**
 - **[<code>PUT</code> Delete Book](DELETE_book)**
 - **[<code>PUT</code> Change Book Name](CHANGE_book)**
