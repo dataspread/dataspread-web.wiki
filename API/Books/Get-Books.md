@@ -1,6 +1,6 @@
     GET /api/getBooks
 
-Returns a list of [books](BOOK) that is owned or shared with the current user.
+Returns a list of [books](Book-Object) that is owned or shared with the current user.
 
 ## Parameters
 

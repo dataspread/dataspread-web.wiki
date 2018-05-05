@@ -1,42 +1,33 @@
 ```
-GET /api/getBooks
+POST /api/addBook
 ```
 
-Returns a list of [books](BOOK) that is owned or shared with the current user.
+Return the new [book](Book-Object) of the added book.
 
 ## Parameters
 
-no parameters required
+### URI Parameters
 
-## Example
+None
+### JSON Body Parameters
+| Field | Data Type | Description                 |
+| ----- | --------- | --------------------------- |
+| name  | string    | The name of the added book. |
 
 ### Request
 
 ```
-GET https://localhost:8080/api/getBooks
+POST https://localhost:8080/api/addBook
 ```
 
 ### Response
 
 ```json
 {
-    "books": [
-        {
-            "name": "GPA",
+    "book": 
+    {
+            "name": "new_book",
             "id": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg"
-        },
-        {
-            "name": "strike_locations",
-            "id": "1kY-_FBl-TN_ed4cxABoJAJl1yf3eTqszkfi5-wv20F0"
-        },
-        {
-            "name": "global_inflation_rates",
-            "id": "1k2aJN2Uu8RCslHmVxcXw81g0TAI2cbq2VT-Xn145gB0"
-        },
-        {
-            "name": "tuition_waivers",
-            "id": "1qx3V4aWdaFenrmzv5fUED-yQZQ2H3B8S4Ew_CLwr3jg"
-        }
-    ]
+    }
 }
 ```

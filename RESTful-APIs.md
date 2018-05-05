@@ -2,30 +2,30 @@ To allow programmatic access to the functionality provided by DataSpread we intr
 These APIs abstract the backend functionality of DataSpread and be used to build an interface for DataSpread. 
 We currently support the following set of API. 
 
-### General
+### [Cells](Cell-Object)
 
-- **[<code>GET</code> Get Cells](GET_Cells)**
-- **[<code>PUT</code> Put Cells](PUT_cells)**
+- **[<code>GET</code> Get Cells](Get-Cells)**
+- **[<code>PUT</code> Put Cells](Put-Cells)**
 
 ### [Books](Book-Object)
 
 - **[<code>GET</code> Get Books](Get-Books)**
 - **[<code>POST</code> Add Book](Add-Book)**
-- **[<code>GET</code> Share Book](SHARE_book)**
-- **[<code>PUT</code> Delete Book](DELETE_book)**
-- **[<code>PUT</code> Change Book Name](CHANGE_book)**
+- **[<code>GET</code> Share Book](Share-Book)**
+- **[<code>PUT</code> Delete Book](Delete-Book)**
+- **[<code>PUT</code> Change Book Name](Change-Book-Name)**
 
-### [Sheets][]
+### [Sheets](Sheet-Object)
 
-- **[<code>GET</code> Get Sheets](GET_sheets)**
-- **[<code>POST</code> Add Sheet](ADD_sheet)**
-- **[<code>POST</code> Copy Sheet](COPY_sheet)**
-- **[<code>PUT</code> Delete Sheet](DELETE_sheet)**
-- **[<code>PUT</code> Change Sheet Name](CHANGE_sheet)**
+- **[<code>GET</code> Get Sheets](Get-Sheets)**
+- **[<code>POST</code> Add Sheet](Add-Sheet)**
+- **[<code>POST</code> Copy Sheet](Copy-Sheet)**
+- **[<code>PUT</code> Delete Sheet](Delete-Sheet)**
+- **[<code>PUT</code> Change Sheet Name](Change-Sheet-Name)**
 
-### [Format][]
+### [Format](Format)
 
-- **[<code>PUT</code> Change Format](CHANGE_format)**
+- **[<code>PUT</code> Change Format](Change-Format)**
 
 ### [Account][]
 
