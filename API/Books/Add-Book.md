@@ -6,9 +6,6 @@ Return the new [book](Book-Object) of the added book.
 
 ## Parameters
 
-### URI Parameters
-
-None
 ### JSON Body Parameters
 | Field | Data Type | Description                 |
 | ----- | --------- | --------------------------- |
@@ -26,8 +23,9 @@ POST https://localhost:8080/api/addBook
 {
     "book": 
     {
-            "name": "new_book",
-            "id": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg"
+        "name": "GPA",
+        "id": "cjfx4leqo",
+        "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg"
     }
 }
 ```
