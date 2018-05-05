@@ -9,7 +9,7 @@ We currently support the following set of API.
 
 ### [Books](Book Object)
 
-- **[<code>GET</code> Get Books](Get Books)**
+- **[<code>GET</code> Get Books](API/Books/Get Books)**
 - **[<code>POST</code> Add Book](Add Book)**
 - **[<code>GET</code> Share Book](SHARE_book)**
 - **[<code>PUT</code> Delete Book](DELETE_book)**
