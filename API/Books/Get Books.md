@@ -1,5 +1,3 @@
-# Get Books
-
     GET /api/getBooks
 
 Returns a list of [books](BOOK) that is owned or shared with the current user.

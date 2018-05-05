@@ -1,5 +1,3 @@
-# Add Book
-
 ```
 GET /api/getBooks
 ```
