@@ -1,5 +1,5 @@
 ```
-GET /api/deleteBook/{book_id}
+PUT /api/deleteBook/{book_id}
 ```
 
 Returns the deleted [book](Book-Object).
@@ -15,15 +15,14 @@ book_id
 ### Request
 
 ```
-GET https://localhost:8080/api/deleteBook/cjfx4leqo
+PUT https://localhost:8080/api/deleteBook/cjfx4leqo
 ```
 
 ### Response
 
 ```json
 {
-    "book": 
-    {
+    "book": {
         "name": "GPA",
         "id": "cjfx4leqo",
         "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg"

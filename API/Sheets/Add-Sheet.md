@@ -28,19 +28,19 @@ JSON Parameters:
 
 ```json
 {
-    "Sheets": [
+    "sheets": [
         {
             "name": "Student",
-            "Range": {"row1": 0, "col1": 0, "row2": 100, "col2": 10}
+            "range": {"row1": 0, "col1": 0, "row2": 100, "col2": 10}
         },
         {
             "name": "Course",
-            "Range": {"row1": 0, "col1": 0, "row2": 500, "col2": 50}
+            "range": {"row1": 0, "col1": 0, "row2": 500, "col2": 50}
         },
         {
             "name": "Grade",
-            "Range": {"row1": 0, "col1": 0, "row2": 0, "col2": 0}
-        },
+            "range": {"row1": 0, "col1": 0, "row2": 0, "col2": 0}
+        }
     ]
 }
 ```
