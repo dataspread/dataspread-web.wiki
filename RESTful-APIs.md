@@ -33,43 +33,6 @@ We currently support the following set of API.
 
 
 
-* `api/getCell/{book}/{sheet}/{row}/{col}`
-
-  Gets a specific cell of a sheet based on a row and column number.
-
-  Output: Cell
-
-  Sample: {"cell":{row="1", col="1", value="test", formula=""}}
-
-* `api/getCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
-
-  Get a collection of cells based on a range. 
-
-  Output: List(Cell)
-
-  Sample: {"cells":[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]}
-
-* `api/putCell/{book}/{sheet}/{row}/{col}/{value}`
-
-  Update the value of a cell.
-
-  Input: Path variables: book, sheet, row, col, value. 
-
-  Output: Boolean
-
-  Sample: {"success":"True"}
-
-* `api/putCells/{book}/{sheet}/{row1}-{row2}/{col1}-{col2}`
-
-  Update the value of all the cells that are specified by a range.
-  This request accepts the value as the body of the request. 
-
-  Input: Path variables: book, sheet, row1, row2, col1, col2. Request body: value.
-
-  Output: Boolean
-
-  Sample: {"success":"True"}
-
 ## **Table Functions**
 
 * `api/createTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
