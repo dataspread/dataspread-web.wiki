@@ -23,61 +23,20 @@ We currently support the following set of API.
 - **[<code>PUT</code> Change Sheet Name](Change-Sheet-Name)**
 - **[<code>PUT</code> Shift Sheets](Shift-Sheets)**
 
+### [Tables](Table-Object)
+
+- **[<code>POST</code> Create Table](Create-Table)**
+- **[<code>PUT</code> Filter Table](Filter-Table)**
+- **[<code>POST</code> Link Table](Link-Table)**
+- **[<code>PUT</code> Sort Table](Sort-Table)**
+- **[<code>POST</code> Unlink Table](Unlink-Table)**
+
 ### [Format](Format)
 
 - **[<code>PUT</code> Change Format](Change-Format)**
 
-### [Account][]
+### [Authenication](Authenication)
 
-- 
-
-
-
-## **Table Functions**
-
-* `api/createTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
-
-  Create a new table in the specified book, sheet, and range on the sheet.
-
-  Input: Path variables: book, sheet, row1, row2, col1, col2. 
-
-  Output: Boolean
-
-  Sample: {"success":"True"}
-
-* `api/linkTable/{book}/{sheet}/{table}/{row1}-{row2}/{col1}-{col2}`
-
-  Link a table from the database to the specified book, sheet, and range on the sheet.
-
-  Input: Path variables: book, sheet, row1, row2, col1, col2.
-
-  Output: List(Cell)
-
-  Sample: {"cells":[{row="1", col="1", value="test", formula=""},{row="1", col="2", value="test2", formula=""}]}
-
-* `api/sortTable/{table}/{attribute}/{order}/{row1}-{row2}/{col1}-{col2}`
-
-  Sort a table by the given order clause.
-
-  Input: Path variables: table, order(the statement in the ORDER BY clause in SQL query), the range(row1, row2, row3, row4).
-
-  Input Sample: Suppose there's a table called students with attributes name, class, and GPA. We want to sort this table by GPA from highest to lowest in the given range. The table input would be the table name "students", the attribute would be "GPA", and the order would be "DESC" for descending order. 
-
-  Output: Range
-
-  Output Sample: {"range": {"row1 = 1", "col1 = 1", "row2 = 3", "col2 = 4"}}
-
-* `api/filterTable/{table}/{filter}/{row1}-{row2}/{col1}-{col2}`
-
-  Filter the table with the given filter clause. 
-
-  Input: Path variables: table, filter(the statement in the WHERE clause in SQL query), the range(row1, row2, row3, row4).
-
-  Input Sample: Suppose there's a table called students with attributes name, class, and GPA. We want to filter out all the non-seniors from the students table in the given range. The table input would be the table name "students", the filter input would be "class = senior".
-
-  Output: Range
-
-  Output Sample: {"range": {"row1 = 1", "col1 = 1", "row2 = 3", "col2 = 4"}}
 ### TODOs
 * Get Sheet Metadata, e.g., the total number of rows and columns.
 * Insert/Delete row/column.
