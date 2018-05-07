@@ -6,9 +6,11 @@ Returns the deleted [book](Book-Object).
 
 ## Parameters
 
-### Path Parameters
+### JSON Body Parameters
 
-book_id
+| Field   | Data Type | Description                 |
+| ------- | --------- | --------------------------- |
+| book_id | string    | The id of the deleted book. |
 
 ## Example
 
@@ -16,6 +18,10 @@ book_id
 
 ```
 PUT https://localhost:8080/api/deleteBook/cjfx4leqo
+JSON Parameters:
+{
+    "book_id": "cjfx4leqo"
+}
 ```
 
 ### Response

@@ -6,9 +6,12 @@ Returns the [book](Book-Object) with the name changed.
 
 ## Parameters
 
-### Path Parameters
+### JSON Body Parameters
 
-book_id, new_book_name
+| Field         | Data Type | Description                 |
+| ------------- | --------- | --------------------------- |
+| book_id       | string    | The id of the current book. |
+| new_book_name | string    | The new name of the book.   |
 
 ## Example
 
@@ -16,6 +19,11 @@ book_id, new_book_name
 
 ```
 PUT https://localhost:8080/api/changeBookName/cjfx4leqo/curved_GPA
+JSON Parameters:
+{
+    "book_id": "cjfx4leqo",
+    "new_book_name": "curved_GPA"
+}
 ```
 
 ### Response
