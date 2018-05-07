@@ -23,6 +23,22 @@ We currently support the following set of API.
 - **[<code>PUT</code> Change Sheet Name](Change-Sheet-Name)**
 - **[<code>PUT</code> Shift Sheets](Shift-Sheets)**
 
+### [Tables](Table-Object)
+
+- **[<code>POST</code> Create Table](Create-Table)**
+
+- **[<code>PUT</code> Filter Table](Filter-Table)**
+
+- **[<code>POST</code> Link Table](Link-Table)**
+
+- **[<code>PUT</code> Sort Table](Sort-Table)**
+
+- **[<code>POST</code> Unlink Table](Unlink-Table)**
+
+  
+
+
+
 ### [Format](Format)
 
 - **[<code>PUT</code> Change Format](Change-Format)**
