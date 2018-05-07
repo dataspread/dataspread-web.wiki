@@ -35,9 +35,7 @@ We currently support the following set of API.
 
 - **[<code>PUT</code> Change Format](Change-Format)**
 
-### [Account][]
-
-- 
+### [Authenication](Authenication)
 
 ### TODOs
 * Get Sheet Metadata, e.g., the total number of rows and columns.
