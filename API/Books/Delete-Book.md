@@ -17,7 +17,7 @@ Returns the deleted [book](Book-Object).
 ### Request
 
 ```
-PUT https://localhost:8080/api/deleteBook/cjfx4leqo
+PUT https://localhost:8080/api/deleteBook
 JSON Parameters:
 {
     "book_id": "cjfx4leqo"

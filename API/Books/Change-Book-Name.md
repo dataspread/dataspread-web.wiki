@@ -1,5 +1,5 @@
 ```
-PUT /api/changeBookName/{book_id}/{new_book_name}
+PUT /api/changeBookName
 ```
 
 Returns the [book](Book-Object) with the name changed.
@@ -18,7 +18,7 @@ Returns the [book](Book-Object) with the name changed.
 ### Request
 
 ```
-PUT https://localhost:8080/api/changeBookName/cjfx4leqo/curved_GPA
+PUT https://localhost:8080/api/changeBookName
 JSON Parameters:
 {
     "book_id": "cjfx4leqo",
