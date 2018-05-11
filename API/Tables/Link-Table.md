@@ -12,7 +12,7 @@ Return the linked [table](Table-Object).
 | ---------- | --------- | -------------------------------------------- |
 | book_id    | string    | The id of the current book.                  |
 | sheet_name | string    | The name of the current sheet.               |
-| table_id   | string    | The unique table_id to link.                 |
+| table_name | string    | The unique table_id to link.                 |
 | row_1      | int       | Starting row number of the linked region.    |
 | row_2      | int       | Ending row number of the linked region.      |
 | col_1      | int       | Starting column number of the linked region. |
