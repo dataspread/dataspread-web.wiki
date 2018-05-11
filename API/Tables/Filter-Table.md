@@ -16,7 +16,7 @@ Return the filtered [table](Table-Object).
 ### Request
 
 ```
-PUT https://localhost:8080/api/sortTable
+PUT https://localhost:8080/api/filterTable
 JSON Parameters:
 {
     "table_id": "cjfx4leqo",
