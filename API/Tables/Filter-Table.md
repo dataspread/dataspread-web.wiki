@@ -1,6 +1,6 @@
 
 
-	PUT /api/createTable
+	PUT /api/filterTable
 
 Return the filtered [table](Table-Object).
 
@@ -8,10 +8,10 @@ Return the filtered [table](Table-Object).
 
 ### JSON Body Parameters
 
-| Field      | Data Type    | Description                           |
-| ---------- | ------------ | ------------------------------------- |
-| table_name | string       | The table to be filtered.             |
-| filter     | List(string) | The attribute to perform the sort on. |
+| Field    | Data Type    | Description                                                  |
+| -------- | ------------ | ------------------------------------------------------------ |
+| table_id | string       | The unique table_id which tells the reference of the table object. |
+| filter   | List(string) | The attribute to perform the filter on.                      |
 
 ### Request
 
@@ -19,7 +19,7 @@ Return the filtered [table](Table-Object).
 PUT https://localhost:8080/api/sortTable
 JSON Parameters:
 {
-    "table_name": "students",
+    "table_id": "cjfx4leqo",
     "filter": [
         "GPA >= 3.0"
     ]

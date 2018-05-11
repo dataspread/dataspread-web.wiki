@@ -1,16 +1,17 @@
- PUT /api/sortTable
-
+```
+PUT /api/sortTable
+```
 Return the sorted [table](Table-Object).
 
 ## Parameters
 
 ### JSON Body Parameters
 
-| Field      | Data Type    | Description                                           |
-| ---------- | ------------ | ----------------------------------------------------- |
-| table_name | string       | The table to be sorted.                               |
-| attribute  | List(string) | The attributes to perform the sort on.                |
-| order      | List(string) | The order of the sort with respect to the attributes. |
+| Field     | Data Type    | Description                                                  |
+| --------- | ------------ | ------------------------------------------------------------ |
+| table_id  | string       | The unique table_id which reference to the table within the sheet. |
+| attribute | List(string) | The attributes to perform the sort on.                       |
+| order     | List(string) | The order of the sort with respect to the attributes.        |
 
 ### Request
 
@@ -20,10 +21,10 @@ JSON Parameters:
 {
     "table_name": "students",
     "attribute": [
-    "GPA"
+        "GPA"
     ],
     "order": [
-    "DESC"
+        "DESC"
     ]
 }
 ```
