@@ -7,9 +7,9 @@ We currently support the following set of API.
 - **[<code>GET</code> Get Cells](Get-Cells)**
 - **[<code>PUT</code> Put Cells](Put-Cells)**
 - **[<code>PUT</code> Insert Rows](Insert-Rows)**
-- **[<code>PUT</code> Delete Rows](Delete-Rows)**
+- **[<code>DELETE</code> Delete Rows](Delete-Rows)**
 - **[<code>PUT</code> Insert Columns](Insert-Columns)**
-- **[<code>PUT</code> Delete Rows](Delete-Columns)**
+- **[<code>DELETE</code> Delete Rows](Delete-Columns)**
 
 ### [Books](Book-Object)
 
@@ -50,4 +50,5 @@ We currently support the following set of API.
 
 ### TODOs
 * Push formula updates from the back-end using event.
-* Integrate with DataSpread interface. 
+* Overall Error Handling.
+* Camal Case.
