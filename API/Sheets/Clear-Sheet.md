@@ -18,7 +18,7 @@ Return the ordered list of [sheets](Sheet-Object) with the cleaned sheet.
 ### Request
 
 ```
-PUT https://localhost:8080/api/deleteSheet
+PUT https://localhost:8080/api/clearSheet
 JSON Parameters:
 {
     "book_id": "cjfx4leqo",

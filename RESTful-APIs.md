@@ -41,6 +41,7 @@ We currently support the following set of API.
 - **[<code>PUT</code> Delete Table Column](Delete-Table-Column)**
 - **[<code>PUT</code> Change Table Column](Change-Table-Column)**
 - **[<code>DELETE</code> Drop Table](Drop-Table)**
+- **[<code>PUT</code> Update Table Cells](Update-Table-Cells)**
 
 ### [Format](Format)
 
