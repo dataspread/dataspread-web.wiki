@@ -31,15 +31,18 @@ JSON Parameters:
     "sheets": [
         {
             "name": "Student",
-            "range": {"row1": 0, "col1": 0, "row2": 100, "col2": 10}
+            "num_row": 300,
+            "num_col": 100
         },
         {
             "name": "Course",
-            "range": {"row1": 0, "col1": 0, "row2": 500, "col2": 50}
+            "num_row": 500,
+            "num_col": 50
         },
         {
             "name": "Grade",
-            "range": {"row1": 0, "col1": 0, "row2": 0, "col2": 0}
+            "num_row": 200,
+            "num_col": 50
         }
     ]
 }

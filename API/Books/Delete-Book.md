@@ -1,8 +1,8 @@
 ```
-PUT /api/deleteBook/{book_id}
+DELETE /api/deleteBook/{book_id}
 ```
 
-Returns the deleted [book](Book-Object).
+Returns the status.
 
 ## Parameters
 
@@ -17,7 +17,7 @@ Returns the deleted [book](Book-Object).
 ### Request
 
 ```
-PUT https://localhost:8080/api/deleteBook
+DELETE https://localhost:8080/api/deleteBook
 JSON Parameters:
 {
     "book_id": "cjfx4leqo"
@@ -28,10 +28,6 @@ JSON Parameters:
 
 ```json
 {
-    "book": {
-        "name": "GPA",
-        "id": "cjfx4leqo",
-        "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg"
-    }
+    "status": "success"
 }
 ```

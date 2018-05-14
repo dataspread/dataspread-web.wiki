@@ -20,22 +20,30 @@ no parameters required
         {
             "name": "GPA",
             "id": "cjfx4leqo",
-            "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg"
+            "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
+            "last_modified": "1526212800",
+            "created_time": "1482624000"
         },
         {
             "name": "strike_locations",
             "id": "ejbrirg9e",
-            "link": "1kY-_FBl-TN_ed4cxABoJAJl1yf3eTqszkfi5-wv20F0"
+            "link": "1kY-_FBl-TN_ed4cxABoJAJl1yf3eTqszkfi5-wv20F0",
+            "last_modified": "1526212800",
+            "created_time": "1482624000"
         },
         {
             "name": "global_inflation_rates",
             "id": "jjbqw8sdt",
-            "link": "1k2aJN2Uu8RCslHmVxcXw81g0TAI2cbq2VT-Xn145gB0"
+            "link": "1k2aJN2Uu8RCslHmVxcXw81g0TAI2cbq2VT-Xn145gB0",
+            "last_modified": "1526212800",
+            "created_time": "1482624000"
         },
         {
             "name": "tuition_waivers",
             "id": "ljfx4oyjp",
-            "link": "1qx3V4aWdaFenrmzv5fUED-yQZQ2H3B8S4Ew_CLwr3jg"
+            "link": "1qx3V4aWdaFenrmzv5fUED-yQZQ2H3B8S4Ew_CLwr3jg",
+            "last_modified": "1526212800",
+            "created_time": "1482624000"
         }
     ]
 }

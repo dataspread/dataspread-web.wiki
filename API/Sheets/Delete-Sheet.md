@@ -1,5 +1,5 @@
 ```
-PUT /api/deleteSheet
+DELETE /api/deleteSheet
 ```
 
 Return the ordered list of [sheets](Sheet-Object) without the deleted sheet.
@@ -18,7 +18,7 @@ Return the ordered list of [sheets](Sheet-Object) without the deleted sheet.
 ### Request
 
 ```
-PUT https://localhost:8080/api/deleteSheet
+DELETE https://localhost:8080/api/deleteSheet
 JSON Parameters:
 {
     "book_id": "cjfx4leqo",
@@ -33,11 +33,13 @@ JSON Parameters:
     "sheets": [
         {
             "name": "Student",
-            "Range": {"row1": 0, "col1": 0, "row2": 100, "col2": 10}
+            "num_row": 300,
+            "num_col": 100
         },
         {
             "name": "Course",
-            "Range": {"row1": 0, "col1": 0, "row2": 500, "col2": 50}
+            "num_row": 500,
+            "num_col": 50
         }
     ]
 }

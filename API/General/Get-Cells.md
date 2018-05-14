@@ -2,7 +2,7 @@
 GET /api/getCells/{book_id}/{sheet_name}/{row1}/{col1}/{row2}/{col2}
 ```
 
-Return a collection of [cells](Cell-Object) within the current range of the sheet. 
+Return a collection of [cells](Cell-Object) and [table_cells](Table-Cell-Object) within the current range of the sheet. 
 
 ## Parameters
 

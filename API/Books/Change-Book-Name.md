@@ -33,7 +33,9 @@ JSON Parameters:
     "book": {
         "name": "curved_GPA",
         "id": "cjfx4leqo",
-        "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg"
+        "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
+        "last_modified": "1526212800",
+        "created_time": "1482624000"
     }
 }
 ```

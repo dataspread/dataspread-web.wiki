@@ -6,6 +6,10 @@ We currently support the following set of API.
 
 - **[<code>GET</code> Get Cells](Get-Cells)**
 - **[<code>PUT</code> Put Cells](Put-Cells)**
+- **[<code>PUT</code> Insert Rows](Insert-Rows)**
+- **[<code>PUT</code> Delete Rows](Delete-Rows)**
+- **[<code>PUT</code> Insert Columns](Insert-Columns)**
+- **[<code>PUT</code> Delete Rows](Delete-Columns)**
 
 ### [Books](Book-Object)
 
@@ -19,9 +23,10 @@ We currently support the following set of API.
 - **[<code>GET</code> Get Sheets](Get-Sheets)**
 - **[<code>POST</code> Add Sheet](Add-Sheet)**
 - **[<code>POST</code> Copy Sheet](Copy-Sheet)**
-- **[<code>PUT</code> Delete Sheet](Delete-Sheet)**
+- **[<code>DELETE</code> Delete Sheet](Delete-Sheet)**
 - **[<code>PUT</code> Change Sheet Name](Change-Sheet-Name)**
 - **[<code>PUT</code> Shift Sheets](Shift-Sheets)**
+- **[<code>PUT</code> Clear Sheet](Clear-Sheet)**
 
 ### [Tables](Table-Object)
 
@@ -30,6 +35,12 @@ We currently support the following set of API.
 - **[<code>POST</code> Link Table](Link-Table)**
 - **[<code>PUT</code> Sort Table](Sort-Table)**
 - **[<code>POST</code> Unlink Table](Unlink-Table)**
+- **[<code>PUT</code> Insert Table Row](Insert-Table-Row)**
+- **[<code>PUT</code> Delete Table Row](Delete-Table-Row)**
+- **[<code>PUT</code> Insert Table Column](Insert-Table-Column)**
+- **[<code>PUT</code> Delete Table Column](Delete-Table-Column)**
+- **[<code>PUT</code> Change Table Column](Change-Table-Column)**
+- **[<code>DELETE</code> Drop Table](Drop-Table)**
 
 ### [Format](Format)
 
@@ -38,12 +49,5 @@ We currently support the following set of API.
 ### [Authenication](Authenication)
 
 ### TODOs
-* Get Sheet Metadata, e.g., the total number of rows and columns.
-* Insert/Delete row/column.
-* Link table.
-* Push formula updates from the back-end.
+* Push formula updates from the back-end using event.
 * Integrate with DataSpread interface. 
-
-[Books]: /accounts/
-[Sheets]: /services/
-[Format]: /channel-types
