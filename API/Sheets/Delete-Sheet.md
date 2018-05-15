@@ -8,10 +8,10 @@ Return the ordered list of [sheets](Sheet-Object) without the deleted sheet.
 
 ### JSON Body Parameters
 
-| Field      | Data Type | Description                    |
-| ---------- | --------- | ------------------------------ |
-| book_id    | string    | The id of the current book.    |
-| sheet_name | string    | The name of the deleted sheet. |
+| Field     | Data Type | Description                    |
+| --------- | --------- | ------------------------------ |
+| bookId    | String    | The id of the current book.    |
+| sheetName | String    | The name of the deleted sheet. |
 
 ## Example
 
@@ -21,8 +21,8 @@ Return the ordered list of [sheets](Sheet-Object) without the deleted sheet.
 DELETE https://localhost:8080/api/deleteSheet
 JSON Parameters:
 {
-    "book_id": "cjfx4leqo",
-    "sheet_name": "Grade"
+    "bookId": "cjfx4leqo",
+    "sheetName": "Grade"
 }
 ```
 
@@ -30,17 +30,21 @@ JSON Parameters:
 
 ```json
 {
-    "sheets": [
-        {
-            "name": "Student",
-            "num_row": 300,
-            "num_col": 100
-        },
-        {
-            "name": "Course",
-            "num_row": 500,
-            "num_col": 50
-        }
-    ]
+    "status": "success",
+    "message": null,
+    "data": {
+        "sheets": [
+            {
+                "name": "Student",
+                "numRow": 300,
+                "numCol": 100
+            },
+            {
+                "name": "Course",
+                "numRow": 500,
+                "numCol": 50
+            }
+        ]
+    }
 }
 ```

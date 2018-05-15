@@ -8,10 +8,10 @@ Returns the [book](Book-Object) with the name changed.
 
 ### JSON Body Parameters
 
-| Field         | Data Type | Description                 |
-| ------------- | --------- | --------------------------- |
-| book_id       | string    | The id of the current book. |
-| new_book_name | string    | The new name of the book.   |
+| Field       | Data Type | Description                 |
+| ----------- | --------- | --------------------------- |
+| bookId      | String    | The id of the current book. |
+| newBookName | String    | The new name of the book.   |
 
 ## Example
 
@@ -21,8 +21,8 @@ Returns the [book](Book-Object) with the name changed.
 PUT https://localhost:8080/api/changeBookName
 JSON Parameters:
 {
-    "book_id": "cjfx4leqo",
-    "new_book_name": "curved_GPA"
+    "bookId": "cjfx4leqo",
+    "newBookName": "curved_GPA"
 }
 ```
 
@@ -30,12 +30,16 @@ JSON Parameters:
 
 ```json
 {
-    "book": {
-        "name": "curved_GPA",
-        "id": "cjfx4leqo",
-        "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
-        "last_modified": "1526212800",
-        "created_time": "1482624000"
+    "status": "success",
+    "message": null,
+    "data": {
+        "book": {
+            "name": "curved_GPA",
+            "id": "cjfx4leqo",
+            "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
+            "lastModified": "1526212800",
+            "createdTime": "1482624000"
+        }
     }
 }
 ```

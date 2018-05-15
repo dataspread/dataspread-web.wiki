@@ -8,10 +8,10 @@ Return the ordered list of [sheets](Sheet-Object) including the new copied sheet
 
 ### JSON Body Parameters
 
-| Field      | Data Type | Description                   |
-| ---------- | --------- | ----------------------------- |
-| book_id    | string    | The id of the current book.   |
-| sheet_name | string    | The name of the copied sheet. |
+| Field     | Data Type | Description                   |
+| --------- | --------- | ----------------------------- |
+| bookId    | String    | The id of the current book.   |
+| sheetName | String    | The name of the copied sheet. |
 
 ### Request
 
@@ -19,8 +19,8 @@ Return the ordered list of [sheets](Sheet-Object) including the new copied sheet
 POST https://localhost:8080/api/copySheet
 JSON Parameters:
 {
-    "book_id": "cjfx4leqo",
-    "sheet_name": "Grade"
+    "bookId": "cjfx4leqo",
+    "sheetName": "Grade"
 }
 ```
 
@@ -28,23 +28,31 @@ JSON Parameters:
 
 ```json
 {
-    "sheets": [
-        {
-            "name": "Student",
-            "range": {"row1": 0, "col1": 0, "row2": 100, "col2": 10}
-        },
-        {
-            "name": "Course",
-            "range": {"row1": 0, "col1": 0, "row2": 500, "col2": 50}
-        },
-        {
-            "name": "Grade",
-            "range": {"row1": 0, "col1": 0, "row2": 500, "col2": 10}
-        },
-        {
-            "name": "Grade(1)",
-            "range": {"row1": 0, "col1": 0, "row2": 500, "col2": 10}
-        }
-    ]
+    "status": "success",
+    "message": null,
+    "data": {
+        "sheets": [
+            {
+                "name": "Student",
+                "numRow": 300,
+                "numCol": 100
+            },
+            {
+                "name": "Course",
+                "numRow": 500,
+                "numCol": 50
+            },
+            {
+                "name": "Grade",
+                "numRow": 200,
+                "numCol": 50
+            },
+            {
+                "name": "Grade(1)",
+                "numRow": 200,
+                "numCol": 50
+            }
+        ]
+    }
 }
 ```

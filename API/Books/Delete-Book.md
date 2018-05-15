@@ -1,5 +1,5 @@
 ```
-DELETE /api/deleteBook/{book_id}
+DELETE /api/deleteBook/{bookId}
 ```
 
 Returns the status.
@@ -8,9 +8,9 @@ Returns the status.
 
 ### JSON Body Parameters
 
-| Field   | Data Type | Description                 |
-| ------- | --------- | --------------------------- |
-| book_id | string    | The id of the deleted book. |
+| Field  | Data Type | Description                 |
+| ------ | --------- | --------------------------- |
+| bookId | String    | The id of the deleted book. |
 
 ## Example
 
@@ -20,7 +20,7 @@ Returns the status.
 DELETE https://localhost:8080/api/deleteBook
 JSON Parameters:
 {
-    "book_id": "cjfx4leqo"
+    "bookId": "cjfx4leqo"
 }
 ```
 
@@ -28,6 +28,8 @@ JSON Parameters:
 
 ```json
 {
-    "status": "success"
+    "status": "success",
+    "message": null,
+    "data": null
 }
 ```

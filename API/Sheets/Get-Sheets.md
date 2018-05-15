@@ -1,5 +1,5 @@
 ```
-GET /api/getBooks/{book_id}
+GET /api/getBooks/{bookId}
 ```
 
 Returns a list of [sheets](Sheet-Object) within the current book.
@@ -8,7 +8,7 @@ Returns a list of [sheets](Sheet-Object) within the current book.
 
 ### Path Parameters
 
-book_id
+bookId
 
 ## Example
 
@@ -22,15 +22,26 @@ GET https://localhost:8080/api/getSheets/cjfx4leqo
 
 ```json
 {
-    "sheets": [
-        {
-            "name": "Student",
-            "range": {"row1": 0, "col1": 0, "row2": 100, "col2": 10}
-        },
-        {
-            "name": "Course",
-            "range": {"row1": 0, "col1": 0, "row2": 500, "col2": 50}
-        }
-    ]
+    "status": "success",
+    "message": null,
+    "data": {
+        "sheets": [
+            {
+                "name": "Student",
+                "numRow": 300,
+                "numCol": 100
+            },
+            {
+                "name": "Course",
+                "numRow": 500,
+                "numCol": 50
+            },
+            {
+                "name": "Grade",
+                "numRow": 200,
+                "numCol": 50
+            }
+        ]
+    }
 }
 ```

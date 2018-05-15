@@ -9,7 +9,7 @@ Return the new [book](Book-Object) of the added book.
 ### JSON Body Parameters
 | Field | Data Type | Description                 |
 | ----- | --------- | --------------------------- |
-| name  | string    | The name of the added book. |
+| name  | String    | The name of the added book. |
 
 ### Request
 
@@ -21,12 +21,16 @@ POST https://localhost:8080/api/addBook
 
 ```json
 {
-    "book": {
-        "name": "GPA",
-        "id": "cjfx4leqo",
-        "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
-        "last_modified": "1526212800",
-        "created_time": "1482624000"
+    "status": "success",
+    "message": null,
+    "data": {
+        "book": {
+            "name": "GPA",
+            "id": "cjfx4leqo",
+            "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
+            "last_modified": "1526212800",
+            "created_time": "1482624000"
+        }
     }
 }
 ```

@@ -8,11 +8,11 @@ Returns the ordered list of [sheets](Sheet-Object) including the sheet with name
 
 ### JSON Body Parameters
 
-| Field          | Data Type | Description                    |
-| -------------- | --------- | ------------------------------ |
-| book_id        | string    | The id of the current book.    |
-| old_sheet_name | string    | The current name of the sheet. |
-| new_sheet_name | string    | The new name of the sheet.     |
+| Field        | Data Type | Description                    |
+| ------------ | --------- | ------------------------------ |
+| bookId       | String    | The id of the current book.    |
+| oldSheetName | String    | The current name of the sheet. |
+| newSheetName | String    | The new name of the sheet.     |
 
 ## Example
 
@@ -22,9 +22,9 @@ Returns the ordered list of [sheets](Sheet-Object) including the sheet with name
 PUT https://localhost:8080/api/changeSheetName
 JSON Parameters:
 {
-    "book_id": "cjfx4leqo",
-    "old_sheet_name": "Grade",
-    "new_sheet_name": "curvedGrade"
+    "bookId": "cjfx4leqo",
+    "oldSheetName": "Grade",
+    "newSheetName": "curvedGrade"
 }
 ```
 
@@ -32,19 +32,26 @@ JSON Parameters:
 
 ```json
 {
-    "sheets": [
-        {
-            "name": "Student",
-            "range": {"row1": 0, "col1": 0, "row2": 100, "col2": 10}
-        },
-        {
-            "name": "Course",
-            "range": {"row1": 0, "col1": 0, "row2": 500, "col2": 50}
-        },
-        {
-            "name": "curvedGrade",
-            "range": {"row1": 0, "col1": 0, "row2": 0, "col2": 0}
-        }
-    ]
+    "status": "success",
+    "message": null,
+    "data": {
+        "sheets": [
+            {
+                "name": "Student",
+                "numRow": 300,
+                "numCol": 100
+            },
+            {
+                "name": "Course",
+                "numRow": 500,
+                "numCol": 50
+            },
+            {
+                "name": "curvedGrade",
+                "numRow": 200,
+                "numCol": 50
+            }
+        ]
+    }
 }
 ```

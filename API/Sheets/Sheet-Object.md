@@ -1,6 +1,6 @@
-| Field    | Data Type | Description                          |
-| -------- | --------- | ------------------------------------ |
-| name     | string    | The display name of the sheet.       |
-| num_rows | Integer   | The number of rows in this sheet.    |
-| num_cols | Integer   | The number of columns in this sheet. |
+| Field  | Data Type | Description                          |
+| ------ | --------- | ------------------------------------ |
+| name   | String    | The display name of the sheet.       |
+| numRow | Integer   | The number of rows in this sheet.    |
+| numCol | Integer   | The number of columns in this sheet. |
 
