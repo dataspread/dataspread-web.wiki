@@ -1,8 +1,14 @@
 ```
-POST /api/createTable
+PUT /api/createTable
 ```
 
-Return the created [table](Table-Object).
+Return the a unique identifier between the created table and the given sheet region and a unique shared link 
+for the created table.
+
+## Requirement and Assumptions
+
+
+
 
 ## Parameters
 
@@ -10,27 +16,39 @@ Return the created [table](Table-Object).
 
 | Field      | Data Type | Description                                     |
 | ---------- | --------- | ----------------------------------------------- |
-| book_id    | string    | The id of the current book.                     |
-| sheet_name | string    | The name of the current sheet.                  |
-| table_name | string    | The name of the created table.                  |
-| row_1      | int       | The row where the table begins on the sheet.    |
-| row_2      | int       | The row where the table ends on the sheet.      |
-| col_1      | int       | The column where the table begins on the sheet. |
-| col_2      | int       | The column where the table ends on the sheet.   |
+| bookName    | string    | The name of the current book.                    |
+| sheetName | string    | The name of the current sheet.                  |
+| tableName | string    | The name of the created table.                  |
+|userId  |  string|The id of user|
+| row1      | int       | The row where the table begins on the sheet.    |
+| row2      | int       | The row where the table ends on the sheet.      |
+| col1      | int       | The column where the table begins on the sheet. |
+| col2      | int       | The column where the table ends on the sheet.   |
+|schema|list(string)|List of type corresponding to each column|
+
 
 ### Request
 
+
+
 ```
-POST https://localhost:8080/api/createTable
+POST https://localhost:8080/createTable
 JSON Parameters:
 {
-    "book_id": "cjfx4leqo",
-    "sheet_name": "Grade",
-    "table_name": "GPA",
-    "row_1": "3",
-    "row_2": "15",
-    "col_1": "4",
-    "col_2": "18"
+  "book_name":"demo",
+  "sheet_name":"Sheet1",
+  "user_id":"uuuuuuuu",
+  "table_name":"newtable",
+  "row_1":0,
+  "row_2":4,
+  "col_1":0,
+  "col_2":3,
+  "schema":[
+    "TEXT",
+    "INTEGER",
+    "FLOAT",
+    "INTEGER"
+  ]
 }
 ```
 
@@ -38,13 +56,7 @@ JSON Parameters:
 
 ```json
 {
-    "table": [
-        {
-            "name": "students",
-            "table_id": "cjfx4leqo",
-            "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
-            "range": [1, 12, 1, 13]
-        }
-    ]
+    "table_sheet_id":"ajh6u3yqb",
+    "link":"vjh6u3yqsFYTAMONBUX"
 }
 ```

@@ -2,7 +2,7 @@
 
 	PUT /api/filterTable
 
-Return the filtered [table](Table-Object).
+Return an empty {} when success and error message otherwise.
 
 ## Parameters
 
@@ -10,18 +10,17 @@ Return the filtered [table](Table-Object).
 
 | Field    | Data Type    | Description                                                  |
 | -------- | ------------ | ------------------------------------------------------------ |
-| table_id | string       | The unique table_id which tells the reference of the table object. |
-| filter   | List(string) | The attribute to perform the filter on.                      |
-
+|table_sheet_id|string|The unique table_sheet_id corresponding to a table and a region of sheet.|
+filter|List(string)|A list of predicates to perform the filter on. These predicates will be joined by "AND"|
 ### Request
 
 ```
-PUT https://localhost:8080/api/filterTable
+PUT https://localhost:8080/filterTable
 JSON Parameters:
 {
-    "table_id": "cjfx4leqo",
+    "table_sheet_id": "ajh6u3yqb",
     "filter": [
-        "GPA >= 3.0"
+        "grade >= 60"
     ]
 }
 ```
@@ -29,15 +28,6 @@ JSON Parameters:
 ### Response
 
 ```
-{
-    "table": [
-        {
-            "name": "students",
-            "table_id": "cjfx4leqo",
-            "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
-            "range": [1, 12, 1, 13]
-        }
-    ]
-}
+{}
 ```
 
