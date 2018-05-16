@@ -18,7 +18,7 @@ Return a status indicates it success or not.
 PUT https://localhost:8080/api/reorderTable
 JSON Parameters:
 {
-	"linkTableId":"sjh5wamgj",
+"linkTableId":"sjh5wamgj",
 	"attributeOrderPair": [
         ["age", "DESC"],
         ["grade", "ASC"]
