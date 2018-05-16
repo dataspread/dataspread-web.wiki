@@ -60,11 +60,15 @@ GET https://localhost:8080/api/getCells/cjfx4leqo/GPA/0/0/10/10
                 "attributes": [
                     {
                         "name": "GPA",
-                        "type": "float"
+                        "type": "float",
+                        "order": null,
+                        "filter": ">3"
                     },
                     {
                         "name": "Grade",
-                        "type": "text"
+                        "type": "text",
+                        "order": "ASC",
+                        "filter": null
                     }
                 ]
                 "range": {
