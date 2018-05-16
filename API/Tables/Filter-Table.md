@@ -30,7 +30,8 @@ JSON Parameters:
 ```
 {
     "status": "success",
-    "message": null
+    "message": null,
+    "data":null
 }
 ```
 

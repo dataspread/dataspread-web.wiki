@@ -39,6 +39,7 @@ JSON Parameters:
 {
     "status": "success",
     "message": null,
+    "data":null,
     "data": {
                 "linkTableId":"ajh6u3yqb",
                 "link":"vjh6u3yqsFYTAMONBUX"
