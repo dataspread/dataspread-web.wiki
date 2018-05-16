@@ -2,35 +2,36 @@
 POST /api/linkTable
 ```
 
-Return the linked [table](Table-Object).
-
+Return the a unique identifier between the linked table and the given sheet region and a unique shared link 
+for the linked table.
 ## Parameters
 
 ### JSON Body Parameters
 
 | Field      | Data Type | Description                                  |
 | ---------- | --------- | -------------------------------------------- |
-| book_id    | string    | The id of the current book.                  |
-| sheet_name | string    | The name of the current sheet.               |
-| table_name | string    | The unique table_id to link.                 |
-| row_1      | int       | Starting row number of the linked region.    |
-| row_2      | int       | Ending row number of the linked region.      |
-| col_1      | int       | Starting column number of the linked region. |
-| col_2      | int       | Ending column number of the linked region.   |
-
+| bookName    | string    | The name of the current book.                    |
+| sheetName | string    | The name of the current sheet.                  |
+| tableName | string    | The name of the linked table.                  |
+|userId  |  string|The id of user|
+| row1      | int       | The row where the table begins on the sheet.    |
+| row2      | int       | The row where the table ends on the sheet.      |
+| col1      | int       | The column where the table begins on the sheet. |
+| col2      | int       | The column where the table ends on the sheet.   |
 ### Request
 
 ```
-POST https://localhost:8080/api/linkTable
+POST https://localhost:8080/linkTable
 JSON Parameters:
 {
-    "book_id": "cjfx4leqo",
-    "sheet_name": "Grade",
-    "table_name": "jjbqw8sdt",
-    "row_1": "3",
-    "row_2": "15",
-    "col_1": "4",
-    "col_2": "18"
+	"bookName":"demo",
+	"sheetName":"Sheet1",
+	"userId":"uuuuuuuu",
+	"tableName":"newtable4",
+	"row1":0,
+	"row2":4,
+	"col1":0,
+	"col2":3
 }
 ```
 
@@ -38,14 +39,11 @@ JSON Parameters:
 
 ```json
 {
-    "table": [
-        {
-            "name": "students",
-            "table_id": "jjbqw8sdt",
-            "link": "1c85VcE5HSJmFHnk3kPlbCwOpVV1JL6dGvo5ZcMB8WJg",
-            "range": [1, 12, 1, 13]
-        }
-    ]
-
+    "status": "success",
+    "message": null,
+    "data": {
+                "tableSheetId":"ajh6u3yqb",
+                "link":"vjh6u3yqsFYTAMONBUX"
+            }
 }
 ```

@@ -33,7 +33,7 @@ We currently support the following set of API.
 - **[<code>POST</code> Create Table](Create-Table)**
 - **[<code>PUT</code> Filter Table](Filter-Table)**
 - **[<code>POST</code> Link Table](Link-Table)**
-- **[<code>PUT</code> Sort Table](Sort-Table)**
+- **[<code>PUT</code> Reorder Table](Reorder-Table)**
 - **[<code>POST</code> Unlink Table](Unlink-Table)**
 - **[<code>PUT</code> Insert Table Row](Insert-Table-Row)**
 - **[<code>PUT</code> Delete Table Row](Delete-Table-Row)**

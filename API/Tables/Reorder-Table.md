@@ -1,0 +1,36 @@
+```
+PUT /api/reorderTable
+```
+Return a status indicates it success or not.
+
+## Parameters
+
+### JSON Body Parameters
+
+| Field     | Data Type    | Description                                                  |
+| --------- | ------------ | ------------------------------------------------------------ |
+|tableSheetId|string|The unique tableSheetId corresponding to a table and a region of sheet.|
+|attributeOrderPair|List(List(string))|The attributes and orders to perform the sort on.|
+
+### Request
+
+```
+PUT https://localhost:8080/api/reorderTable
+JSON Parameters:
+{
+	"tableSheetId":"sjh5wamgj",
+	"attributeOrderPair": [
+        ["age", "DESC"],
+        ["grade", "ASC"]
+    ]
+}
+```
+
+### Response
+
+```json
+{
+    "status": "success",
+    "message": null
+}
+```

@@ -4,12 +4,6 @@ PUT /api/createTable
 
 Return the a unique identifier between the created table and the given sheet region and a unique shared link 
 for the created table.
-
-## Requirement and Assumptions
-
-
-
-
 ## Parameters
 
 ### JSON Body Parameters
@@ -35,14 +29,14 @@ for the created table.
 POST https://localhost:8080/createTable
 JSON Parameters:
 {
-  "book_name":"demo",
-  "sheet_name":"Sheet1",
-  "user_id":"uuuuuuuu",
-  "table_name":"newtable",
-  "row_1":0,
-  "row_2":4,
-  "col_1":0,
-  "col_2":3,
+  "bookName":"demo",
+  "sheetName":"Sheet1",
+  "userId":"uuuuuuuu",
+  "tableName":"newtable",
+  "row1":0,
+  "row2":4,
+  "col1":0,
+  "col2":3,
   "schema":[
     "TEXT",
     "INTEGER",
@@ -56,7 +50,11 @@ JSON Parameters:
 
 ```json
 {
-    "table_sheet_id":"ajh6u3yqb",
-    "link":"vjh6u3yqsFYTAMONBUX"
+    "status": "success",
+    "message": null,
+    "data": {
+                "tableSheetId":"ajh6u3yqb",
+                "link":"vjh6u3yqsFYTAMONBUX"
+            }
 }
 ```
