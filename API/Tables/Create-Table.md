@@ -53,7 +53,7 @@ JSON Parameters:
     "status": "success",
     "message": null,
     "data": {
-                "tableSheetId":"ajh6u3yqb",
+                "linkTableId":"ajh6u3yqb",
                 "link":"vjh6u3yqsFYTAMONBUX"
             }
 }

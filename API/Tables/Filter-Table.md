@@ -10,7 +10,7 @@ Return a status indicates it success or not.
 
 | Field    | Data Type    | Description                                                  |
 | -------- | ------------ | ------------------------------------------------------------ |
-|tableSheetId|string|The unique tableSheetId corresponding to a table and a region of sheet.|
+|linkTableId|string|The unique linkTableId corresponding to a table and a region of sheet.|
 filter|List(string)|A list of predicates to perform the filter on. These predicates will be joined by "AND"|
 ### Request
 
@@ -18,7 +18,7 @@ filter|List(string)|A list of predicates to perform the filter on. These predica
 PUT https://localhost:8080/filterTable
 JSON Parameters:
 {
-    "tableSheetId": "ajh6u3yqb",
+    "linkTableId": "ajh6u3yqb",
     "filter": [
         "grade >= 60"
     ]

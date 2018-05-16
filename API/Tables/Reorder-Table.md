@@ -9,7 +9,7 @@ Return a status indicates it success or not.
 
 | Field     | Data Type    | Description                                                  |
 | --------- | ------------ | ------------------------------------------------------------ |
-|tableSheetId|string|The unique tableSheetId corresponding to a table and a region of sheet.|
+|linkTableId|string|The unique linkTableId corresponding to a table and a region of sheet.|
 |attributeOrderPair|List(List(string))|The attributes and orders to perform the sort on.|
 
 ### Request
@@ -18,7 +18,7 @@ Return a status indicates it success or not.
 PUT https://localhost:8080/api/reorderTable
 JSON Parameters:
 {
-	"tableSheetId":"sjh5wamgj",
+	"linkTableId":"sjh5wamgj",
 	"attributeOrderPair": [
         ["age", "DESC"],
         ["grade", "ASC"]

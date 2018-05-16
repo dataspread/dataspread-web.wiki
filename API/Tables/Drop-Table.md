@@ -22,7 +22,7 @@ POST https://localhost:8080/dropTable
 JSON Parameters:
 {
     "userId":"uuuuuuuu",
-	"tableName":"newtable1",
+    "tableName":"newtable1"
 }
 ```
 
