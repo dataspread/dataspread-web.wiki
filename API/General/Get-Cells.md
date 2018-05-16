@@ -70,14 +70,14 @@ GET https://localhost:8080/api/getCells/cjfx4leqo/GPA/0/0/10/10
                         "order": "ASC",
                         "filter": null
                     }
-                ]
+                ],
                 "range": {
                     "row1": "1",
                     "row2": "2",
                     "col1": "1",
                     "col2": "2"
-                }
-                "linkTableId": "1jds9u13ie"
+                },
+                "linkTableId": "1jds9u13ie",
                 "link": "1wde8u132ijwe0ufi132ne90"
             }
         ]
