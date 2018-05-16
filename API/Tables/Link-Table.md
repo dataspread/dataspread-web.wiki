@@ -13,7 +13,6 @@ for the linked table.
 | bookName    | string    | The name of the current book.                    |
 | sheetName | string    | The name of the current sheet.                  |
 | tableName | string    | The name of the linked table.                  |
-|userId  |  string|The id of user|
 | row1      | int       | The row where the table begins on the sheet.    |
 | row2      | int       | The row where the table ends on the sheet.      |
 | col1      | int       | The column where the table begins on the sheet. |
@@ -26,7 +25,6 @@ JSON Parameters:
 {
 	"bookName":"demo",
 	"sheetName":"Sheet1",
-	"userId":"uuuuuuuu",
 	"tableName":"newtable4",
 	"row1":0,
 	"row2":4,
