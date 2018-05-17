@@ -9,8 +9,8 @@ Return a status indicates it success or not.
 
 | Field     | Data Type    | Description                                                  |
 | --------- | ------------ | ------------------------------------------------------------ |
-|linkTableId|string|The unique linkTableId corresponding to a table and a region of sheet.|
-|attributeOrderPair|List(List(string))|The attributes and orders to perform the sort on.|
+|linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
+|attributeOrderPair|List(List(String))|The attributes and orders to perform the sort on.|
 
 ### Request
 

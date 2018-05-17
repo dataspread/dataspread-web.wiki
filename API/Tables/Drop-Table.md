@@ -9,7 +9,7 @@ Return a status indicates it success or not.
 
 | Field      | Data Type | Description                                     |
 | ---------- | --------- | ----------------------------------------------- |
-|tableName|string|The name of the table.|
+|tableName|String|The name of the table.|
 
 
 ### Request

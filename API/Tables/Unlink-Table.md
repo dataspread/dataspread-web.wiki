@@ -10,7 +10,7 @@ Return a status indicates it success or not.
 
 | Field      | Data Type | Description                                        |
 | ---------- | --------- | -------------------------------------------------- |
-|linkTableId|string|The unique linkTableId corresponding to a table and a region of sheet.|
+|linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
 
 ### Request
 

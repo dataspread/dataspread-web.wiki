@@ -10,8 +10,8 @@ Return a status indicates it success or not.
 
 | Field      | Data Type | Description                                        |
 | ---------- | --------- | -------------------------------------------------- |
-|linkTableId|string|The unique linkTableId corresponding to a table and a region of sheet.|
-|row|int|The relative row id in the linked region to perform delete|
+|linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
+|row|Int|The relative row id in the linked region to perform delete|
 ### Request
 
 ```

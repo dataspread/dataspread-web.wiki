@@ -10,8 +10,8 @@ Return a status indicates it success or not.
 
 | Field    | Data Type    | Description                                                  |
 | -------- | ------------ | ------------------------------------------------------------ |
-|linkTableId|string|The unique linkTableId corresponding to a table and a region of sheet.|
-filter|List(string)|A list of predicates to perform the filter on. These predicates will be joined by "AND"|
+|linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
+filter|List(String)|A List of predicates to perform the filter on. These predicates will be joined by "AND"|
 ### Request
 
 ```

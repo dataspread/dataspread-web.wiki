@@ -10,13 +10,13 @@ for the linked table.
 
 | Field      | Data Type | Description                                  |
 | ---------- | --------- | -------------------------------------------- |
-| bookName    | string    | The name of the current book.                    |
-| sheetName | string    | The name of the current sheet.                  |
-| tableName | string    | The name of the linked table.                  |
-| row1      | int       | The row where the table begins on the sheet.    |
-| row2      | int       | The row where the table ends on the sheet.      |
-| col1      | int       | The column where the table begins on the sheet. |
-| col2      | int       | The column where the table ends on the sheet.   |
+| bookName    | String    | The name of the current book.                    |
+| sheetName | String    | The name of the current sheet.                  |
+| tableName | String    | The name of the linked table.                  |
+| row1      | Int       | The row where the table begins on the sheet.    |
+| row2      | Int       | The row where the table ends on the sheet.      |
+| col1      | Int       | The column where the table begins on the sheet. |
+| col2      | Int       | The column where the table ends on the sheet.   |
 ### Request
 
 ```
