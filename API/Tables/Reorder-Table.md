@@ -19,10 +19,16 @@ PUT https://localhost:8080/api/reorderTable
 JSON Parameters:
 {
     "linkTableId":"sjh5wamgj",
-    "attributeOrderPair": [
-        ["age", "DESC"],
-        ["grade", "ASC"]
-    ]
+	"attributeOrderPair": [
+        {
+            "attribute": "age",
+            "order": "ASC"
+        },
+        {
+            "attribute": "grade",
+            "order": "DESC"
+        }
+	]
 }
 ```
 
