@@ -2,7 +2,7 @@
 PUT /api/dropTable
 ```
 
-Return a status indicates it success or not.
+ Return a status indicates whether the operation has been successfully done or not.
 ## Parameters
 
 ### JSON Body Parameters
