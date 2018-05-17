@@ -30,7 +30,7 @@ JSON Parameters:
 {
   "bookName":"demo",
   "sheetName":"Sheet1",
-  "tableName":"newtable",
+  "tableName":"student",
   "row1":0,
   "row2":4,
   "col1":0,

@@ -20,7 +20,7 @@ Return a status indicates it success or not.
 POST https://localhost:8080/dropTable
 JSON Parameters:
 {
-    "tableName":"newtable1"
+    "tableName":"student"
 }
 ```
 

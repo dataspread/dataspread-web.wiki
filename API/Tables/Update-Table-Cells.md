@@ -27,7 +27,11 @@ JSON Parameters:
     "row2":0,
     "col1":0,
     "col2":0,
-    "values":[["David"]]
+    "values":[
+        ["David",26,98.2],
+        ["John",22,93.4],
+        ["David",27,90]
+    ]
 }
 ```
 
