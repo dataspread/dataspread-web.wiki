@@ -18,7 +18,7 @@ Return a status indicates it success or not.
 POST https://localhost:8080/api/linkTable
 JSON Parameters:
 {
-	"linkTableId":"tjh5si3w6"
+    "linkTableId":"tjh5si3w6"
 }
 ```
 

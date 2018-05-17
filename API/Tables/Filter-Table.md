@@ -1,6 +1,6 @@
 
 
-	PUT /api/filterTable
+    PUT /api/filterTable
 
 Return a status indicates it success or not.
 

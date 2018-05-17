@@ -19,9 +19,9 @@ Return a status indicates it success or not.
 POST https://localhost:8080/changeTableColumn
 JSON Parameters:
 {
-	"linkTableId":"tjh5si3w6",
-	"column": 1,
-	"columnName":"Age"
+    "linkTableId":"tjh5si3w6",
+    "column": 1,
+    "columnName":"Age"
 }
 ```
 

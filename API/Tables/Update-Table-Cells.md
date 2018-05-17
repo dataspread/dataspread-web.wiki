@@ -22,12 +22,12 @@ Return a status indicates it success or not.
 POST https://localhost:8080/updateTableCells
 JSON Parameters:
 {
-	"linkTableId":"tjh5si3w6",
-	"row1":0,
+    "linkTableId":"tjh5si3w6",
+    "row1":0,
     "row2":0,
     "col1":0,
     "col2":0,
-	"values":[["David"]]
+    "values":[["David"]]
 }
 ```
 

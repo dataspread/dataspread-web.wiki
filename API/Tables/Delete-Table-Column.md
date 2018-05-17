@@ -18,8 +18,8 @@ Return a status indicates it success or not.
 POST https://localhost:8080/deleteTableColumn
 JSON Parameters:
 {
-	"linkTableId":"tjh5si3w6"
-	"column": 1
+    "linkTableId":"tjh5si3w6"
+    "column": 1
 }
 ```
 

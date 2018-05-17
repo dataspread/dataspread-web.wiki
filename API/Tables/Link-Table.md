@@ -23,13 +23,13 @@ for the linked table.
 POST https://localhost:8080/linkTable
 JSON Parameters:
 {
-	"bookName":"demo",
-	"sheetName":"Sheet1",
-	"tableName":"newtable4",
-	"row1":0,
-	"row2":4,
-	"col1":0,
-	"col2":3
+    "bookName":"demo",
+    "sheetName":"Sheet1",
+    "tableName":"newtable4",
+    "row1":0,
+    "row2":4,
+    "col1":0,
+    "col2":3
 }
 ```
 
@@ -39,7 +39,6 @@ JSON Parameters:
 {
     "status": "success",
     "message": null,
-    "data":null,
     "data": {
                 "linkTableId":"ajh6u3yqb",
                 "link":"vjh6u3yqsFYTAMONBUX"
