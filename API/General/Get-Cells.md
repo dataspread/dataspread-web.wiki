@@ -46,16 +46,12 @@ GET https://localhost:8080/api/getCells/cjfx4leqo/GPA/0/0/10/10
         "tables":[
             {
                 "cells": [
-                    {
-                        "row": "1",
-                        "col": "1",
-                        "value": "3.7"
-                    }, 
-                    {
-                        "row": "1",
-                        "col": "2",
-                        "value": "A"
-                    }
+                    [
+                        3.7, 3.9
+                    ],
+                    [
+                        "A", "A+"
+                    ]
                 ],
                 "attributes": [
                     {
