@@ -49,7 +49,10 @@ We currently support the following set of API.
 
 ### [Authenication](Authenication)
 
+### [Synchronization](Synchronization)
+
 ### TODOs
+
 * Push formula updates from the back-end using event.
 * Overall Error Handling.
 * Camal Case.
