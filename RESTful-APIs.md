@@ -15,7 +15,7 @@ We currently support the following set of API.
 
 - **[<code>GET</code> Get Books](Get-Books)**
 - **[<code>POST</code> Add Book](Add-Book)**
-- **[<code>PUT</code> Delete Book](Delete-Book)**
+- **[<code>DELETE</code> Delete Book](Delete-Book)**
 - **[<code>PUT</code> Change Book Name](Change-Book-Name)**
 
 ### [Sheets](Sheet-Object)
