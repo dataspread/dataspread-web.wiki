@@ -46,29 +46,23 @@ GET https://localhost:8080/api/getCells/cjfx4leqo/GPA/0/0/10/10
         "tables":[
             {
                 "cells": [
-                    {
-                        "row": "1",
-                        "col": "1",
-                        "value": "3.7"
-                    }, 
-                    {
-                        "row": "1",
-                        "col": "2",
-                        "value": "A"
-                    }
+                    [
+                        3.7, 3.9
+                    ],
+                    [
+                        "A", "A+"
+                    ]
                 ],
                 "attributes": [
                     {
                         "name": "GPA",
                         "type": "float",
-                        "order": null,
-                        "filter": ">3"
+                        "order": null
                     },
                     {
                         "name": "Grade",
                         "type": "text",
-                        "order": "ASC",
-                        "filter": null
+                        "order": "ASC"
                     }
                 ],
                 "range": {
@@ -77,6 +71,7 @@ GET https://localhost:8080/api/getCells/cjfx4leqo/GPA/0/0/10/10
                     "col1": "1",
                     "col2": "2"
                 },
+                "filter": "GPA>3",
                 "linkTableId": "1jds9u13ie",
                 "link": "1wde8u132ijwe0ufi132ne90"
             }
