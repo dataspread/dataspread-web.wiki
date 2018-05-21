@@ -25,7 +25,7 @@ We currently support the following set of API.
 - **[<code>POST</code> Copy Sheet](Copy-Sheet)**
 - **[<code>DELETE</code> Delete Sheet](Delete-Sheet)**
 - **[<code>PUT</code> Change Sheet Name](Change-Sheet-Name)**
-- **[<code>PUT</code> Shift Sheets](Shift-Sheets)**
+- **[<code>PUT</code> Move Sheet](Move-Sheet)**
 - **[<code>PUT</code> Clear Sheet](Clear-Sheet)**
 
 ### [Tables](Table-Object)
