@@ -15,7 +15,7 @@ PUT /updateTableCells
 | row2      | Int       | The relative row id where the updates ends on the sheet.      |
 | col1      | Int       | The relative column id where the updates begins on the sheet. |
 | col2      | Int       | The relative column id where the updates ends on the sheet.   |
-|values|List(List(Object))|The values of the cells to perform insert. The size of the matrix and the type of each element must be strictly consistent with the schema|
+|values|List(List(Object))|The values of the cells to perform insert. The size of the matrix and the type of each element must be strictly consistent with the schema.|
 ### Request
 
 ```

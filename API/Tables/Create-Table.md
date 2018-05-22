@@ -17,7 +17,7 @@ for the created table.
 | row2      | Int       | The row where the table ends on the sheet.      |
 | col1      | Int       | The column where the table begins on the sheet. |
 | col2      | Int       | The column where the table ends on the sheet.   |
-|schema|List(String)|List of type corresponding to each column|
+|schema|List(String)|List of type corresponding to each column.|
 
 
 ### Request
