@@ -1,5 +1,5 @@
 ```
-PUT /changeTableColumn
+PUT /changeTableColumnName
 ```
 
  Return a status indicates whether the operation has been successfully done or not.
@@ -12,11 +12,11 @@ PUT /changeTableColumn
 | ---------- | --------- | -------------------------------------------------- |
 |linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
 |column|Int|The relative column id in the linked region to change|
-|columnName|String|The target columnName|
+|columnName|String|The target column name.|
 ### Request
 
 ```
-PUT https://localhost:8080/changeTableColumn
+PUT https://localhost:8080/changeTableColumnName
 JSON Parameters:
 {
     "linkTableId":"tjh5si3w6",

@@ -39,7 +39,8 @@ We currently support the following set of API.
 - **[<code>DELETE</code> Delete Table Row](Delete-Table-Row)**
 - **[<code>POST</code> Insert Table Column](Insert-Table-Column)**
 - **[<code>DELETE</code> Delete Table Column](Delete-Table-Column)**
-- **[<code>PUT</code> Change Table Column](Change-Table-Column)**
+- **[<code>PUT</code> Change Table Column Name](Change-Table-Column-Name)**
+- **[<code>PUT</code> Change Table Column Type](Change-Table-Column-Type)**
 - **[<code>DELETE</code> Drop Table](Drop-Table)**
 - **[<code>PUT</code> Update Table Cells](Update-Table-Cells)**
 
