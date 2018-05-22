@@ -10,7 +10,7 @@ for the created table.
 
 | Field      | Data Type | Description                                     |
 | ---------- | --------- | ----------------------------------------------- |
-| bookName    | String    | The name of the current book.                    |
+| bookId    | String    | The id of the current book.                    |
 | sheetName | String    | The name of the current sheet.                  |
 | tableName | String    | The name of the created table.                  |
 | row1      | Int       | The row where the table begins on the sheet.    |
@@ -28,7 +28,7 @@ for the created table.
 POST https://localhost:8080/createTable
 JSON Parameters:
 {
-  "bookName":"demo",
+  "bookId":"demo",
   "sheetName":"Sheet1",
   "tableName":"student",
   "row1":0,

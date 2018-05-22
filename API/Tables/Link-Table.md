@@ -10,7 +10,7 @@ for the linked table.
 
 | Field      | Data Type | Description                                  |
 | ---------- | --------- | -------------------------------------------- |
-| bookName    | String    | The name of the current book.                    |
+| bookId    | String    | The id of the current book.                    |
 | sheetName | String    | The name of the current sheet.                  |
 | tableName | String    | The name of the linked table.                  |
 | row1      | Int       | The row where the table begins on the sheet.    |
@@ -23,7 +23,7 @@ for the linked table.
 POST https://localhost:8080/linkTable
 JSON Parameters:
 {
-    "bookName":"demo",
+    "bookId":"demo",
     "sheetName":"Sheet1",
     "tableName":"newtable4",
     "row1":0,
