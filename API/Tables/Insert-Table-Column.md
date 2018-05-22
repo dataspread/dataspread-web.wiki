@@ -1,5 +1,5 @@
 ```
-POST /insertTableColumn
+PUT /insertTableColumn
 ```
 
  Return a status indicates whether the operation has been successfully done or not.
@@ -17,7 +17,7 @@ POST /insertTableColumn
 ### Request
 
 ```
-POST https://localhost:8080/insertTableColumn
+PUT https://localhost:8080/insertTableColumn
 JSON Parameters:
 {
     "linkTableId":"tjh5si3w6"

@@ -1,5 +1,5 @@
 ```
-POST /deleteTableRow
+PUT /deleteTableRow
 ```
 
  Return a status indicates whether the operation has been successfully done or not.
@@ -15,7 +15,7 @@ POST /deleteTableRow
 ### Request
 
 ```
-POST https://localhost:8080/deleteTableRow
+PUT https://localhost:8080/deleteTableRow
 JSON Parameters:
 {
     "linkTableId":"tjh5si3w6"

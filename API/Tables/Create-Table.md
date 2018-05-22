@@ -1,5 +1,5 @@
 ```
-PUT /api/createTable
+POST /api/createTable
 ```
 
 Return the a unique identifier between the created table and the given sheet region and a unique shared link 

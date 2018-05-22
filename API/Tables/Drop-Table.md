@@ -1,5 +1,5 @@
 ```
-PUT /api/dropTable
+DELETE /api/dropTable
 ```
 
  Return a status indicates whether the operation has been successfully done or not.
@@ -17,7 +17,7 @@ PUT /api/dropTable
 
 
 ```
-POST https://localhost:8080/dropTable
+DELETE https://localhost:8080/dropTable
 JSON Parameters:
 {
     "tableName":"student"
