@@ -1,25 +1,28 @@
 ```
-PUT /api/shiftSheets
+PUT /api/moveSheet
 ```
 
-Return the ordered list of [sheets](Sheet-Object) which is the same as the input list.
+Return the new ordered list of [sheets](Sheet-Object) with the specified sheet moved to the new position.
 
 ## Parameters
 
 ### JSON Body Parameters
 
-| Field  | Data Type    | Description                           |
-| ------ | ------------ | ------------------------------------- |
-| bookId | String       | The id of the current book.           |
-| Sheets | List(String) | The new ordered list of sheets names. |
+| Field     | Data Type | Description                          |
+| --------- | --------- | ------------------------------------ |
+| bookId    | String    | The id of the current book.          |
+| sheetName | String    | The name of the moved sheet.         |
+| newPos    | Integer   | The new position of the moved sheet. |
 
 ### Request
 
 ```
-PUT https://localhost:8080/api/shiftSheets
+PUT https://localhost:8080/api/moveSheet
 JSON Parameters:
 {
-    "sheets": ["Student", "Course", "Grade"]
+    "bookId": "cjfx4leqo",
+    "sheetName": "Grade",
+    "newPos": 2
 }
 ```
 

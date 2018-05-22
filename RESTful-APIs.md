@@ -6,16 +6,16 @@ We currently support the following set of API.
 
 - **[<code>GET</code> Get Cells](Get-Cells)**
 - **[<code>PUT</code> Put Cells](Put-Cells)**
-- **[<code>PUT</code> Insert Rows](Insert-Rows)**
+- **[<code>POST</code> Insert Rows](Insert-Rows)**
 - **[<code>DELETE</code> Delete Rows](Delete-Rows)**
-- **[<code>PUT</code> Insert Columns](Insert-Columns)**
+- **[<code>POST</code> Insert Columns](Insert-Columns)**
 - **[<code>DELETE</code> Delete Columns](Delete-Columns)**
 
 ### [Books](Book-Object)
 
 - **[<code>GET</code> Get Books](Get-Books)**
 - **[<code>POST</code> Add Book](Add-Book)**
-- **[<code>PUT</code> Delete Book](Delete-Book)**
+- **[<code>DELETE</code> Delete Book](Delete-Book)**
 - **[<code>PUT</code> Change Book Name](Change-Book-Name)**
 
 ### [Sheets](Sheet-Object)
@@ -25,7 +25,7 @@ We currently support the following set of API.
 - **[<code>POST</code> Copy Sheet](Copy-Sheet)**
 - **[<code>DELETE</code> Delete Sheet](Delete-Sheet)**
 - **[<code>PUT</code> Change Sheet Name](Change-Sheet-Name)**
-- **[<code>PUT</code> Shift Sheets](Shift-Sheets)**
+- **[<code>PUT</code> Move Sheet](Move-Sheet)**
 - **[<code>PUT</code> Clear Sheet](Clear-Sheet)**
 
 ### [Tables](Table-Object)
@@ -35,10 +35,10 @@ We currently support the following set of API.
 - **[<code>POST</code> Link Table](Link-Table)**
 - **[<code>PUT</code> Reorder Table](Reorder-Table)**
 - **[<code>POST</code> Unlink Table](Unlink-Table)**
-- **[<code>PUT</code> Insert Table Row](Insert-Table-Row)**
-- **[<code>PUT</code> Delete Table Row](Delete-Table-Row)**
-- **[<code>PUT</code> Insert Table Column](Insert-Table-Column)**
-- **[<code>PUT</code> Delete Table Column](Delete-Table-Column)**
+- **[<code>POST</code> Insert Table Row](Insert-Table-Row)**
+- **[<code>DELETE</code> Delete Table Row](Delete-Table-Row)**
+- **[<code>POST</code> Insert Table Column](Insert-Table-Column)**
+- **[<code>DELETE</code> Delete Table Column](Delete-Table-Column)**
 - **[<code>PUT</code> Change Table Column](Change-Table-Column)**
 - **[<code>DELETE</code> Drop Table](Drop-Table)**
 - **[<code>PUT</code> Update Table Cells](Update-Table-Cells)**
@@ -49,7 +49,10 @@ We currently support the following set of API.
 
 ### [Authenication](Authenication)
 
+### [Synchronization](Synchronization)
+
 ### TODOs
+
 * Push formula updates from the back-end using event.
 * Overall Error Handling.
 * Camal Case.
