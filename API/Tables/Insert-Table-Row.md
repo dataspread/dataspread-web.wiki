@@ -11,7 +11,7 @@ POST /insertTableRow
 | Field      | Data Type | Description                                        |
 | ---------- | --------- | -------------------------------------------------- |
 |linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
-|row|Int|The relative row id in the linked region to perform insert.|
+|row|Int|The relative row id in the linked region to perform insert. The id for the first row is 0.|
 |value|List(Object)|The values of the row to perform insert. Current supporting types are String, Float, and Int.The length of the List and the type of each element must be strictly consistent with the schema.|
 ### Request
 

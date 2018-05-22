@@ -11,7 +11,7 @@ DELETE /deleteTableRow
 | Field      | Data Type | Description                                        |
 | ---------- | --------- | -------------------------------------------------- |
 |linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
-|row|Int|The relative row id in the linked region to perform delete.|
+|row|Int|The relative row id in the linked region to perform delete. The id for the first row is 0.|
 ### Request
 
 ```

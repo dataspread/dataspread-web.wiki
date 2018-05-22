@@ -11,10 +11,10 @@ PUT /updateTableCells
 | Field      | Data Type | Description                                        |
 | ---------- | --------- | -------------------------------------------------- |
 |linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
-| row1      | Int       | The relative row id where the updates begins on the sheet.    |
-| row2      | Int       | The relative row id where the updates ends on the sheet.      |
-| col1      | Int       | The relative column id where the updates begins on the sheet. |
-| col2      | Int       | The relative column id where the updates ends on the sheet.   |
+| row1      | Int       | The relative row id where the updates begins on the sheet.     The id for the first row is 0.|
+| row2      | Int       | The relative row id where the updates ends on the sheet.       The id for the first row is 0.|
+| col1      | Int       | The relative column id where the updates begins on the sheet.  The id for the first column is 0.|
+| col2      | Int       | The relative column id where the updates ends on the sheet.    The id for the first column is 0.|
 |values|List(List(Object))|The values of the cells to perform insert. The size of the matrix and the type of each element must be strictly consistent with the schema.|
 ### Request
 

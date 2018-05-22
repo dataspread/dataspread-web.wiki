@@ -11,7 +11,7 @@ PUT /changeTableColumnName
 | Field      | Data Type | Description                                        |
 | ---------- | --------- | -------------------------------------------------- |
 |linkTableId|String|The unique linkTableId corresponding to a table and a region of sheet.|
-|column|Int|The relative column id in the linked region to change.|
+|column|Int|The relative column id in the linked region to change. The id for the first column is 0.|
 |columnName|String|The target column name.|
 ### Request
 
