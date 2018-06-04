@@ -12,7 +12,7 @@ Return a status indicates whether the operation has been successfully done or no
 | Field      | Data Type | Description                                  |
 | ---------- | --------- | -------------------------------------------- |
 | tableName | String    | The new local name of the linked table.                  |
-| tableSharedLink      | String      | A unique shared link for the referenced table.    |
+| link      | String      | A unique shared link for the referenced table. You can get this link from getTables, getCells, createTable and linkTable.|
 ### Request
 
 ```
