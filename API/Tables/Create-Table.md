@@ -25,7 +25,7 @@ for the created table.
 
 
 ```
-POST https://localhost:8080/createTable
+POST https://localhost:8080/api/createTable
 JSON Parameters:
 {
   "bookId":"demo",

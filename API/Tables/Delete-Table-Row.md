@@ -1,5 +1,5 @@
 ```
-DELETE /deleteTableRow
+DELETE /api/deleteTableRow
 ```
 
  Return a status indicates whether the operation has been successfully done or not.
@@ -15,7 +15,7 @@ DELETE /deleteTableRow
 ### Request
 
 ```
-DELETE https://localhost:8080/deleteTableRow
+DELETE https://localhost:8080/api/deleteTableRow
 JSON Parameters:
 {
     "linkTableId":"tjh5si3w6"

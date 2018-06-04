@@ -20,7 +20,7 @@ for the linked table.
 ### Request
 
 ```
-POST https://localhost:8080/linkTable
+POST https://localhost:8080/api/linkTable
 JSON Parameters:
 {
     "bookId":"demo",

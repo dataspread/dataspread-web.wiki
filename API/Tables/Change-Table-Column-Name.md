@@ -1,5 +1,5 @@
 ```
-PUT /changeTableColumnName
+PUT /api/changeTableColumnName
 ```
 
  Return a status indicates whether the operation has been successfully done or not.
@@ -16,7 +16,7 @@ PUT /changeTableColumnName
 ### Request
 
 ```
-PUT https://localhost:8080/changeTableColumnName
+PUT https://localhost:8080/api/changeTableColumnName
 JSON Parameters:
 {
     "linkTableId":"tjh5si3w6",

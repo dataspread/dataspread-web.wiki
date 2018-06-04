@@ -17,7 +17,7 @@ DELETE /api/dropTable
 
 
 ```
-DELETE https://localhost:8080/dropTable
+DELETE https://localhost:8080/api/dropTable
 JSON Parameters:
 {
     "tableName":"student"

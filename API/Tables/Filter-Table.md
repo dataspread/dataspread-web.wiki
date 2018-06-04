@@ -15,7 +15,7 @@ filter|String|The condition to perform filter on this table.|
 ### Request
 
 ```
-PUT https://localhost:8080/filterTable
+PUT https://localhost:8080/api/filterTable
 JSON Parameters:
 {
     "linkTableId": "ajh6u3yqb",
