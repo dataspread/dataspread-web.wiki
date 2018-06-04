@@ -32,10 +32,12 @@ We currently support the following set of API.
 
 - **[<code>POST</code> Create Table](Create-Table)**
 - **[<code>POST</code> Link Table](Link-Table)**
+- **[<code>POST</code> Reference Table](Reference-Table)**
 - **[<code>POST</code> Unlink Table](Unlink-Table)**
 - **[<code>DELETE</code> Drop Table](Drop-Table)**
 - **[<code>PUT</code> Reorder Table](Reorder-Table)**
 - **[<code>PUT</code> Filter Table](Filter-Table)**
+- **[<code>GET</code> Get Tables](Get-Tables)**
 - **[<code>DELETE</code> Delete Table Row](Delete-Table-Row)**
 - **[<code>DELETE</code> Delete Table Column](Delete-Table-Column)**
 - **[<code>POST</code> Insert Table Row](Insert-Table-Row)**
