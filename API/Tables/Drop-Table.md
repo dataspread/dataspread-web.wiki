@@ -9,7 +9,7 @@ DELETE /api/dropTable
 
 | Field      | Data Type | Description                                     |
 | ---------- | --------- | ----------------------------------------------- |
-|tableName|String|The name of the table.|
+|tableName|String|The actual name of the table.|
 
 
 ### Request
@@ -20,7 +20,7 @@ DELETE /api/dropTable
 DELETE https://localhost:8080/api/dropTable
 JSON Parameters:
 {
-    "tableName":"student"
+    "tableName":"_sdfweokjfd_Student"
 }
 ```
 

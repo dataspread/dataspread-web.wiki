@@ -12,7 +12,7 @@ for the linked table.
 | ---------- | --------- | -------------------------------------------- |
 | bookId    | String    | The id of the current book.                    |
 | sheetName | String    | The name of the current sheet.                  |
-| tableName | String    | The name of the linked table.                  |
+| tableName | String    | The actual name of the linked table.                  |
 | row1      | Int       | The row where the table begins on the sheet.    |
 | row2      | Int       | The row where the table ends on the sheet.      |
 | col1      | Int       | The column where the table begins on the sheet. |
@@ -25,7 +25,7 @@ JSON Parameters:
 {
     "bookId":"demo",
     "sheetName":"Sheet1",
-    "tableName":"newtable4",
+    "tableName":"_sdfweokjfd_Student",
     "row1":0,
     "row2":4,
     "col1":0,

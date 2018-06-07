@@ -11,7 +11,7 @@ Return a status indicates whether the operation has been successfully done or no
 
 | Field      | Data Type | Description                                  |
 | ---------- | --------- | -------------------------------------------- |
-| tableName | String    | The new local name of the linked table.                  |
+| displayName | String    | The new local display name of the linked table.                  |
 | link      | String      | A unique shared link for the referenced table. You can get this link from getTables, getCells, createTable and linkTable.|
 ### Request
 
@@ -19,8 +19,8 @@ Return a status indicates whether the operation has been successfully done or no
 POST https://localhost:8080/api/referenceTable
 JSON Parameters:
 {
-    "tableSharedLink":"Sheet1",
-    "tableName":"vjh6u3yqsFYTAMONBUX"
+    "displayName":"mangeshTable",
+    "link":"vjh6u3yqsFYTAMONBUX"
 }
 ```
 
