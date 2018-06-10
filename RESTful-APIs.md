@@ -50,9 +50,12 @@ We currently support the following set of API.
 
 - **[<code>PUT</code> Change Format](Change-Format)**
 
-### [Authenication](Authenication)
+### [Authorization](Authorization)
 
-### [Synchronization](Synchronization)
+- **[<code>POST</code> Add User](Add-User)**
+- **[<code>POST</code> Add Share Book](Add-Share-Book)**
+
+### [Two Way Communication](Two-Way-Communication)
 
 ### TODOs
 
