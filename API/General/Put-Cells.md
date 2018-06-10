@@ -2,7 +2,7 @@
 PUT /api/putCells
 ```
 
-Return a collection of [cells](Cell-Object) within the current range of the sheet. 
+Update the changed cells to the server. Can be either value update or formula update.
 
 ## Parameters
 
