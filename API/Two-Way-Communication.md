@@ -17,7 +17,7 @@ https://localhost:8080/callback/updataSheet/{bookId}/{sheetName}
 
 ### Sample Subscribes
 
-```json
+```
 https://localhost:8080/callback/updataBook/cjfx4leqo
 https://localhost:8080/callback/updataSheet/cjfx4leqo/Grade
 ```
