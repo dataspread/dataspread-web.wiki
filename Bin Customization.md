@@ -23,6 +23,6 @@ _**Split Bins:**_
 
 ![](./Images/split.PNG)
 
-_**SSplit All Bins:**_
+_**Split All Bins:**_
 
 ![](./Images/splitAll.PNG)
