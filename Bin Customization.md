@@ -6,3 +6,23 @@ Figure 5: Bin Customization.
 </p>
 
 ### Performing Bin Customization
+
+_**Step 1:**_ From the menubar select Nav -> Customize Bins.
+
+![](./Images/custS1.PNG)
+
+_**Merge Bins:**_
+
+![](./Images/merge.PNG)
+
+_**Merge All Bins:**_
+
+![](./Images/mergeAll.PNG)
+
+_**Split Bins:**_
+
+![](./Images/split.PNG)
+
+_**SSplit All Bins:**_
+
+![](./Images/splitAll.PNG)

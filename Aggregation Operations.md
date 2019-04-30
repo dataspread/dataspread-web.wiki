@@ -15,3 +15,10 @@ Figure 4: Chart View of Aggregate Column.
 
 ### Creating Aggregate Column(s)
 
+_**Step 1:**_  From the menubar select Nav -> Add Hierarchical Column. 
+
+![](./Images/aggS1.PNG)
+
+_**Step 2:**_  Select the aggregation attribute and suitable spreadsheets formula. Then choose whether you want to view the results as raw text or charts.
+
+![](./Images/aggS2.PNG)
