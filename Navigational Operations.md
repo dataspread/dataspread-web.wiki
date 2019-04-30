@@ -3,7 +3,7 @@ Users can navigate the spreadsheet by interacting with the bins of the overview 
 ### Clicking
 When a user clicks on a specific bin, the system displays the corresponding spreadsheet data; users can use this to jump to a specific spreadsheet location without having to scroll endlessly. For example, in Figure 2b, as the user clicks on the _Boston_ bin, the data corresponding to Boston is displayed (Figure 2c). Note that the click operation is different from the traditional spreadsheet `Filter` operation. `Filter` hides spreadsheet data that do not satisfy the filtering condition while clicking brings the desired subset of data in view without hiding the rest. Users are free to navigate to other portions through scrolling
 even after clicking a bin, unlike filtering, where users need to issue another `Filter` to bring other data into view.
-![](./Images/concept.PNG)
+![](./Images/navigationOp.PNG)
 <p align="center"> 
 Figure 2: The Navigational Operations.
 </p>

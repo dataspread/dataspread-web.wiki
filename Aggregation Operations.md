@@ -7,7 +7,7 @@ Figure 3: Aggregate Column.
 
 Users can choose to view the result of formulae either as raw values or charts and can toggle between the two. Raw values are displayed along with a colored bar called _value bar_ whose length is proportional to the corresponding aggregate (see Figure 3); users can use the lengths to visually compare across bins. The chart representation varies depending on the formula type (see Figure 4).
 
-![](./Images/rawAgg.PNG)
+![](./Images/chartAgg.PNG)
 <p align="center"> 
 Figure 4: Chart View of Aggregate Column.
 </p>
