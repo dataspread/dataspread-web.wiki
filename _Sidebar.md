@@ -8,3 +8,7 @@
 4. [[Formulae Using Tables]]
 5. [[Querying Tables]]
 6. [[Navigation]]
+    1. [[Navigational Operations]]
+    2. [[Aggregation Operations]]
+    3. [[Bin Customization]]
+    4. [[History Management]]
