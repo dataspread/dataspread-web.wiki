@@ -1,4 +1,3 @@
-# Book Mangement (2019)
 In the v.0.5 release, we released a new book management interface. Users would now be greeted with a Startup Box upon launching dataspread. The Startup Box sits in the center.
 ![](https://imgur.com/YDDrhWb)
 
