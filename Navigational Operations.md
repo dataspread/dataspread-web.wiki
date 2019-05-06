@@ -1,11 +1,11 @@
-Users can navigate the spreadsheet by interacting with the bins of the overview via clicking and semamtic zooming operations.
+Users can navigate the spreadsheet by interacting with the bins of the overview via clicking and semantic zooming operations.
 
 ### Clicking
 When a user clicks on a specific bin, the system displays the corresponding spreadsheet data; users can use this to jump to a specific spreadsheet location without having to scroll endlessly. For example, in Figure 2b, as the user clicks on the _Boston_ bin, the data corresponding to Boston is displayed (Figure 2c).  
 
 ![](./Images/navigationOp.PNG)
 <p align="center"> 
-Figure 2: The Navigational Operations.
+The Navigational Operations.
 </p>
 
 ### Semantic Zooming 
