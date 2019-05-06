@@ -2,7 +2,7 @@
 1. [[Setup Instructions]]
 2. [[Basic Spreadsheet Usage]]
     1. [[Book Management]]
-    2. [Book Management][Book-Management-2019]
+    2. [[Book-Management-2019]]
     3. [[Data Operations]]
     4. [[User Management]]
 3. [[Tables Management]]
