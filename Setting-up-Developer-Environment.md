@@ -4,10 +4,11 @@ Please follow the below steps for the developer environment.
 
 * [IntelliJ][intelliJ] = Ultimate Version
 * [Java Platform (JDK)][java] >= 8
-* [PostgreSQL][posrgres] >= 9.5
-* [PostgreSQL JDBC driver][jdbc] - 9.4.1208
+* [PostgreSQL][postgres] >= 10.5
+* [PostgreSQL JDBC driver][jdbc] = 42.1.4
 * [Apache Tomcat][tomcat] >= 8.5.4
 * [Apache Maven][maven] >= 3.5.0
+* [NodeJS][node] >= 10.9
 
 ### Deploying DataSpread (Developer Mode). 
 
@@ -31,7 +32,7 @@ Please follow the below steps for the developer environment.
 
 	Replace `<database_name>`, `<username>` and `<password>` with your PostgreSQL installation's database name, user name and password respectively.
 
-5. Copy `postgresql-9.4.1208` (Download from [here][jdbc]) to `lib` folder under `TOMCAT_HOME`.  Having this exact version of this file is crucial. 
+5. Copy `postgresql-42.1.4.jar` (Download from [here][jdbc]) to `lib` folder under `TOMCAT_HOME`.  It is crucial to have the exact version of this file. 
  
 6. Install IntelliJ. You need to make sure you download the ultimate version. You can get the educational account by applying [here][intelliJ account].
 
@@ -54,11 +55,11 @@ MIT
 [tomcat_install]: https://www.ntu.edu.sg/home/ehchua/programming/howto/Tomcat_HowTo.html
 [postgre_install]: https://wiki.postgresql.org/wiki/Detailed_installation_guides
 [Postgres.app]: http://postgresapp.com
-[jdbc]: https://jdbc.postgresql.org/download/postgresql-9.4.1208.jar
+[jdbc]: https://repo1.maven.org/maven2/org/postgresql/postgresql/42.1.4/postgresql-42.1.4.jar
 [ant]: https://ant.apache.org/bindownload.cgi
 [tomcat]: http://tomcat.apache.org/download-80.cgi
 [java]: http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
-[posrgres]:https://www.postgresql.org/download/
+[postgres]:https://www.postgresql.org/download/
 [siteinfo]: http://kite.cs.illinois.edu:8080
 [zksite]: https://www.zkoss.org/product/zkspreadsheet
 [postgressite]: https://www.postgresql.org/
@@ -66,3 +67,4 @@ MIT
 [dataspread-github]: http://dataspread.github.io
 [dataspread-site]: http://data-people.cs.illinois.edu/dataspread.pdf
 [maven]: https://maven.apache.org/install.html
+[node]: https://nodejs.org/en/download/current/
