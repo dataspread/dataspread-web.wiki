@@ -35,7 +35,7 @@ Starting from version 0.5, users can navigate tabular spreadsheet data using a n
 * DataSpread enables users to _associate spreadsheet regions with relational tables_ and allows simple table manipulation operations.  
 * DataSpread evaluates _formulae asynchronously_ thereby not requiring the users to wait for long running operations to complete.
 * DataSpread introduces _front-end SQL and relational operations_ to enable users to issue SQL queries to the underlying database.  
-* DataSpread introduces a _navigation panel_ which enables the users to explore tabular spreadsheet data and obtain additional details on demand via aggregatio operations.
+* DataSpread introduces a _navigation panel_ which enables the users to explore tabular spreadsheet data and obtain additional details on demand via aggregation operations.
 
 ### Future Plan
 
