@@ -1,4 +1,4 @@
-You can directly use DataSpread via our cloud-hosted [site][siteinfo].
+You can directly use DataSpread via our cloud-hosted [site][siteinfo]. Follow this [guide](/Usage/Setup/Setting-Up-Developer-Environment.md) for setting up the developer environment.
 
 To host DataSpread locally you can either use one of the pre-build war files, available [here][warlink], or build the war file yourself from the source.
 
