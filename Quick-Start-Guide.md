@@ -1,4 +1,4 @@
-This tutorial aims to give you a brief overview of what DataSpread provides, spanning basic operations and formula specification to more complex relational operations. After completing this tutorial, you should have a basic idea of DataSpread's key features. For more details, please refer to our [User Guide](Home).
+This tutorial aims to give you a brief overview of what DataSpread provides, spanning basic operations and formula specification to more complex relational operations. After completing this tutorial, you should have a basic idea of DataSpread's key features. For more details, please refer to our [User Guide](Home). Not all steps in this guide may be supported in the latest release.
 
 
 1. [Start](#1-start)
