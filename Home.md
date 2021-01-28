@@ -43,6 +43,8 @@ Starting from version 0.5, users can navigate tabular spreadsheet data using a n
 * Support create multiple views for displayed tables using different orderings.  
 * Allow for multi-user sharing/collaboration of spreadsheets.
 
+### Learning More
+Use the user guide on the side to learn more about setup instructions, architecture, and other information.
 
 [zksite]: https://www.zkoss.org/product/zkspreadsheet
 [postgressite]: https://www.postgresql.org/
